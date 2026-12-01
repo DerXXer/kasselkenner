@@ -4,7 +4,7 @@ beschreibung: Bad Wilhelmshöhe in Kassel: Bergpark, Kurhessen-Therme, ICE-Bahnh
 slug: bad-wilhelmshoehe
 kurz: Bad Wilhelmshöhe
 bild: kurviertel-villa-kurhausstrasse.jpg
-stand: 2026-11-16
+stand: 2026-12-01
 blick: Lage=Westen von Kassel, am Habichtswald | Bergpark=rund 560 Hektar, Welterbe seit 2013 | Therme=Kurhessen-Therme, täglich 9 bis 22 Uhr | Bahnhof=ICE-Bahnhof Kassel-Wilhelmshöhe | Tram=Linie 1 und 4
 weiter: bergpark-wilhelmshoehe, kurhessen-therme, uebernachten-kassel
 ---
@@ -56,10 +56,10 @@ Ja, der Fernbahnhof Kassel-Wilhelmshöhe liegt im Stadtteil, am Willy-Brandt-Pla
 
 ## Quellen
 
-- [Stadt Kassel, Bergpark Wilhelmshöhe](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/index.php), abgerufen 16.11.2026
-- [Stadt Kassel, Statistischer Jahresbericht 2020](https://www.kassel.de/statistik/berichte/archiv/Jahresbericht_2020.pdf), abgerufen 16.11.2026
-- [Universität Kassel, Audiowalk Bad Wilhelmshöhe](https://www.uni-kassel.de/fb06/institute/urbane-entwicklungen/fachgebiete/stadterneuerung-und-planungstheorie/kassel/audiowalks/bad-wilhelmshoehe.html), abgerufen 16.11.2026
-- [Deutsche Bahn, Bahnhof Kassel-Wilhelmshöhe](https://db.info/kassel-wilhelmshoehe), abgerufen 16.11.2026
-- [Kurhessen-Therme, Preise und Öffnungszeiten](https://www.kurhessen-therme.de/preise), abgerufen 16.11.2026
-- [Hessen Kassel Heritage, Schloss Wilhelmshöhe](https://www.heritage-kassel.de/standorte/schloss-wilhelmshoehe), abgerufen 16.11.2026
-- [Stadt Kassel, Anreise mit dem ÖPNV zum Bergpark](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/anreise-mit-dem-oepnv.php), abgerufen 01.11.2026
+- [Stadt Kassel, Bergpark Wilhelmshöhe](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/index.php), abgerufen 01.12.2026
+- [Stadt Kassel, Statistischer Jahresbericht 2020](https://www.kassel.de/statistik/berichte/archiv/Jahresbericht_2020.pdf), abgerufen 01.12.2026
+- [Universität Kassel, Audiowalk Bad Wilhelmshöhe](https://www.uni-kassel.de/fb06/institute/urbane-entwicklungen/fachgebiete/stadterneuerung-und-planungstheorie/kassel/audiowalks/bad-wilhelmshoehe.html), abgerufen 01.12.2026
+- [Deutsche Bahn, Bahnhof Kassel-Wilhelmshöhe](https://db.info/kassel-wilhelmshoehe), abgerufen 01.12.2026
+- [Kurhessen-Therme, Preise und Öffnungszeiten](https://www.kurhessen-therme.de/preise), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Schloss Wilhelmshöhe](https://www.heritage-kassel.de/standorte/schloss-wilhelmshoehe), abgerufen 01.12.2026
+- [Stadt Kassel, Anreise mit dem ÖPNV zum Bergpark](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/anreise-mit-dem-oepnv.php), abgerufen 01.12.2026

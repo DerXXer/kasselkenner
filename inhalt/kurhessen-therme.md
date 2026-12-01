@@ -4,7 +4,7 @@ beschreibung: Kurhessen Therme in Kassel: Preise mit Stand, Öffnungszeiten, Sau
 slug: kurhessen-therme
 kurz: Kurhessen-Therme
 bild: kurhessen-therme-aussen.jpg
-stand: 2026-11-01
+stand: 2026-12-01
 blick: Geöffnet=täglich 9 bis 22 Uhr | Thermalbad=2 Stunden 18 Euro (Mo bis Do) | Tageskarte=26 Euro, mit Sauna 32 Euro | Preise=Stand 14.10.2026 | Adresse=Wilhelmshöher Allee 361 | Anreise=Tram 1, Haltestelle Kurhessen-Therme
 weiter: bergpark-wilhelmshoehe, kassel-bei-regen, kassel-wochenende
 ---
@@ -92,16 +92,16 @@ Ja, die Therme hat barrierefreie Beckenzugänge, Umkleiden und Sanitäranlagen.
 
 ## Quellen
 
-- [Kurhessen-Therme, Startseite](https://www.kurhessen-therme.de/), abgerufen 01.11.2026
-- [Kurhessen-Therme, Preise](https://www.kurhessen-therme.de/preise/), abgerufen 01.11.2026
-- [Kurhessen-Therme, Thermalwelt](https://www.kurhessen-therme.de/thermalwelt/), abgerufen 01.11.2026
-- [Kurhessen-Therme, Saunawelt](https://www.kurhessen-therme.de/saunawelt/), abgerufen 01.11.2026
-- [Kurhessen-Therme, Gastronomie](https://www.kurhessen-therme.de/gastronomie/), abgerufen 01.11.2026
-- [Kurhessen-Therme, Häufige Fragen](https://www.kurhessen-therme.de/faq/), abgerufen 01.11.2026
-- [Kurhessen-Therme, Haus- und Badeordnung (Stand 07/2026)](https://www.kurhessen-therme.de/haus-und-badeordnung/), abgerufen 01.11.2026
-- [Hessen Kassel Heritage, Schloss Wilhelmshöhe](https://www.heritage-kassel.de/standorte/schloss-wilhelmshoehe), abgerufen 01.11.2026
-- [Hessen Kassel Heritage, Wasserspiele](https://www.heritage-kassel.de/besuch/wasserspiele), abgerufen 01.11.2026
-- [Stadt Kassel, Anreise mit dem ÖPNV zum Bergpark](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/anreise-mit-dem-oepnv.php), abgerufen 01.11.2026
-- [Wikipedia, Kurhessen-Therme](https://de.wikipedia.org/wiki/Kurhessen-Therme), abgerufen 01.11.2026
-- [Stadt Kassel, Wasserspiele 2027](https://www.kassel.de/beleuchtete-wasserspiele/index.php), abgerufen 01.11.2026
+- [Kurhessen-Therme, Startseite](https://www.kurhessen-therme.de/), abgerufen 01.12.2026
+- [Kurhessen-Therme, Preise](https://www.kurhessen-therme.de/preise/), abgerufen 01.12.2026
+- [Kurhessen-Therme, Thermalwelt](https://www.kurhessen-therme.de/thermalwelt/), abgerufen 01.12.2026
+- [Kurhessen-Therme, Saunawelt](https://www.kurhessen-therme.de/saunawelt/), abgerufen 01.12.2026
+- [Kurhessen-Therme, Gastronomie](https://www.kurhessen-therme.de/gastronomie/), abgerufen 01.12.2026
+- [Kurhessen-Therme, Häufige Fragen](https://www.kurhessen-therme.de/faq/), abgerufen 01.12.2026
+- [Kurhessen-Therme, Haus- und Badeordnung (Stand 07/2026)](https://www.kurhessen-therme.de/haus-und-badeordnung/), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Schloss Wilhelmshöhe](https://www.heritage-kassel.de/standorte/schloss-wilhelmshoehe), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Wasserspiele](https://www.heritage-kassel.de/besuch/wasserspiele), abgerufen 01.12.2026
+- [Stadt Kassel, Anreise mit dem ÖPNV zum Bergpark](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/anreise-mit-dem-oepnv.php), abgerufen 01.12.2026
+- [Wikipedia, Kurhessen-Therme](https://de.wikipedia.org/wiki/Kurhessen-Therme), abgerufen 01.12.2026
+- [Stadt Kassel, Wasserspiele 2027](https://www.kassel.de/beleuchtete-wasserspiele/index.php), abgerufen 01.12.2026
 - Gehzeit: eigene Messung mit OpenStreetMap-Routing (Fußweg), 14.10.2026

@@ -4,7 +4,7 @@ beschreibung: Parken am Bahnhof Kassel-Wilhelmshöhe: acht Parkplätze im Vergle
 slug: parken-bahnhof-wilhelmshoehe
 kurz: Parken am Bahnhof
 bild: bahnhof-wilhelmshoehe-haltestelle.jpg
-stand: 2026-10-20
+stand: 2026-12-01
 blick: Parkdeck DB=370 Plätze, 2 Euro je Std., 24 Euro am Tag | Graf-Bernadotte-Platz=5 Euro für 24 Std., 20 Euro für 16 Tage | Atrium=1 Euro je Std., 20 Euro für 24 Std. | Kurz halten=Willy-Brandt-Platz, höchstens 60 Min. | Kostenlos=keiner der acht Plätze
 weiter: mit-bus-und-bahn-zum-bergpark, parken-bergpark-wilhelmshoehe, uebernachten-kassel
 ---
@@ -75,10 +75,10 @@ Ja, der P+R Wilhelmshöhe liegt in der Bertha-von-Suttner-Straße 21, nächste H
 
 ## Quellen
 
-- [Deutsche Bahn, Parkplätze Kassel-Wilhelmshöhe](https://www.bahnhof.de/kassel-wilhelmshoehe/parkplaetze), abgerufen 20.10.2026
-- [Deutsche Bahn, Parking spaces Kassel-Wilhelmshöhe](https://www.bahnhof.de/en/kassel-wilhelmshoehe/parking-spaces), abgerufen 20.10.2026
-- [Deutsche Bahn, Schließfächer Kassel-Wilhelmshöhe](https://www.bahnhof.de/kassel-wilhelmshoehe/schliessfaecher), abgerufen 15.10.2026
-- [Visit Kassel, P+R Wilhelmshöhe](https://visit.kassel.de/en/poi/p-r-wilhelmshoehe), abgerufen 20.10.2026
-- [hessenschau.de, Neuer Vorplatz für den Bahnhof Wilhelmshöhe](https://www.hessenschau.de/panorama/bahnhof-kassel-wilhelmshoehe-bekommt-neuen-vorplatz--fuer-mehr-sicherheit-v1,umbau-bahnhofsvorplatz-kassel-wilhelmshoehe-100.html), abgerufen 20.10.2026
-- [Stadt Kassel, Parken am Bergpark Wilhelmshöhe](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/parken-am-bergpark-wilhelmshoehe.php), abgerufen 09.10.2026
-- [OpenStreetMap-Routing, Fußwege](https://routing.openstreetmap.de), abgerufen 20.10.2026
+- [Deutsche Bahn, Parkplätze Kassel-Wilhelmshöhe](https://www.bahnhof.de/kassel-wilhelmshoehe/parkplaetze), abgerufen 01.12.2026
+- [Deutsche Bahn, Parking spaces Kassel-Wilhelmshöhe](https://www.bahnhof.de/en/kassel-wilhelmshoehe/parking-spaces), abgerufen 01.12.2026
+- [Deutsche Bahn, Schließfächer Kassel-Wilhelmshöhe](https://www.bahnhof.de/kassel-wilhelmshoehe/schliessfaecher), abgerufen 01.12.2026
+- [Visit Kassel, P+R Wilhelmshöhe](https://visit.kassel.de/en/poi/p-r-wilhelmshoehe), abgerufen 01.12.2026
+- [hessenschau.de, Neuer Vorplatz für den Bahnhof Wilhelmshöhe](https://www.hessenschau.de/panorama/bahnhof-kassel-wilhelmshoehe-bekommt-neuen-vorplatz--fuer-mehr-sicherheit-v1,umbau-bahnhofsvorplatz-kassel-wilhelmshoehe-100.html), abgerufen 01.12.2026
+- [Stadt Kassel, Parken am Bergpark Wilhelmshöhe](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/parken-am-bergpark-wilhelmshoehe.php), abgerufen 01.12.2026
+- [OpenStreetMap-Routing, Fußwege](https://routing.openstreetmap.de), abgerufen 01.12.2026

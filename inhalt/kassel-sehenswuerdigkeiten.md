@@ -4,7 +4,7 @@ beschreibung: Kassel Sehenswürdigkeiten im Überblick: Bergpark mit Herkules un
 slug: kassel-sehenswuerdigkeiten
 kurz: Sehenswürdigkeiten
 bild: blick-landesmuseum-turm.jpg
-stand: 2026-11-04
+stand: 2026-12-01
 blick: Bergpark=Eintritt frei | Wasserspiele=Mi, So und Feiertag ab 14.30 Uhr | Museen=meist 8 Euro | Montag=fast alle Museen zu | Herkules=Tram 4, dann Bus 22
 weiter: bergpark-wilhelmshoehe, kassel-wochenende, kassel-geheimtipps
 ---
@@ -117,25 +117,25 @@ Die Neue Galerie liegt an der Schönen Aussicht 1, das Hessische Landesmuseum am
 
 ## Quellen
 
-- [Visit Kassel, Top 10](https://visit.kassel.de/top-10), abgerufen 09.10.2026
-- [Visit Kassel, Sehenswürdigkeiten](https://visit.kassel.de/sehenswuerdigkeiten), abgerufen 09.10.2026
-- [Visit Kassel, Mobilität vor Ort](https://visit.kassel.de/mobilitaet-vor-ort), abgerufen 09.10.2026
-- [Hessen Kassel Heritage, Herkules](https://www.heritage-kassel.de/standorte/herkules), abgerufen 09.10.2026
-- [Hessen Kassel Heritage, Löwenburg](https://www.heritage-kassel.de/standorte/loewenburg), abgerufen 09.10.2026
-- [Hessen Kassel Heritage, Schloss Wilhelmshöhe](https://www.heritage-kassel.de/standorte/schloss-wilhelmshoehe), abgerufen 09.10.2026
-- [Hessen Kassel Heritage, Neue Galerie](https://www.heritage-kassel.de/standorte/neue-galerie), abgerufen 09.10.2026
-- [Hessen Kassel Heritage, Hessisches Landesmuseum](https://www.heritage-kassel.de/standorte/hessisches-landesmuseum), abgerufen 09.10.2026
-- [Hessen Kassel Heritage, Karlsaue](https://www.heritage-kassel.de/standorte/karlsaue), abgerufen 09.10.2026
-- [Hessen Kassel Heritage, Gewächshaus](https://www.heritage-kassel.de/standorte/gewaechshaus), abgerufen 09.10.2026
-- [Stadt Kassel, Wasserspiele](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/wasserspiele.php), abgerufen 09.10.2026
-- [Stadt Kassel, Anreise mit dem ÖPNV](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/anreise-mit-dem-oepnv.php), abgerufen 09.10.2026
-- [Grimmwelt, Besucherinformationen](https://www.grimmwelt.de/de/besucherinformationen), abgerufen 09.10.2026
-- [Fridericianum, Besuch](https://www.fridericianum.org/en/visit), abgerufen 09.10.2026
-- [documenta 16, FAQ](https://documentasixteen.com/de/besuch/faq), abgerufen 09.10.2026
-- [Wikipedia, Herkules (Kassel)](https://de.wikipedia.org/wiki/Herkules_(Kassel)), abgerufen 09.10.2026
-- [Stadt Kassel, Treppenstraße](https://www.kassel.de/buerger/kunst_und_kultur/sehenswertes/strassen-und-plaetze/treppenstrasse.php), abgerufen 14.10.2026
-- [Visit Kassel, Stadtmuseum Kassel](https://visit.kassel.de/poi/stadtmuseum-kassel), abgerufen 14.10.2026
-- [Wikipedia, Kassel](https://de.wikipedia.org/wiki/Kassel), abgerufen 14.10.2026
-- [Wikipedia, Fridericianum](https://de.wikipedia.org/wiki/Fridericianum_(Kassel)), abgerufen 09.10.2026
+- [Visit Kassel, Top 10](https://visit.kassel.de/top-10), abgerufen 01.12.2026
+- [Visit Kassel, Sehenswürdigkeiten](https://visit.kassel.de/sehenswuerdigkeiten), abgerufen 01.12.2026
+- [Visit Kassel, Mobilität vor Ort](https://visit.kassel.de/mobilitaet-vor-ort), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Herkules](https://www.heritage-kassel.de/standorte/herkules), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Löwenburg](https://www.heritage-kassel.de/standorte/loewenburg), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Schloss Wilhelmshöhe](https://www.heritage-kassel.de/standorte/schloss-wilhelmshoehe), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Neue Galerie](https://www.heritage-kassel.de/standorte/neue-galerie), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Hessisches Landesmuseum](https://www.heritage-kassel.de/standorte/hessisches-landesmuseum), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Karlsaue](https://www.heritage-kassel.de/standorte/karlsaue), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Gewächshaus](https://www.heritage-kassel.de/standorte/gewaechshaus), abgerufen 01.12.2026
+- [Stadt Kassel, Wasserspiele](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/wasserspiele.php), abgerufen 01.12.2026
+- [Stadt Kassel, Anreise mit dem ÖPNV](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/anreise-mit-dem-oepnv.php), abgerufen 01.12.2026
+- [Grimmwelt, Besucherinformationen](https://www.grimmwelt.de/de/besucherinformationen), abgerufen 01.12.2026
+- [Fridericianum, Besuch](https://www.fridericianum.org/en/visit), abgerufen 01.12.2026
+- [documenta 16, FAQ](https://documentasixteen.com/de/besuch/faq), abgerufen 01.12.2026
+- [Wikipedia, Herkules (Kassel)](https://de.wikipedia.org/wiki/Herkules_(Kassel)), abgerufen 01.12.2026
+- [Stadt Kassel, Treppenstraße](https://www.kassel.de/buerger/kunst_und_kultur/sehenswertes/strassen-und-plaetze/treppenstrasse.php), abgerufen 01.12.2026
+- [Visit Kassel, Stadtmuseum Kassel](https://visit.kassel.de/poi/stadtmuseum-kassel), abgerufen 01.12.2026
+- [Wikipedia, Kassel](https://de.wikipedia.org/wiki/Kassel), abgerufen 01.12.2026
+- [Wikipedia, Fridericianum](https://de.wikipedia.org/wiki/Fridericianum_(Kassel)), abgerufen 01.12.2026
 - Gehzeiten: eigene Messung mit OpenStreetMap-Routing (Fußweg), 09.10.2026
-- [Kassel Marketing, Anreise](https://www.weihnachtsmarkt-kassel.de/services/anreise.php), abgerufen 15.10.2026
+- [Kassel Marketing, Anreise](https://www.weihnachtsmarkt-kassel.de/services/anreise.php), abgerufen 01.12.2026

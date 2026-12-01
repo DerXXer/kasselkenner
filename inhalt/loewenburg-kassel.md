@@ -4,7 +4,7 @@ beschreibung: Löwenburg Kassel: Öffnungszeiten im Sommer und Winter, warum du 
 slug: loewenburg-kassel
 kurz: Löwenburg
 bild: loewenburg.jpg
-stand: 2026-10-15
+stand: 2026-12-01
 blick: Sommer=Di bis So 10 bis 17 Uhr | Winter=Fr bis So 10 bis 16 Uhr | Besuch=nur mit Führung | Führungen=zur vollen Stunde | Eintritt=8 Euro (Tagesticket Wilhelmshöhe), unter 18 frei | Barrierefrei=nein
 weiter: bergpark-wilhelmshoehe, schloss-wilhelmshoehe, herkules-kassel
 ---
@@ -117,14 +117,14 @@ Nur wenn kurzfristig einer frei wird. Vor Ort vergibt die Löwenburg nur Plätze
 
 ## Quellen
 
-- [Hessen Kassel Heritage, Löwenburg](https://www.heritage-kassel.de/standorte/loewenburg), abgerufen 09.10.2026
-- [Hessen Kassel Heritage, Schloss Wilhelmshöhe](https://www.heritage-kassel.de/standorte/schloss-wilhelmshoehe), abgerufen 09.10.2026
-- [Hessen Kassel Heritage, Ticketshop Rundgang Löwenburg](https://mhk.gomus.de/widget/v1/91efa30b96a48375e292729a74c7e037ff75e6d8875f7bc37924917469a368b16375921e2fe45b88fe36/dates?by_event_ids%5B%5D=419), abgerufen 09.10.2026
-- [Hessen Kassel Heritage, Wasserspiele](https://www.heritage-kassel.de/besuch/wasserspiele), abgerufen 09.10.2026
-- [Stadt Kassel, Parken am Bergpark](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/parken-am-bergpark-wilhelmshoehe.php), abgerufen 09.10.2026
-- [Stadt Kassel, Anreise mit dem ÖPNV](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/anreise-mit-dem-oepnv.php), abgerufen 09.10.2026
-- [Wikipedia, Bergpark Wilhelmshöhe](https://de.wikipedia.org/wiki/Bergpark_Wilhelmsh%C3%B6he), abgerufen 09.10.2026
+- [Hessen Kassel Heritage, Löwenburg](https://www.heritage-kassel.de/standorte/loewenburg), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Schloss Wilhelmshöhe](https://www.heritage-kassel.de/standorte/schloss-wilhelmshoehe), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Ticketshop Rundgang Löwenburg](https://mhk.gomus.de/widget/v1/91efa30b96a48375e292729a74c7e037ff75e6d8875f7bc37924917469a368b16375921e2fe45b88fe36/dates?by_event_ids%5B%5D=419), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Wasserspiele](https://www.heritage-kassel.de/besuch/wasserspiele), abgerufen 01.12.2026
+- [Stadt Kassel, Parken am Bergpark](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/parken-am-bergpark-wilhelmshoehe.php), abgerufen 01.12.2026
+- [Stadt Kassel, Anreise mit dem ÖPNV](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/anreise-mit-dem-oepnv.php), abgerufen 01.12.2026
+- [Wikipedia, Bergpark Wilhelmshöhe](https://de.wikipedia.org/wiki/Bergpark_Wilhelmsh%C3%B6he), abgerufen 01.12.2026
 - Gehzeiten: eigene Messung mit Google Maps (Fußweg), 08.10.2026, und OpenStreetMap-Routing (Fußweg, ohne Steigungszuschlag), 14.10.2026
-- [OpenStreetMap-Routing, Fußwege](https://routing.openstreetmap.de), abgerufen 15.10.2026
-- [Stadt Kassel, Anreise Bergpark](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise.php), abgerufen 15.10.2026
-- [Stadt Kassel, Löwenburg](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/sehenswertes/loewenburg.php), abgerufen 15.10.2026
+- [OpenStreetMap-Routing, Fußwege](https://routing.openstreetmap.de), abgerufen 01.12.2026
+- [Stadt Kassel, Anreise Bergpark](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise.php), abgerufen 01.12.2026
+- [Stadt Kassel, Löwenburg](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/sehenswertes/loewenburg.php), abgerufen 01.12.2026

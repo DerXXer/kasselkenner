@@ -4,7 +4,7 @@ beschreibung: Kassel-Steig ohne Auto: für alle 12 Etappen Start, Ziel, Länge u
 slug: kassel-steig-bus-tram
 kurz: Kassel-Steig
 bild: kassel-steig-markierung-herkules.jpg
-stand: 2026-11-05
+stand: 2026-12-01
 blick: Etappen=12 | Länge=rund 160 km | Längste Etappe=20,6 km | Kürzeste Etappe=8,0 km | Start und Ziel=Herkules | Betreut von=HWGV Kassel
 weiter: habichtswald-wandern, herkules-kassel, mit-bus-und-bahn-zum-bergpark
 ---
@@ -90,7 +90,7 @@ Der Hessisch-Waldeckische Gebirgsverein Kassel. Auf seiner Seite zum Kassel-Stei
 
 ## Quellen
 
-- [Kassel-Steig, Die Etappen (HWGV Kassel)](https://kassel-steig.de/die-etappen/), abgerufen 05.11.2026
-- [Kassel-Steig, Impressum](https://kassel-steig.de/impressum/), abgerufen 05.11.2026
-- [NVV Fahrplanauskunft, Abfahrten je Haltestelle](https://auskunft.nvv.de/auskunft/bin/jp/stboard.exe/dn), abgerufen 05.11.2026
-- [Stadt Kassel, Anreise mit dem ÖPNV zum Bergpark](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/anreise-mit-dem-oepnv.php), abgerufen 05.11.2026
+- [Kassel-Steig, Die Etappen (HWGV Kassel)](https://kassel-steig.de/die-etappen/), abgerufen 01.12.2026
+- [Kassel-Steig, Impressum](https://kassel-steig.de/impressum/), abgerufen 01.12.2026
+- [NVV Fahrplanauskunft, Abfahrten je Haltestelle](https://auskunft.nvv.de/auskunft/bin/jp/stboard.exe/dn), abgerufen 01.12.2026
+- [Stadt Kassel, Anreise mit dem ÖPNV zum Bergpark](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/anreise-mit-dem-oepnv.php), abgerufen 01.12.2026

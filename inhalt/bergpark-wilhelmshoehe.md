@@ -4,7 +4,7 @@ beschreibung: Bergpark Wilhelmshöhe in Kassel: was dich im UNESCO-Welterbe erwa
 slug: bergpark-wilhelmshoehe
 kurz: Bergpark
 bild: teufelsbruecke.jpg
-stand: 2026-11-20
+stand: 2026-12-01
 blick: Eintritt=Park frei | Geöffnet=ganzjährig | Rundweg=rund 2,3 km bergab | Anreise=Tram 4, dann Bus 22 | Parken=am Herkules und am Schloss | Welterbe=seit 2013
 weiter: wasserspiele-kassel, herkules-kassel, habichtswald-wandern
 ---
@@ -156,22 +156,22 @@ An normalen Tagen über den Bahnhof Wilhelmshöhe: Tram 1 ab Wilhelmshöhe (Park
 
 ## Quellen
 
-- [Hessen Kassel Heritage, Bergpark Wilhelmshöhe](https://www.heritage-kassel.de/standorte/bergpark-wilhelmshoehe), abgerufen 09.10.2026
-- [Hessen Kassel Heritage, Wasserspiele](https://www.heritage-kassel.de/besuch/wasserspiele), abgerufen 09.10.2026
-- [Hessen Kassel Heritage, Herkules](https://www.heritage-kassel.de/standorte/herkules), abgerufen 09.10.2026
-- [Hessen Kassel Heritage, Löwenburg](https://www.heritage-kassel.de/standorte/loewenburg), abgerufen 09.10.2026
-- [Hessen Kassel Heritage, Schloss Wilhelmshöhe](https://www.heritage-kassel.de/standorte/schloss-wilhelmshoehe), abgerufen 20.11.2026
-- [Hessen Kassel Heritage, Besucherzentrum Herkules](https://www.heritage-kassel.de/service/bz/besucherzentrum-herkules), abgerufen 09.10.2026
-- [Stadt Kassel, Anreise Bergpark](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise.php), abgerufen 09.10.2026
-- [Stadt Kassel, Anreise mit dem ÖPNV](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/anreise-mit-dem-oepnv.php), abgerufen 09.10.2026
-- [Stadt Kassel, Parken am Bergpark](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/parken-am-bergpark-wilhelmshoehe.php), abgerufen 09.10.2026
-- [hessenschau, Bergparkleuchten 2026 abgesagt](https://www.hessenschau.de/panorama/bergparkleuchten-2026-in-kassel-abgesagt-stadt-fehlt-das-geld-v1,bergpark-leuchten-abgesagt-100.html), abgerufen 09.10.2026
-- [Café Jérôme, Schloss Wilhelmshöhe](https://www.cafe-jerome.de), abgerufen 14.10.2026
-- [Deutsche UNESCO-Kommission, Bergpark Wilhelmshöhe](https://www.unesco.de/staette/bergpark-wilhelmshoehe/), abgerufen 09.10.2026
-- [Wikipedia, Bergpark Wilhelmshöhe](https://de.wikipedia.org/wiki/Bergpark_Wilhelmsh%C3%B6he), abgerufen 09.10.2026
+- [Hessen Kassel Heritage, Bergpark Wilhelmshöhe](https://www.heritage-kassel.de/standorte/bergpark-wilhelmshoehe), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Wasserspiele](https://www.heritage-kassel.de/besuch/wasserspiele), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Herkules](https://www.heritage-kassel.de/standorte/herkules), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Löwenburg](https://www.heritage-kassel.de/standorte/loewenburg), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Schloss Wilhelmshöhe](https://www.heritage-kassel.de/standorte/schloss-wilhelmshoehe), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Besucherzentrum Herkules](https://www.heritage-kassel.de/service/bz/besucherzentrum-herkules), abgerufen 01.12.2026
+- [Stadt Kassel, Anreise Bergpark](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise.php), abgerufen 01.12.2026
+- [Stadt Kassel, Anreise mit dem ÖPNV](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/anreise-mit-dem-oepnv.php), abgerufen 01.12.2026
+- [Stadt Kassel, Parken am Bergpark](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/parken-am-bergpark-wilhelmshoehe.php), abgerufen 01.12.2026
+- [hessenschau, Bergparkleuchten 2026 abgesagt](https://www.hessenschau.de/panorama/bergparkleuchten-2026-in-kassel-abgesagt-stadt-fehlt-das-geld-v1,bergpark-leuchten-abgesagt-100.html), abgerufen 01.12.2026
+- [Café Jérôme, Schloss Wilhelmshöhe](https://www.cafe-jerome.de), abgerufen 01.12.2026
+- [Deutsche UNESCO-Kommission, Bergpark Wilhelmshöhe](https://www.unesco.de/staette/bergpark-wilhelmshoehe/), abgerufen 01.12.2026
+- [Wikipedia, Bergpark Wilhelmshöhe](https://de.wikipedia.org/wiki/Bergpark_Wilhelmsh%C3%B6he), abgerufen 01.12.2026
 - Gehzeiten: eigene Messung mit Google Maps (Fußweg), 08.10.2026
 - Gehzeit Herkules–Schloss: eigene Messung mit OpenStreetMap-Routing (Fußweg), 20.10.2026
-- [Visit Kassel, Parkplatz Schloss Wilhelmshöhe](https://visit.kassel.de/poi/parkplatz-schloss-wilhelmshoehe-bergpark), abgerufen 15.10.2026
-- [Visit Kassel, Parkplatz am Herkules](https://visit.kassel.de/poi/parkplatz-am-herkules), abgerufen 15.10.2026
-- [Hessen Kassel Heritage, Parkordnung Bergpark Wilhelmshöhe](https://a.storyblok.com/f/96181/x/099a9189d9/parkordnung-bergpark.pdf), abgerufen 15.10.2026
-- [KVG, Fahrplan Tram 1 (2026)](https://www.kvg.de/fileadmin/kvg/Dokumente/Plaene/Fahrplan/Tram/2026/Tram_1_2026.pdf), abgerufen 15.10.2026
+- [Visit Kassel, Parkplatz Schloss Wilhelmshöhe](https://visit.kassel.de/poi/parkplatz-schloss-wilhelmshoehe-bergpark), abgerufen 01.12.2026
+- [Visit Kassel, Parkplatz am Herkules](https://visit.kassel.de/poi/parkplatz-am-herkules), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Parkordnung Bergpark Wilhelmshöhe](https://a.storyblok.com/f/96181/x/099a9189d9/parkordnung-bergpark.pdf), abgerufen 01.12.2026
+- [KVG, Fahrplan Tram 1 (2026)](https://www.kvg.de/fileadmin/kvg/Dokumente/Plaene/Fahrplan/Tram/2026/Tram_1_2026.pdf), abgerufen 01.12.2026

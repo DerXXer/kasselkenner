@@ -4,7 +4,7 @@ beschreibung: Kassel im Frühling 2027: Ostern am 28. März, Herkules ab 1. Apri
 slug: kassel-im-fruehling
 kurz: Frühling
 bild: siebenbergen-allium.jpg
-stand: 2026-11-17
+stand: 2026-12-01
 blick: Ostern 2027=28. März | Herkules=ab 1. April | Siebenbergen und Marmorbad=ab 1. April | Wasserspiele=ab 1. Mai | Beleuchtete Wasserspiele=14. und 15. Mai 2027
 weiter: wasserspiele-kassel, habichtswald-wandern, bergpark-wilhelmshoehe
 ---
@@ -61,12 +61,12 @@ Auf der Insel Siebenbergen in der Karlsaue blühen ab Mai die Rhododendren. Die 
 
 ## Quellen
 
-- [Stadt Kassel, Wasserspiele und Beleuchtete Wasserspiele](https://www.kassel.de/beleuchtete-wasserspiele/index.php), abgerufen 16.11.2026
-- [Hessen Kassel Heritage, Herkules](https://www.heritage-kassel.de/standorte/herkules), abgerufen 17.11.2026
-- [Hessen Kassel Heritage, Besucherzentrum Herkules](https://www.heritage-kassel.de/service/bz/besucherzentrum-herkules), abgerufen 17.11.2026
-- [Hessen Kassel Heritage, Schloss Wilhelmshöhe](https://www.heritage-kassel.de/standorte/schloss-wilhelmshoehe), abgerufen 16.11.2026
-- [Hessen Kassel Heritage, Großes Gewächshaus](https://www.heritage-kassel.de/standorte/gewaechshaus), abgerufen 09.10.2026
-- [Hessen Kassel Heritage, Löwenburg](https://www.heritage-kassel.de/standorte/loewenburg), abgerufen 16.11.2026
-- [Hessen Kassel Heritage, Insel Siebenbergen](https://www.heritage-kassel.de/standorte/insel-siebenbergen), abgerufen 09.10.2026
-- [Stadt Kassel, Orangerie und Karlsaue](https://www1.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/karlsaue/orangerie.php), abgerufen 09.10.2026
-- [Kurhessen-Therme, Preise und Öffnungszeiten](https://www.kurhessen-therme.de/preise), abgerufen 16.11.2026
+- [Stadt Kassel, Wasserspiele und Beleuchtete Wasserspiele](https://www.kassel.de/beleuchtete-wasserspiele/index.php), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Herkules](https://www.heritage-kassel.de/standorte/herkules), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Besucherzentrum Herkules](https://www.heritage-kassel.de/service/bz/besucherzentrum-herkules), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Schloss Wilhelmshöhe](https://www.heritage-kassel.de/standorte/schloss-wilhelmshoehe), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Großes Gewächshaus](https://www.heritage-kassel.de/standorte/gewaechshaus), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Löwenburg](https://www.heritage-kassel.de/standorte/loewenburg), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Insel Siebenbergen](https://www.heritage-kassel.de/standorte/insel-siebenbergen), abgerufen 01.12.2026
+- [Stadt Kassel, Orangerie und Karlsaue](https://www1.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/karlsaue/orangerie.php), abgerufen 01.12.2026
+- [Kurhessen-Therme, Preise und Öffnungszeiten](https://www.kurhessen-therme.de/preise), abgerufen 01.12.2026

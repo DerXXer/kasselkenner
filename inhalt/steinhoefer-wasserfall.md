@@ -4,7 +4,7 @@ beschreibung: Steinhöfer Wasserfall im Bergpark Wilhelmshöhe: wann das Wasser 
 slug: steinhoefer-wasserfall
 kurz: Steinhöfer Wasserfall
 bild: steinhoefer-wasserfall.jpg
-stand: 2026-10-20
+stand: 2026-12-01
 blick: Wasser fließt=an Wasserspieltagen gegen 15.05 Uhr | Saison=1. Mai bis 3. Oktober, Mi, So und Feiertage | Eintritt=frei | Vom Herkules=rund 16 Min. bergab | Angelegt=1793
 weiter: wasserspiele-kassel, bergpark-wilhelmshoehe, herkules-kassel
 ---
@@ -73,12 +73,12 @@ Eine Viertelstunde später die Teufelsbrücke, danach das Aquädukt und um 15.45
 
 ## Quellen
 
-- [Hessen Kassel Heritage, Wasserspiele](https://www.heritage-kassel.de/besuch/wasserspiele), abgerufen 20.10.2026
-- [Hessen Kassel Heritage, Bergpark Wilhelmshöhe](https://www.heritage-kassel.de/standorte/bergpark-wilhelmshoehe), abgerufen 20.10.2026
-- [Stadt Kassel, Wasserspiele](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/wasserspiele.php), abgerufen 09.10.2026
-- [Stadt Kassel, Beleuchtete Wasserspiele](https://www.kassel.de/beleuchtete-wasserspiele/index.php), abgerufen 09.10.2026
-- [Beleuchtete Wasserspiele Kassel](https://www.beleuchtete-wasserspiele.de), abgerufen 20.10.2026
-- [Stadt Kassel, Anreise mit dem ÖPNV](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/anreise-mit-dem-oepnv.php), abgerufen 09.10.2026
-- [Hessen Kassel Heritage, Parkordnung Bergpark](https://a.storyblok.com/f/96181/x/099a9189d9/parkordnung-bergpark.pdf), abgerufen 15.10.2026
-- [Wikipedia, Bergpark Wilhelmshöhe](https://de.wikipedia.org/wiki/Bergpark_Wilhelmsh%C3%B6he), abgerufen 20.10.2026
-- [OpenStreetMap-Routing, Fußwege](https://routing.openstreetmap.de), abgerufen 20.10.2026
+- [Hessen Kassel Heritage, Wasserspiele](https://www.heritage-kassel.de/besuch/wasserspiele), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Bergpark Wilhelmshöhe](https://www.heritage-kassel.de/standorte/bergpark-wilhelmshoehe), abgerufen 01.12.2026
+- [Stadt Kassel, Wasserspiele](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/wasserspiele.php), abgerufen 01.12.2026
+- [Stadt Kassel, Beleuchtete Wasserspiele](https://www.kassel.de/beleuchtete-wasserspiele/index.php), abgerufen 01.12.2026
+- [Beleuchtete Wasserspiele Kassel](https://www.beleuchtete-wasserspiele.de), abgerufen 01.12.2026
+- [Stadt Kassel, Anreise mit dem ÖPNV](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/anreise-mit-dem-oepnv.php), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Parkordnung Bergpark](https://a.storyblok.com/f/96181/x/099a9189d9/parkordnung-bergpark.pdf), abgerufen 01.12.2026
+- [Wikipedia, Bergpark Wilhelmshöhe](https://de.wikipedia.org/wiki/Bergpark_Wilhelmsh%C3%B6he), abgerufen 01.12.2026
+- [OpenStreetMap-Routing, Fußwege](https://routing.openstreetmap.de), abgerufen 01.12.2026

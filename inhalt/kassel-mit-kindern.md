@@ -4,7 +4,7 @@ beschreibung: Kassel mit Kindern: Bergpark und Löwenburg, Grimmwelt, Naturkunde
 slug: kassel-mit-kindern
 kurz: Mit Kindern
 bild: iguanodon-ottoneum-skelett.jpg
-stand: 2026-11-20
+stand: 2026-12-01
 blick: Bergpark=Eintritt frei | Löwenburg=unter 18 frei | Grimmwelt=unter 6 frei | Planetarium=unter 18 Jahren 2 Euro | Wasserspiele=1. Mai bis 3. Oktober
 weiter: grimmwelt-kassel, kassel-bei-regen, bergpark-wilhelmshoehe
 ---
@@ -96,19 +96,19 @@ Zwischen 1. Mai und 3. Oktober, jeweils mittwochs und sonntags sowie an Feiertag
 
 ## Quellen
 
-- [Hessen Kassel Heritage, Löwenburg](https://www.heritage-kassel.de/standorte/loewenburg), abgerufen 01.11.2026
-- [Hessen Kassel Heritage, Schloss Wilhelmshöhe](https://www.heritage-kassel.de/standorte/schloss-wilhelmshoehe), abgerufen 20.11.2026
-- [Hessen Kassel Heritage, Wasserspiele](https://www.heritage-kassel.de/besuch/wasserspiele), abgerufen 01.11.2026
-- [Hessen Kassel Heritage, Hessisches Landesmuseum](https://www.heritage-kassel.de/standorte/hessisches-landesmuseum), abgerufen 01.11.2026
-- [Hessen Kassel Heritage, Planetarium](https://www.heritage-kassel.de/standorte/planetarium), abgerufen 01.11.2026
-- [Hessen Kassel Heritage, Karlsaue](https://www.heritage-kassel.de/standorte/karlsaue), abgerufen 01.11.2026
-- [Stadt Kassel, Naturkundemuseum, Besuch](https://www.kassel.de/einrichtungen/naturkundemuseum/besuch/index.php), abgerufen 01.11.2026
-- [Stadt Kassel, Naturkundemuseum](https://www.kassel.de/naturkundemuseum), abgerufen 01.11.2026
-- [Stadt Kassel, Anreise mit dem ÖPNV](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/anreise-mit-dem-oepnv.php), abgerufen 01.11.2026
-- [Grimmwelt, Familien und Kinder](https://www.grimmwelt.de/de/familien-und-kinder), abgerufen 01.11.2026
-- [Kletterwald Kassel, Öffnungszeiten](https://www.kletterwald-kassel.de/oeffnungszeiten/), abgerufen 01.11.2026
-- [Visit Kassel, Kletterwald Kassel](https://visit.kassel.de/poi/kletterwald-kassel), abgerufen 01.11.2026
-- [Kletterwald Kassel, Preise](https://www.kletterwald-kassel.de/preise/), abgerufen 01.11.2026
-- [Visit Kassel, Veranstaltungen](https://visit.kassel.de/veranstaltungen), abgerufen 01.11.2026
-- [Grimmwelt, Häufige Fragen](https://www.grimmwelt.de/de/faq), abgerufen 01.11.2026
+- [Hessen Kassel Heritage, Löwenburg](https://www.heritage-kassel.de/standorte/loewenburg), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Schloss Wilhelmshöhe](https://www.heritage-kassel.de/standorte/schloss-wilhelmshoehe), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Wasserspiele](https://www.heritage-kassel.de/besuch/wasserspiele), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Hessisches Landesmuseum](https://www.heritage-kassel.de/standorte/hessisches-landesmuseum), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Planetarium](https://www.heritage-kassel.de/standorte/planetarium), abgerufen 01.12.2026
+- [Hessen Kassel Heritage, Karlsaue](https://www.heritage-kassel.de/standorte/karlsaue), abgerufen 01.12.2026
+- [Stadt Kassel, Naturkundemuseum, Besuch](https://www.kassel.de/einrichtungen/naturkundemuseum/besuch/index.php), abgerufen 01.12.2026
+- [Stadt Kassel, Naturkundemuseum](https://www.kassel.de/naturkundemuseum), abgerufen 01.12.2026
+- [Stadt Kassel, Anreise mit dem ÖPNV](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/anreise-mit-dem-oepnv.php), abgerufen 01.12.2026
+- [Grimmwelt, Familien und Kinder](https://www.grimmwelt.de/de/familien-und-kinder), abgerufen 01.12.2026
+- [Kletterwald Kassel, Öffnungszeiten](https://www.kletterwald-kassel.de/oeffnungszeiten/), abgerufen 01.12.2026
+- [Visit Kassel, Kletterwald Kassel](https://visit.kassel.de/poi/kletterwald-kassel), abgerufen 01.12.2026
+- [Kletterwald Kassel, Preise](https://www.kletterwald-kassel.de/preise/), abgerufen 01.12.2026
+- [Visit Kassel, Veranstaltungen](https://visit.kassel.de/veranstaltungen), abgerufen 01.12.2026
+- [Grimmwelt, Häufige Fragen](https://www.grimmwelt.de/de/faq), abgerufen 01.12.2026
 - Gehzeiten: eigene Messung mit Google Maps (Fußweg), 08.10.2026
