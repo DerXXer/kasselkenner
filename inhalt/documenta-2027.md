@@ -4,7 +4,7 @@ beschreibung: documenta 16 in Kassel: 12. Juni bis 19. September 2027, täglich 
 slug: documenta-2027
 kurz: documenta 2027
 bild: fridericianum-friedrichsplatz.jpg
-stand: 2026-11-12
+stand: 2026-12-01
 blick: Zeitraum=12. Juni bis 19. September 2027 | Geöffnet=täglich 10 bis 20 Uhr | Tagesticket=29 Euro, ermäßigt 19 Euro | Kinder=bis zwölf Jahre frei | Start=Welcome Center Friedrichsplatz | Anreise=ICE bis Kassel-Wilhelmshöhe
 weiter: documenta-uebernachten, termine-kassel-2027, uebernachten-kassel
 ---
@@ -50,7 +50,7 @@ Ein Tagesticket kostet 29 Euro, ermäßigt 19 Euro, und Kinder bis einschließli
 | Dauerticket | 125 Euro | 100 Euro | ganze Laufzeit, auf deinen Namen |
 | Familienticket | 60 Euro | – | bis zu zwei Erwachsene und drei Kinder bis 17 Jahre |
 | Schulklassenticket | 7 Euro | – | je Schülerin, Schüler oder Lehrkraft |
-| Soli-Ticket | 27 Euro | – | schenkt einer anderen Person den Eintritt |
+| Soli-Ticket | 29 Euro | – | schenkt einer anderen Person den Eintritt |
 
 Kinder bis einschließlich zwölf Jahre zahlen nichts. Gruppen ab elf Tickets sparen zehn Prozent. Jedes Ticket gilt für alle Ausstellungsorte. Weitergeben darfst du Tickets, nur die Dauerkarte nicht; zurückgenommen werden sie grundsätzlich nicht.
 
@@ -58,7 +58,7 @@ Kaufen kannst du im Onlineshop der D16, im Fridericianum und in der Tourist Info
 
 ### Gilt das Ticket auch für Bus und Tram?
 
-Ja. An dem Tag, für den dein Ticket gilt, fährst du damit in Kassel bis Betriebsschluss kostenlos mit Bus und Bahn. Die Dauerkarte gilt nicht als Fahrkarte. Wohnst du außerhalb Kassels, frag vor der Fahrt kurz nach, ob dein Ticket bis dorthin reicht.
+Ja. An dem Tag, für den dein Ticket gilt, fährst du damit in Kassel bis Betriebsschluss kostenlos mit Bus und Bahn. Die Dauerkarte und das Schulklassenticket gelten nicht als Fahrkarte. Wohnst du außerhalb Kassels, frag vor der Fahrt kurz nach, ob dein Ticket bis dorthin reicht.
 
 ### Wo ist das Welcome Center?
 
@@ -126,7 +126,7 @@ Begleitpersonen von Menschen mit Behinderung, die auf Begleitung angewiesen sind
 
 ## Quellen
 
-- [documenta 16, Häufige Fragen](https://documentasixteen.com/de/besuch/faq), abgerufen 12.11.2026
+- [documenta 16, Häufige Fragen](https://documentasixteen.com/de/besuch/faq), abgerufen 01.12.2026
 - [documenta 16, Tickets](https://documentasixteen.com/de/besuch/tickets), abgerufen 01.11.2026
 - [documenta 16, Neuigkeiten](https://documentasixteen.com/de/news), abgerufen 01.11.2026
 - [documenta, documenta 16 nimmt Gestalt an](https://documenta.de/de/news/documenta-16-nimmt-gestalt-an), abgerufen 01.11.2026
