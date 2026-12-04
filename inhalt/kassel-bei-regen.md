@@ -4,8 +4,8 @@ beschreibung: Kassel bei Regen: Schloss Wilhelmshöhe, Grimmwelt, Naturkundemuse
 slug: kassel-bei-regen
 kurz: Bei Regen
 bild: ottoneum.jpg
-stand: 2026-11-20
-blick: Museen=Di bis So, Mo geschlossen | Therme=täglich 9 bis 22 Uhr | Thermalbad=ab 18 Euro (2 Stunden) | Grimmwelt=10 Euro, unter 6 frei
+stand: 2026-12-01
+blick: Museen=Di bis So, an Feiertagen meist auch Mo, Heiligabend zu | Planetarium=Do bis So 10 bis 17 Uhr, 24./25./31.12. zu | Therme=täglich 9 bis 22 Uhr, 24.12. zu | Thermalbad=ab 18 Euro (2 Stunden) | Grimmwelt=10 Euro, unter 6 frei
 weiter: grimmwelt-kassel, kassel-mit-kindern, schloss-wilhelmshoehe
 ---
 # Kassel bei Regen: was du drinnen machen kannst
@@ -16,26 +16,28 @@ Regen in Kassel? Dann hast du die Wahl: Museen, von Rembrandt im Schloss Wilhelm
 
 | Ziel | Geöffnet | Eintritt Erwachsene | Ermäßigt / Kinder |
 |---|---|---|---|
-| Schloss Wilhelmshöhe | Di bis So 10 bis 17 Uhr | 8 Euro, bis 17.1.2027 12 Euro (Tagesticket Wilhelmshöhe) | 5 Euro, bis 17.1.2027 9 Euro, unter 18 frei |
-| Grimmwelt | Di bis So 10 bis 18 Uhr | 10 Euro | 7 Euro, unter 6 frei |
-| Naturkundemuseum | Di bis So, Mi bis 20 Uhr | 5 Euro, ohne Sonderausstellung 2 Euro | 3 Euro, sonst 1 Euro, unter 6 frei |
-| Hessisches Landesmuseum | Di bis So 10 bis 17 Uhr | 8 Euro | 5 Euro, unter 18 frei |
-| Planetarium (Orangerie) | Do bis So 10 bis 17 Uhr | 8 Euro | 5 Euro, unter 18 Jahren 2 Euro |
-| Kurhessen-Therme | täglich 9 bis 22 Uhr | ab 18 Euro (2 Stunden) | Kinder unter 3 frei |
+| Schloss Wilhelmshöhe | Di bis So 10 bis 17 Uhr, 24./25./31.12. zu | 8 Euro, bis 17.1.2027 12 Euro (Tagesticket Wilhelmshöhe) | 5 Euro, bis 17.1.2027 9 Euro, unter 18 frei |
+| Grimmwelt | Di bis So 10 bis 18 Uhr, 24.12. und 1.1. zu | 10 Euro | 7 Euro, unter 6 frei |
+| Naturkundemuseum | Di bis So, Mi bis 20 Uhr, 24./31.12. zu | 5 Euro, ohne Sonderausstellung 2 Euro | 3 Euro, sonst 1 Euro, unter 6 frei |
+| Hessisches Landesmuseum | Di bis So 10 bis 17 Uhr, 24./25./31.12. zu | 8 Euro | 5 Euro, unter 18 frei |
+| Planetarium (Orangerie) | Do bis So 10 bis 17 Uhr, 24./25./31.12. zu | 8 Euro | 5 Euro, unter 18 höchstens 2 Euro |
+| Kurhessen-Therme | täglich 9 bis 22 Uhr, 24.12. zu | ab 18 Euro (2 Stunden) | Kinder unter 3 frei |
 
-Denk an den Montag: Dann haben die Museen zu, die Therme aber hat offen.
+Denk an den Montag: Dann haben die Museen zu, außer an den meisten Feiertagen; die Therme hat auch montags offen. Das Planetarium öffnet nur donnerstags bis sonntags und an Feiertagen.
+
+Zwischen den Jahren gelten Sonderzeiten: Schloss Wilhelmshöhe, Landesmuseum und Planetarium bleiben am 24., 25. und 31. Dezember zu und öffnen an Neujahr von 12 bis 17 Uhr. Das Naturkundemuseum schließt am 24. und 31. Dezember. Die Grimmwelt hat an Heiligabend und Neujahr zu, Silvester nur von 10 bis 14 Uhr offen. Die Therme schließt an Heiligabend, an Silvester ist von 9 bis 16 Uhr und an Neujahr von 12 bis 22 Uhr offen.
 
 ## Was kann man bei Regen am Bergpark machen?
 
 ![Kurhessen-Therme](kurhessen-therme-aussen.jpg)
 
-Mit dem Tagesticket Wilhelmshöhe für 8 Euro (während der Ausstellung „DÜRER“ bis 17. Januar 2027 12 Euro, ermäßigt 9 Euro) kommst du ins Schloss und mit Führung in die Löwenburg. Die Kurhessen-Therme ist täglich von 9 bis 22 Uhr offen. Vom 1. November bis 31. März kommt das Große Gewächshaus dazu, Dienstag bis Sonntag von 10 bis 17 Uhr, ebenfalls im Tagesticket.
+Mit dem Tagesticket Wilhelmshöhe für 8 Euro (während der Ausstellung „DÜRER“ bis 17. Januar 2027 12 Euro, ermäßigt 9 Euro) kommst du ins Schloss und mit Führung in die Löwenburg. Die Kurhessen-Therme ist täglich von 9 bis 22 Uhr offen, nur an Heiligabend nicht. Vom 1. November bis 31. März kommt das Große Gewächshaus dazu, Dienstag bis Sonntag von 10 bis 17 Uhr, ebenfalls im Tagesticket.
 
-**Schloss Wilhelmshöhe** ist wie gemacht für einen Regentag: Drinnen hängen Rembrandt, Rubens, Dürer und Tizian, und durch die Fenster schaust du auf den nassen, grünen Park. Im Untergeschoss wartet die Antikensammlung. Das Tagesticket Wilhelmshöhe kostet 8 Euro, unter 18 ist frei; während der Ausstellung „DÜRER“ sind es 12 Euro. Mehr unter [Schloss Wilhelmshöhe](/schloss-wilhelmshoehe/).
+**Schloss Wilhelmshöhe** ist wie gemacht für einen Regentag: Drinnen hängen Rembrandt, Rubens, Dürer und Tizian, und durch die Fenster schaust du auf den nassen, grünen Park. Im Erd- und Untergeschoss wartet die Antikensammlung. Das Tagesticket Wilhelmshöhe kostet 8 Euro, unter 18 ist frei; während der Ausstellung „DÜRER“ sind es 12 Euro. Mehr unter [Schloss Wilhelmshöhe](/schloss-wilhelmshoehe/).
 
-**Die Löwenburg** siehst du ohnehin nur von innen, mit Führung. Im Winter ist sie freitags bis sonntags geöffnet. Mehr unter [Löwenburg Kassel](/loewenburg-kassel/).
+**Die Löwenburg** besichtigst du nur mit Führung, sie startet zur vollen Stunde. Im Winter ist die Burg freitags bis sonntags und feiertags von 10 bis 16 Uhr geöffnet, am 24., 25. und 31. Dezember bleibt sie zu. Mehr unter [Löwenburg Kassel](/loewenburg-kassel/).
 
-**Die Kurhessen-Therme** liegt am Rand des Bergparks und hat jeden Tag von morgens bis abends offen. Draußen prasselt der Regen, drinnen liegst du im warmen Wasser – besser lässt sich ein grauer Tag kaum nutzen.
+**Die Kurhessen-Therme** liegt am Rand des Bergparks und hat fast jeden Tag von morgens bis abends offen, nur an Heiligabend nicht. Draußen prasselt der Regen, drinnen liegst du im warmen Wasser – besser lässt sich ein grauer Tag kaum nutzen.
 
 | Thermalbad | Mo bis Do | Fr bis So und feiertags |
 |---|---|---|
@@ -48,9 +50,9 @@ Kinder bis zum 3. Geburtstag sind frei.
 
 ## Was kann man bei Regen in der Kasseler Innenstadt machen?
 
-Grimmwelt, Naturkundemuseum und Landesmuseum sind alle dienstags bis sonntags geöffnet. Vom Bahnhof Wilhelmshöhe fahren die Trams 1, 3 und 4 zur Haltestelle Rathaus, von dort sind es ca. 7 Minuten zur Grimmwelt.
+Grimmwelt, Naturkundemuseum und Landesmuseum sind alle dienstags bis sonntags geöffnet, an den meisten Feiertagen auch montags. Vom Bahnhof Wilhelmshöhe fahren die Trams 1, 3 und 4 zur Haltestelle Rathaus, von dort sind es ca. 7 Minuten zur Grimmwelt.
 
-**Die Grimmwelt** erzählt von den Brüdern Grimm, ihren Märchen und ihrer Liebe zur Sprache. Herzstück sind ihre eigenen Handexemplare der „Kinder- und Hausmärchen“, und in vielen Bereichen darfst du selbst mitmachen. Mehr unter [Grimmwelt Kassel](/grimmwelt-kassel/).
+**Die Grimmwelt** erzählt von den Brüdern Grimm, ihren Märchen und ihrer Liebe zur Sprache. Herzstück sind ihre eigenen Handexemplare der „Kinder- und Hausmärchen“, und der Rundgang führt durch 25 Bereiche, die nach Buchstaben benannt sind – los geht es mit „Z wie ZETTEL“. Mehr unter [Grimmwelt Kassel](/grimmwelt-kassel/).
 
 **Das Naturkundemuseum im Ottoneum** am Steinweg holt Saurier, Haie und Mammuts ins Trockene. Seit dem 10. Oktober 2026 zeigt die Sonderausstellung „Höher Schneller Weiter“, wie Tiere sich bewegen. Mittwochs ist bis 20 Uhr offen.
 
@@ -58,11 +60,11 @@ Grimmwelt, Naturkundemuseum und Landesmuseum sind alle dienstags bis sonntags ge
 
 ## Lohnt das Planetarium bei Regen?
 
-Eine Vorstellung kostet 8 Euro, ermäßigt 5 Euro, unter 18 Jahren 2 Euro. In der Orangerie liegt Hessens größtes Planetarium: Wenn draußen die Wolken hängen, siehst du hier trotzdem die Sterne. Kinder unter 3 Jahren dürfen nicht mit in den Saal. Geöffnet ist donnerstags bis sonntags und an Feiertagen von 10 bis 17 Uhr, hinein kommst du zu einer Vorstellung. Die Termine stehen im Veranstaltungskalender von Hessen Kassel Heritage. Mehr unter [Planetarium Kassel](/planetarium-kassel/).
+Eine Vorstellung kostet 8 Euro, ermäßigt 5 Euro. Unter 18 Jahren zahlst du höchstens 2 Euro, vielleicht auch gar nichts – frag an der Kasse kurz nach. In der Orangerie liegt Hessens größtes Planetarium: Wenn draußen die Wolken hängen, siehst du hier trotzdem die Sterne. Kinder unter 3 Jahren dürfen nicht mit in den Saal. Geöffnet ist donnerstags bis sonntags und an Feiertagen von 10 bis 17 Uhr, hinein kommst du zu einer Vorstellung. Am 24., 25. und 31. Dezember bleibt es zu, an Neujahr öffnet es von 12 bis 17 Uhr. Mehr unter [Planetarium Kassel](/planetarium-kassel/).
 
 ## Wie plane ich einen Regentag in Kassel?
 
-Unser Tipp für einen Tag am Bergpark: vormittags Schloss Wilhelmshöhe, nachmittags ab in die Therme. Für einen Tag in der Stadt passen Grimmwelt und Landesmuseum gut zusammen, sie liegen nur wenige Minuten auseinander. Mit Kindern lohnt sich das Naturkundemuseum; mehr Ideen unter [Kassel mit Kindern](/kassel-mit-kindern/). Wenn du ein ganzes Wochenende planst, hilft [Kassel am Wochenende](/kassel-wochenende/), und alle großen Ziele findest du unter [Kassel Sehenswürdigkeiten](/kassel-sehenswuerdigkeiten/).
+Unser Tipp für einen Tag am Bergpark: vormittags Schloss Wilhelmshöhe, nachmittags ab in die Therme. Für einen Tag in der Stadt passen Grimmwelt und Landesmuseum gut zusammen. Mit Kindern lohnt sich das Naturkundemuseum; mehr Ideen unter [Kassel mit Kindern](/kassel-mit-kindern/). Wenn du ein ganzes Wochenende planst, hilft [Kassel am Wochenende](/kassel-wochenende/), und alle großen Ziele findest du unter [Kassel Sehenswürdigkeiten](/kassel-sehenswuerdigkeiten/).
 
 ## Häufige Fragen
 
@@ -76,11 +78,11 @@ Eine Vorstellung im Planetarium (8 Euro), Gemälde von Rembrandt und Rubens im S
 
 ### Was hat in Kassel montags bei Regen geöffnet?
 
-Die Kurhessen-Therme, täglich von 9 bis 22 Uhr. Die großen Museen sind montags zu.
+Die Kurhessen-Therme, von 9 bis 22 Uhr; sie hat nur an Heiligabend zu. Die großen Museen sind montags zu, außer an den meisten Feiertagen; das Planetarium hat montags bis mittwochs zu, an Feiertagen aber offen, außer am 25. Dezember.
 
 ### Was kostet die Kurhessen-Therme?
 
-2 Stunden Thermalbad kosten 18,00 Euro von Montag bis Donnerstag und 19,50 Euro am Wochenende, die Tageskarte 26,00 bzw. 28,00 Euro.
+2 Stunden Thermalbad kosten 18,00 Euro von Montag bis Donnerstag und 19,50 Euro von Freitag bis Sonntag und an Feiertagen, die Tageskarte 26,00 bzw. 28,00 Euro.
 
 ### Welches Museum ist bei Regen gut für Kinder?
 
@@ -96,7 +98,7 @@ Das Naturkundemuseum im Ottoneum liegt am Steinweg 2, das Hessische Landesmuseum
 
 ### Gibt es einen Rabatt fürs Museum, wenn ich am Bergpark parke?
 
-Ja. Mit dem Abriss deines Parkscheins bekommst du am selben Tag einmal ermäßigten Eintritt in ein Museum von Hessen Kassel Heritage.
+Ja. Mit dem Abriss deines Parkscheins bekommst du am selben Tag einmal ermäßigten Eintritt in ein Museum von Hessen Kassel Heritage. Mit anderen Ermäßigungen lässt sich das nicht kombinieren.
 
 ## Quellen
 
@@ -106,6 +108,7 @@ Ja. Mit dem Abriss deines Parkscheins bekommst du am selben Tag einmal ermäßig
 - [Hessen Kassel Heritage, Löwenburg](https://www.heritage-kassel.de/standorte/loewenburg), abgerufen 01.11.2026
 - [Hessen Kassel Heritage, Hessisches Landesmuseum](https://www.heritage-kassel.de/standorte/hessisches-landesmuseum), abgerufen 01.11.2026
 - [Hessen Kassel Heritage, Planetarium](https://www.heritage-kassel.de/standorte/planetarium), abgerufen 01.11.2026
+- [Stadt Kassel, Planetarium](https://www.kassel.de/buerger/kunst_und_kultur/museen/museen/planetarium.php), abgerufen 15.10.2026
 - [Grimmwelt, Besucherinformationen](https://www.grimmwelt.de/de/besucherinformationen), abgerufen 01.11.2026
 - [Grimmwelt, Erlebnisraum GRIMMWELT](https://www.grimmwelt.de/de/ausstellungen/grimmwelt), abgerufen 01.11.2026
 - [Stadt Kassel, Naturkundemuseum, Besuch](https://www.kassel.de/einrichtungen/naturkundemuseum/besuch/index.php), abgerufen 01.11.2026
@@ -115,3 +118,4 @@ Ja. Mit dem Abriss deines Parkscheins bekommst du am selben Tag einmal ermäßig
 - [Wikipedia, Bad Wilhelmshöhe](https://de.wikipedia.org/wiki/Bad_Wilhelmsh%C3%B6he), abgerufen 01.11.2026
 - Gehzeiten: eigene Messung mit Google Maps (Fußweg), 08.10.2026
 - [Stadt Kassel, Anreise Bergpark](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise.php), abgerufen 01.11.2026
+- [Stadt Kassel, Parken am Bergpark Wilhelmshöhe](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/parken-am-bergpark-wilhelmshoehe.php), abgerufen 01.12.2026

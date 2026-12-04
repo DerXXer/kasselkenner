@@ -4,13 +4,13 @@ beschreibung: Parken am Bergpark Wilhelmshöhe: die Parkplätze am Herkules und 
 slug: parken-bergpark-wilhelmshoehe
 kurz: Parken
 bild: parkplatz-herkules.jpg
-stand: 2026-11-05
+stand: 2026-12-01
 blick: Plätze=Herkules 280, Schloss 390 | Normale Tage=erste 30 Min. frei, Tag 5 Euro | Wasserspieltage=8,50 Euro (9.30 bis 15 Uhr) | Shuttle=2 Euro je Fahrt | Ohne Auto=Tram 1 und 4, Bus 22 und 23
 weiter: wasserspiele-kassel, herkules-kassel, bergpark-wilhelmshoehe
 ---
 # Wilhelmshöhe Parkplatz: Parken am Bergpark und am Herkules
 
-Mit dem Auto zum [Bergpark Wilhelmshöhe](/bergpark-wilhelmshoehe/) parkst du entweder oben am Herkules oder unten am Schloss, in den Park selbst fährt kein Auto. Welcher Platz besser passt, hängt davon ab, wo du starten willst. An Wasserspieltagen lohnt sich oft der Umstieg auf Bus und Tram.
+Mit dem Auto zum [Bergpark Wilhelmshöhe](/bergpark-wilhelmshoehe/) parkst du entweder oben am Herkules oder unten am Schloss, in den Park selbst fährt kein Auto. Welcher Platz besser passt, hängt davon ab, wo du starten willst.
 
 ## Wie viele Parkplätze gibt es am Bergpark?
 
@@ -21,7 +21,7 @@ Es gibt zwei Parkplätze: Am Herkules sind es 280 Plätze, am Schloss 390.
 | Parkplatz Herkules Besucherzentrum | oben, hinter dem Herkules | 280 | [Herkules](/herkules-kassel/), Besucherzentrum, Start der Wasserspiele |
 | Parkplatz Schloss Wilhelmshöhe | unten, unterhalb des Schlosses | 390 | [Schloss Wilhelmshöhe](/schloss-wilhelmshoehe/), Große Fontäne, unterer Bergpark |
 
-Beide liegen an der Straße Schlosspark: der untere direkt am Schloss unter Schlosspark 1, der obere beim Besucherzentrum Herkules unter Schlosspark 28. Wie voll die beiden Plätze gerade sind, zeigt die Stadt Kassel live auf ihrer Seite zum Parken am Bergpark. Für beide gelten dieselben Preise. Plätze für Menschen mit Schwerbehindertenparkausweis gibt es.
+Der untere Platz liegt direkt am Schloss, der obere beim Besucherzentrum Herkules. Nach letztem Stand liegen beide an der Straße Schlosspark, der untere unter Schlosspark 1, der obere ohne eigene Hausnummer; prüf die Adresse vor dem Losfahren. Wie stark die beiden Plätze gerade belegt sind, zeigt die Stadt Kassel live auf ihrer Seite zum Parken am Bergpark. Plätze für Menschen mit Schwerbehindertenparkausweis gibt es.
 
 ## Parken am Herkules oder am Schloss?
 
@@ -32,9 +32,9 @@ Die [Wasserspiele](/wasserspiele-kassel/) laufen von oben nach unten: Start um 1
 
 Bergauf zu Fuß brauchst du vom Schloss-Plateau zum Herkules etwa 1,5 Stunden über Wege und Treppen.
 
-## Was wird an Wasserspieltagen voll?
+## Parken an Wasserspieltagen
 
-An Wasserspieltagen kommst du am besten früh, wenn du einen Platz willst. Wie stark die Parkplätze gerade belegt sind, zeigt die Live-Anzeige der Stadt. Zu den [Beleuchteten Wasserspielen](/beleuchtete-wasserspiele/) sollten Autofahrer außerhalb des Bergparks parken und auf Bus und Bahn umsteigen.
+Für einen guten Platz an den Wasserspielen selbst lohnt es sich, früh da zu sein. Ob auf den Parkplätzen noch etwas frei ist, verrät dir vor der Abfahrt die Live-Anzeige der Stadt. Zu den [Beleuchteten Wasserspielen](/beleuchtete-wasserspiele/) im September 2026 hieß es für Autofahrer: außerhalb des Bergparks parken und auf Bus und Bahn umsteigen. Ob das für die nächsten Termine wieder so gilt, steht noch nicht fest.
 
 ## Praktisches: Preise, Shuttle und Bus
 
@@ -50,9 +50,9 @@ An normalen Tagen sind die ersten 30 Minuten frei und der ganze Tag kostet 5 Eur
 | Wasserspieltage, 9.30 bis 15 Uhr | 8,50 Euro | 6,50 Euro | 11,50 Euro | 21,50 Euro |
 | Wasserspieltage, 6.30 bis 9.30 Uhr und nach 15 Uhr | normaler Tarif | – | – | – |
 
-An normalen Tagen gibt es nur einen Tarif ohne Unterscheidung nach Fahrzeug. Der Wohnmobil-Tarif an Wasserspieltagen gilt ohne Übernachtung. Wasserspieltage sind vom 1. Mai bis 3. Oktober die Mittwoche, Sonntage und hessischen Feiertage. Die Saison 2026 ist vorbei; 2027 laufen die Wasserspiele vom 1. Mai bis 3. Oktober.
+Der Wohnmobil-Tarif an Wasserspieltagen gilt ohne Übernachtung. Wasserspieltage sind vom 1. Mai bis 3. Oktober die Mittwoche, Sonntage und hessischen Feiertage. Die Saison 2026 ist vorbei; 2027 laufen die Wasserspiele vom 1. Mai bis 3. Oktober.
 
-**Parkschein als Busticket.** An Wasserspieltagen gilt der Parkschein als KombiTicket für bis zu 7 Personen. Wie weit es reicht, ist uneinheitlich angegeben: nur Bus 23, die Buslinien 23 und 24 oder alle Busse und Bahnen der KVG. Bus 23, der die Parkplätze unten am Park und am Herkules verbindet, ist in jedem Fall dabei. Verkauft wird dieser Parkschein vom Aufsichtspersonal an den Parkplätzen Schloss Wilhelmshöhe und Herkules sowie an der Kreisstraße 6. Auch an den Abenden der Beleuchteten Wasserspiele galt 2026 der Wasserspieltag-Tarif mit KombiTicket.
+**Parkschein als Busticket.** An Wasserspieltagen gilt der Parkschein als KombiTicket für bis zu 7 Personen im Bus 23, der die Parkplätze unten am Park und am Herkules verbindet. Verkauft wird dieser Parkschein vom Aufsichtspersonal an den Parkplätzen Schloss Wilhelmshöhe und Herkules sowie an der Kreisstraße 6. Auch an Tagen mit Beleuchteten Wasserspielen gilt der Parkschein als KombiTicket für Bus 23. Welcher Preis abends gilt, ist nicht eindeutig angegeben: Die Preisliste nennt 8,50 Euro nur für 9.30 bis 15 Uhr, danach den normalen Tarif. Frag im Zweifel vor Ort nach.
 
 ### Was kostet der Bergparkshuttle?
 
@@ -72,15 +72,15 @@ Fahrplanänderungen meldet die NVV-App.
 
 ### Ist es möglich, am Bergpark Wilhelmshöhe kostenlos zu parken?
 
-Nur kurz: An normalen Tagen sind die ersten 30 Minuten auf den Parkplätzen am Herkules und am Schloss frei, danach kostet es mindestens 2 Euro. Mit dem Abriss vom Parkschein bekommst du in der Gastronomie von Hessen Kassel Heritage ab 15 Euro Verzehr einen Gutschein für kostenloses Parken beim nächsten Besuch.
+Nur kurz: An normalen Tagen sind beim Parken am Bergpark die ersten 30 Minuten frei, danach kostet es mindestens 2 Euro. Mit dem Abriss vom Parkschein bekommst du in der Gastronomie von Hessen Kassel Heritage ab 15 Euro Verzehr einen Gutschein für kostenloses Parken beim nächsten Besuch.
 
 ### Was kostet der Parkplatz am Herkules?
 
 An normalen Tagen 2 Euro für 2 Stunden, 3 Euro für 4 Stunden und 5 Euro für den Tag, die ersten 30 Minuten sind frei. An Wasserspieltagen kostet ein Pkw zwischen 9.30 und 15 Uhr 8,50 Euro.
 
-### Wie hoch sind die Parkgebühren am Schloss Wilhelmshöhe?
+### Wie hoch sind die Parkgebühren am Bergpark Wilhelmshöhe?
 
-An normalen Tagen sind die ersten 30 Minuten frei, danach kosten 2 Stunden 2 Euro, 4 Stunden 3 Euro und der ganze Tag 5 Euro. An Wasserspieltagen zahlst du zwischen 9.30 und 15 Uhr 8,50 Euro für den Pkw. Am Herkules gelten dieselben Preise.
+An normalen Tagen sind die ersten 30 Minuten frei, danach kosten 2 Stunden 2 Euro, 4 Stunden 3 Euro und der ganze Tag 5 Euro. An Wasserspieltagen zahlst du zwischen 9.30 und 15 Uhr 8,50 Euro für den Pkw, davor und danach gilt der normale Tarif.
 
 ### Wie komme ich mit öffentlichen Verkehrsmitteln zum Herkules?
 
@@ -100,33 +100,32 @@ Zur Wahl stehen nur die Parkplätze am Herkules und unterhalb von Schloss Wilhel
 
 ### Wo parke ich für die Wasserspiele?
 
-Am Herkules, wenn du am Start sein willst, oder unten am Schloss, wenn du mit Bus 23 hinauffährst und dem Wasser zurück zum Auto folgst. An Wasserspieltagen kommst du am besten früh.
+Am Herkules, wenn du am Start sein willst, oder unten am Schloss, wenn du mit Bus 23 hinauffährst und dem Wasser zurück zum Auto folgst. Wie stark die Plätze gerade belegt sind, zeigt die Stadt live.
 
 ### Ist der Bergpark selbst kostenlos?
 
-Ja, der Bergpark ist ganzjährig kostenfrei zugänglich, auch die Wasserspiele kosten keinen Eintritt. Geld kosten nur Parken und Museen.
+Ja, der Bergpark ist ganzjährig kostenfrei zugänglich, auch die Wasserspiele kosten keinen Eintritt. Geld kostet nur das Drumherum, etwa der Parkplatz oder der Bergparkshuttle.
 
 ### Wie weit ist es vom Schloss zur Tram?
 
-0,8 Kilometer, rund 10 Minuten zu Fuß bis zur Endhaltestelle Wilhelmshöhe (Park) der Tram 1.
+Nach letztem Stand rund 800 Meter, etwa 10 Minuten reine Gehzeit bis zur Endhaltestelle Wilhelmshöhe (Park) der Tram 1. Die Zeit ist ohne Steigung gerechnet, auf dem Rückweg zum Schloss geht es bergauf, plan also etwas mehr ein.
 
 ### Wo ist der Parkplatz Schlosspark in Kassel?
 
-Unter Schlosspark 1 liegt der Parkplatz Schloss Wilhelmshöhe mit 390 Plätzen, unten im Bergpark und direkt am Schloss. Er passt, wenn du am Schloss oder an der Großen Fontäne anfangen willst; zum Herkules geht es von hier bergauf. Auch der obere Parkplatz am Herkules liegt an der Straße Schlosspark.
+Der Parkplatz Schloss Wilhelmshöhe mit 390 Plätzen liegt unten im Bergpark, direkt am Schloss, nach letztem Stand unter der Adresse Schlosspark 1. Er passt, wenn du am Schloss oder an der Großen Fontäne anfangen willst; zum Herkules geht es von hier bergauf. Der obere Parkplatz liegt am Herkules beim Besucherzentrum.
 
 ### Welche Adresse gebe ich fürs Navi ein?
 
-Für den Parkplatz am Schloss gibst du Schlosspark 1 in Kassel ein, er liegt direkt am Schloss Wilhelmshöhe. Für den Parkplatz am Herkules nimmst du das Besucherzentrum Herkules, Schlosspark 28, 34131 Kassel, und folgst der Beschilderung „Herkules“.
+Für den Parkplatz am Schloss führt dich nach letztem Stand Schlosspark 1 in Kassel ans Ziel, er liegt direkt am Schloss Wilhelmshöhe. Der Parkplatz am Herkules hat nach letztem Stand keine eigene Hausnummer: Gib als Ziel „Herkules Besucherzentrum“ ein und folge vor Ort der Beschilderung „Herkules“. Prüf das Ziel vor dem Losfahren kurz in deiner Navi-App.
 
 ## Quellen
 
-- [Stadt Kassel, Parken am Bergpark Wilhelmshöhe](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/parken-am-bergpark-wilhelmshoehe.php), abgerufen 01.11.2026
-- [Stadt Kassel, Anreise mit dem ÖPNV](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/anreise-mit-dem-oepnv.php), abgerufen 01.11.2026
+- [Stadt Kassel, Parken am Bergpark Wilhelmshöhe](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/parken-am-bergpark-wilhelmshoehe.php), abgerufen 01.12.2026
+- [Stadt Kassel, Anreise mit dem ÖPNV](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/anreise-mit-dem-oepnv.php), abgerufen 01.12.2026
 - [Stadt Kassel, Anreise](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise.php), abgerufen 01.11.2026
 - [Stadt Kassel, Wasserspiele](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/wasserspiele.php), abgerufen 01.11.2026
 - [Stadt Kassel, Pressemitteilung Beleuchtete Wasserspiele im September](https://www.kassel.de/pressemitteilungen/kassel-marketing/beleuchtete-wasserspiele-im-september.php), abgerufen 01.11.2026
 - [Hessen Kassel Heritage, Wasserspiele](https://www.heritage-kassel.de/besuch/wasserspiele), abgerufen 01.11.2026
-- [NVV, KombiTicket](https://www.nvv.de/tickets/weitere-tickets/kombiticket), abgerufen 01.11.2026
 - [hessenschau.de, Wasserspiele in Kassel](https://www.hessenschau.de/freizeit/wasserspiele-in-kassel-gestartet-tipps-fuer-die-historische-wasser-show-v2,wasserspiele-bergpark-kassel-102.html), abgerufen 01.11.2026
 - [OpenStreetMap-Routing, Fußwege](https://routing.openstreetmap.de), abgerufen 15.10.2026
 - [Visit Kassel, Parkplatz Schloss Wilhelmshöhe](https://visit.kassel.de/poi/parkplatz-schloss-wilhelmshoehe-bergpark), abgerufen 01.11.2026

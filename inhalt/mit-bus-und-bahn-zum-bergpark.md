@@ -4,8 +4,8 @@ beschreibung: Vom Bahnhof Kassel-Wilhelmshöhe mit Tram und Bus zum Herkules, Sc
 slug: mit-bus-und-bahn-zum-bergpark
 kurz: Bus und Bahn
 bild: tram-wilhelmshoehe-park.jpg
-stand: 2026-10-20
-blick: Zum Herkules=Tram 4 + Bus 22, rund 20 Min. | Zum Schloss=Tram 1, 6 Min. + 10 Min. Fußweg | Schlossshuttle=Linie 24, täglich 10 bis 18 Uhr | Einzelfahrt=3,40 Euro (Stadt Kassel) | KasselCard=24 Std. 10 Euro für 1 bis 2 Personen
+stand: 2026-12-01
+blick: Zum Herkules=Tram 4 + Bus 22, rund 10 + 7 Min. plus Umstieg | Zum Schloss=Tram 1, 6 Min. + 10 Min. Fußweg | Schlossshuttle=Linie 24, täglich 10 bis 18 Uhr (Stand 2026) | Einzelfahrt=3,40 Euro (Stadt Kassel) | KasselCard=24 Std. 10 Euro für 1 bis 2 Personen
 weiter: parken-bergpark-wilhelmshoehe, wasserspiele-kassel, herkules-kassel
 ---
 # Vom Bahnhof Wilhelmshöhe zum Herkules: mit Bus und Bahn zum Bergpark
@@ -16,32 +16,34 @@ Du kommst mit dem ICE in Kassel an und willst in den Bergpark? Dann bist du scho
 
 | Ziel | Linie ab Bahnhof Wilhelmshöhe | Umstieg | Fahrzeit |
 |---|---|---|---|
-| [Herkules](/herkules-kassel/) und Besucherzentrum | Tram 4 bis Druseltal | Bus 22 bis Herkules | 10 Min. + rund 7 Min. |
+| [Herkules](/herkules-kassel/) und Besucherzentrum | Tram 4 bis Druseltal | Bus 22 bis Herkules | rund 10 Min. + rund 7 Min., plus Wartezeit |
 | [Schloss Wilhelmshöhe](/schloss-wilhelmshoehe/), Große Fontäne | Tram 1 bis Wilhelmshöhe (Park) | zu Fuß 0,8 km | 6 Min. + 10 Min. |
-| Schloss direkt | Linie 24 ab Bussteig A | – | täglich 10 bis 18 Uhr, alle 30 Min. |
+| Schloss direkt | Linie 24 ab Bussteig A | – | täglich 10 bis 18 Uhr (Stand 2026), alle 30 Min. |
 | [Löwenburg](/loewenburg-kassel/) | Tram 1 bis Wilhelmshöhe (Park) | zu Fuß 1,7 km bergauf | 6 Min. + Fußweg |
 
-Am Bahnhof halten die Straßenbahnlinien 1, 3, 4 und 7 sowie die RegioTram RT5. Für den Bergpark brauchst du nur die 1 und die 4.
+Am Bahnhof halten die Straßenbahnlinien 1, 3, 4 und 7 sowie die RegioTram RT5. Von den Straßenbahnen brauchst du für den Bergpark die 1 und die 4, dazu kommen die Busse 22, 23 und 24.
+
+> Alle Takte und Fahrzeiten auf dieser Seite stammen aus dem Fahrplan 2026. Im Dezember wechselt der Fahrplan, prüf deine Verbindung vor der Fahrt in der NVV-App.
 
 ## Wie komme ich vom Bahnhof Wilhelmshöhe zum Herkules?
 
-Mit der Tram 4 Richtung Druseltal bis zur Endhaltestelle, das dauert rund 10 Minuten. Dort steigst du in den Bus 22, der halbstündlich in etwa 7 Minuten zum Herkules hinauffährt. Die Tram 4 fährt werktags bis 20 Uhr und sonntags von 12 bis 15 Uhr alle 15 Minuten, sonst halbstündlich. Plane also die Wartezeit auf den Bus mit ein. Zurück hinunter fährt der Bus 22 an Sonn- und Feiertagen nur stündlich.
+Mit der Tram 4 Richtung Druseltal bis zur Endhaltestelle, das dauert laut Fahrplan rund 10 Minuten. Dort steigst du in den Bus 22, der Richtung Herkules halbstündlich fährt und etwa 7 Minuten braucht. Nicht jede Fahrt hält am Herkules, und einzelne Fahrten sind Anrufsammeltaxis, die du vorher bestellen musst. Schau deshalb vorher in die Auskunft. Die Tram 4 fährt werktags bis 20 Uhr und sonntags von 12 bis 15 Uhr alle 15 Minuten, sonst halbstündlich. Plane also die Wartezeit auf den Bus mit ein. Zurück hinunter fährt der Bus 22 an Sonn- und Feiertagen laut Fahrplan 2026 nur stündlich.
 
-Oben stehst du am Herkules und hast die ganze Stadt unter dir. Von hier läuft es sich am schönsten: bergab durch den Park, an Kaskaden, Teufelsbrücke und Aquädukt vorbei bis zum Schloss.
+Oben stehst du am Herkules und hast die ganze Stadt unter dir. Von hier geht es zu Fuß bergab durch den Park, an Kaskaden, Teufelsbrücke und Aquädukt vorbei bis zum Schloss.
 
 ## Wie komme ich zum Schloss und zur Großen Fontäne?
 
 ![Straßenbahn in Kassel](strassenbahn-friedrichsplatz.jpg)
 
-Die Tram 1 bringt dich in 6 Minuten zur Endhaltestelle Wilhelmshöhe (Park). Von dort sind es 0,8 Kilometer, rund 10 Minuten zu Fuß, bis zum Schloss. Bequemer geht es mit der Linie 24: Sie fährt täglich von 10 bis 18 Uhr alle 30 Minuten vom Bahnhof (Bussteig A) über Wilhelmshöhe (Park) bis vor das Schloss. In den kleinen Bussen der Linie 24 mit Platz für bis zu fünf Personen gibt es keinen Ticketautomaten, kauf dein Ticket also vorher, am einfachsten in der App.
+Die Tram 1 bringt dich in 6 Minuten zur Endhaltestelle Wilhelmshöhe (Park). Von dort sind es 0,8 Kilometer, rund 10 Minuten zu Fuß, bis zum Schloss. Bequemer geht es mit der Linie 24: Sie fährt nach letztem Stand täglich von 10 bis 18 Uhr alle 30 Minuten vom Bahnhof (Bussteig A) über Wilhelmshöhe (Park) bis vor das Schloss. In den kleinen Bussen der Linie 24 mit Platz für bis zu fünf Personen bekommst du nur ein Kurzstreckenticket. Brauchst du ein anderes Ticket, kauf es vorher, am einfachsten in der App.
 
-Lieber zu Fuß? Vom Bahnhof bis zum Schloss sind es 2,6 Kilometer, gut eine halbe Stunde.
+Lieber zu Fuß? Vom Bahnhof bis zum Schloss sind es 2,6 Kilometer, rund 35 Minuten, Steigungen nicht eingerechnet.
 
 ## Was ist an Wasserspieltagen anders?
 
 Vom 1. Mai bis 3. Oktober laufen mittwochs, sonntags und an hessischen Feiertagen die [Wasserspiele](/wasserspiele-kassel/). Dann fährt zusätzlich der Bus 23 alle 10 bis 30 Minuten von Wilhelmshöhe (Park) über Druseltal zum Herkules, und die Tram 1 fährt von 10.30 bis 17.15 Uhr alle 15 Minuten. Der Bergparkshuttle pendelt von 10 bis 17 Uhr vom Parkplatz Wilhelmshöhe zum Schloss, zu den unteren Stationen und zur Löwenburg, die einfache Fahrt kostet 2 Euro.
 
-Unser Rat für diese Tage: mit Tram 1 und Bus 23 hinauf zum Herkules, dann dem Wasser zu Fuß bergab folgen und an Wilhelmshöhe (Park) wieder in die Tram steigen. So musst du keinen Meter bergauf laufen.
+Unser Rat für diese Tage: mit Tram 1 und Bus 23 hinauf zum Herkules, dann dem Wasser zu Fuß bergab folgen und an Wilhelmshöhe (Park) wieder in die Tram steigen. Dem Wasser nach sind es bis zum Schloss rund 2,3 Kilometer talwärts.
 
 ## Welches Ticket brauche ich?
 
@@ -52,19 +54,19 @@ Unser Rat für diese Tage: mit Tram 1 und Bus 23 hinauf zum Herkules, dann dem W
 | MultiTicket Stadt Kassel | 11,40 Euro | bis 5 Personen, davon höchstens 2 ab 18 Jahren, 24 Stunden |
 | KasselCard | 10 Euro (24 Std.), 14 Euro (72 Std.) | 1 bis 2 Personen, Bus, Tram und Zug im KasselPlus-Gebiet |
 
-Das MultiTicket gilt ab Freitag 14 Uhr das ganze Wochenende. Die KasselCard lohnt sich, wenn du auch in den Herkules, die Löwenburg oder die [Grimmwelt](/grimmwelt-kassel/) willst: Dort und bei über 30 weiteren Partnern bekommst du Ermäßigung, dazu auf die Führung zu den Wasserspielen.
+Das MultiTicket gilt ab Freitag 14 Uhr das ganze Wochenende. Mit der KasselCard bekommst du außer der freien Fahrt Ermäßigungen bei über 30 Partnern, darunter Herkules, Löwenburg und [Grimmwelt](/grimmwelt-kassel/), dazu auf die Führung zu den Wasserspielen. Die KasselCard-Preise gelten nach letztem Stand bis Ende Februar 2027.
 
-Mit dem Deutschlandticket fährst du in allen Bussen und Trams im NVV ohne Aufpreis, also auch zum Herkules. Kinder unter 7 Jahren, die noch nicht zur Schule gehen, fahren in Begleitung kostenlos mit, ebenso Fahrrad und Hund. Für nur eine kurze Strecke von bis zu vier Haltestellen ohne Umsteigen reicht die Kurzstrecke für 2,20 Euro.
+Das Deutschlandticket gilt im NVV in allen Bussen und Trams, im Bus 22 zum Herkules ohne Zuschlag. Für die Linien 23 und 24 ist das nicht eigens ausgewiesen, frag dort zur Sicherheit kurz nach. Kinder unter 7 Jahren, die noch nicht zur Schule gehen, fahren in Begleitung kostenlos mit. Fahrrad und Hund nimmst du in der Regel kostenlos mit, das letzte Wort hat aber das Personal: Wird es voll, kann es die Mitnahme ablehnen. Für nur eine kurze Strecke von bis zu vier Haltestellen ohne Umsteigen reicht die Kurzstrecke für 2,20 Euro.
 
 ## Wie komme ich abends zurück?
 
-Die letzte Tram 1 verlässt Wilhelmshöhe (Park) laut Fahrplan 2026 um 23.06 Uhr, auch an Sonn- und Feiertagen, und ist um 23.15 Uhr am Bahnhof Wilhelmshöhe. Ab Druseltal fährt die Tram 4 sonn- und feiertags zuletzt um 23.34 und 23.59 Uhr. Vom Herkules hinunter fährt der Bus 22 an Sonn- und Feiertagen zuletzt regulär um 19.21 Uhr bis Druseltal, später nur noch als Anrufsammeltaxi. Manche Fahrten der Linie 22 fahren als Anrufsammeltaxi, das du bis 15 Minuten vorher unter 0800-939-0800 bestellst. Im Dezember wechselt der Fahrplan; die aktuelle Verbindung zeigt die NVV-App. Wanderst du auf dem Kassel-Steig, findest du die passenden Haltestellen unter [Kassel-Steig mit Bus und Tram](/kassel-steig-bus-tram/).
+Die letzte Tram 1 verlässt Wilhelmshöhe (Park) laut Fahrplan 2026 um 23.06 Uhr, auch an Sonn- und Feiertagen, und fährt um 23.15 Uhr am Bahnhof Wilhelmshöhe ab. Ab Druseltal fährt die Tram 4 sonn- und feiertags zuletzt um 23.34 und 23.59 Uhr. Vom Herkules hinunter fährt der Bus 22 an Sonn- und Feiertagen zuletzt regulär um 19.21 Uhr bis Druseltal, später nur noch als Anrufsammeltaxi. Manche Fahrten der Linie 22 fahren als Anrufsammeltaxi, das du bis 15 Minuten vorher unter 0800-939-0800 bestellst. Im Dezember wechselt der Fahrplan; die aktuelle Verbindung zeigt die NVV-App. Wanderst du auf dem Kassel-Steig, findest du die passenden Haltestellen unter [Kassel-Steig mit Bus und Tram](/kassel-steig-bus-tram/).
 
 ## Häufige Fragen
 
 ### Wie komme ich mit öffentlichen Verkehrsmitteln zum Herkules?
 
-Vom Bahnhof Wilhelmshöhe mit der Tram 4 bis Druseltal und von dort mit dem Bus 22 zum Herkules, zusammen knapp 20 Minuten ohne Wartezeit. An Wasserspieltagen fährt zusätzlich der Bus 23 ab Wilhelmshöhe (Park).
+Vom Bahnhof Wilhelmshöhe mit der Tram 4 bis Druseltal und von dort mit dem Bus 22 zum Herkules. Laut Fahrplan 2026 braucht die Tram rund 10 und der Bus rund 7 Minuten, dazu kommt die Wartezeit beim Umsteigen. An Wasserspieltagen fährt zusätzlich der Bus 23 ab Wilhelmshöhe (Park).
 
 ### Welche Straßenbahn fährt nach Wilhelmshöhe?
 
@@ -88,15 +90,15 @@ Nur an Wasserspieltagen: Dann fährt der Bergparkshuttle für 2 Euro vom Parkpla
 
 ### Fährt der Bus 22 auch außerhalb der Wasserspieltage?
 
-Ja, der Bus 22 fährt nach normalem Fahrplan, Richtung Herkules halbstündlich; nur der Bus 23 fährt allein an Wasserspieltagen. An Sonn- und Feiertagen fährt der Bus 22 bergab nur stündlich, im Fahrplan 2026 steht die letzte reguläre Fahrt ab Herkules um 19.21 Uhr, schau vor der Fahrt kurz in die Auskunft.
+Ja, der Bus 22 fährt nach normalem Fahrplan, Richtung Herkules halbstündlich; nur der Bus 23 fährt allein an Wasserspieltagen. Nicht jede Fahrt des Bus 22 hält am Herkules, einzelne fahren als Anrufsammeltaxi. An Sonn- und Feiertagen fährt der Bus 22 bergab nur stündlich, im Fahrplan 2026 steht die letzte reguläre Fahrt ab Herkules um 19.21 Uhr, schau vor der Fahrt kurz in die Auskunft.
 
 ### Darf mein Hund mit in Bus und Tram?
 
-Ja, im NVV fährt der Hund kostenlos mit, an der Leine. Mehr zu Regeln im Bergpark steht unter [Kassel mit Hund](/kassel-mit-hund/).
+In der Regel ja: Im NVV fährt der Hund kostenlos mit, an der Leine. Ob er mitfährt, entscheidet das Personal; gefährliche Hunde brauchen einen Maulkorb, und Rassen aus § 2 der Hundeverordnung dürfen nicht mit. Mehr zu Regeln im Bergpark steht unter [Kassel mit Hund](/kassel-mit-hund/).
 
 ## Quellen
 
-- [Stadt Kassel, Anreise mit dem ÖPNV zum Bergpark](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/anreise-mit-dem-oepnv.php), abgerufen 09.10.2026
+- [Stadt Kassel, Anreise mit dem ÖPNV zum Bergpark](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/anreise-mit-dem-oepnv.php), abgerufen 01.12.2026
 - [Stadt Kassel, Anreise](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise.php), abgerufen 09.10.2026
 - [Hessen Kassel Heritage, Wasserspiele](https://www.heritage-kassel.de/besuch/wasserspiele), abgerufen 09.10.2026
 - [KVG, Fahrplan Tram 1 (2026)](https://www.kvg.de/fileadmin/kvg/Dokumente/Plaene/Fahrplan/Tram/2026/Tram_1_2026.pdf), abgerufen 15.10.2026

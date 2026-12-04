@@ -4,8 +4,8 @@ beschreibung: Parkhäuser in der Kasseler Innenstadt mit Plätzen und Öffnungsz
 slug: parken-kassel-innenstadt
 kurz: Parken Innenstadt
 bild: parkhaus-blick-innenstadt.jpg
-stand: 2026-11-17
-blick: Größte Tiefgarage=Friedrichsplatz, 980 Plätze | Rund um die Uhr=Kurfürsten Galerie und Galeria | Straßenrand Zentrum=2 Euro je Stunde, höchstens 3 Stunden | Sonntags=am Straßenrand im Zentrum frei | Umweltzone=keine
+stand: 2026-12-01
+blick: Größte Tiefgarage=Friedrichsplatz, 980 Plätze | Rund um die Uhr=Kurfürsten Galerie und Galeria | Straßenrand Zentrum=2 Euro je Stunde, höchstens 3 Stunden | Sonntags=am Straßenrand im Zentrum frei
 weiter: parken-bahnhof-wilhelmshoehe, parken-bergpark-wilhelmshoehe, weihnachtsmarkt-kassel
 ---
 # Parkhaus Kassel: wo du in der Innenstadt am besten parkst
@@ -24,13 +24,13 @@ Alle liegen wenige Gehminuten von der Fußgängerzone entfernt. Welches gerade P
 | Parkplatz Rathaus | Karlsplatz | 228 | Mo bis Do ab 17 Uhr, Fr ab 13 Uhr, So ab 9 Uhr |
 | City Point | Mauerstraße, Ecke Hedwigstraße | 220 | Mo bis Sa 7 bis 21.15 Uhr |
 | Galeria | Neue Fahrt 7 | 210 | rund um die Uhr |
-| Martinskirche | Oberste Gasse | 113 | Mo bis Sa 6.30 bis 22 Uhr |
+| Martinskirche | Oberste Gasse | 113 | Mo bis Sa 6.30 bis 24 Uhr |
 
-Die **Tiefgarage Friedrichsplatz** ist die größte und liegt mitten zwischen Fridericianum, Staatstheater und Königsstraße. Sie erkennt dein Kennzeichen bei der Einfahrt, hat Frauen-, Eltern-Kind- und Behindertenplätze, einen Aufzug und Ladestationen für E-Autos und E-Bikes. Die Einfahrt ist 2,10 Meter hoch. Mit der Online-ParkCard der Parkhausgesellschaft ist die erste halbe Stunde frei, danach kostet jede angefangene Stunde 2 Euro.
+Die **Tiefgarage Friedrichsplatz** ist die größte und liegt mitten zwischen Fridericianum, Staatstheater und Königsstraße. Sie erkennt dein Kennzeichen bei der Einfahrt, hat Frauen-, Eltern-Kind- und Behindertenplätze, einen Aufzug und Ladestationen für E-Autos und E-Bikes. Die Einfahrt ist 2,10 Meter hoch. Mit der Online-ParkCard der Parkhausgesellschaft ist nach letztem Stand die erste halbe Stunde frei, danach kostet jede angefangene Stunde 2 Euro; den aktuellen Tarif prüfst du am besten vor dem Besuch.
 
 Im **Parkhaus Galeria** an der Neuen Fahrt zahlst du am Automaten oder online, das geht noch bis 48 Stunden nach dem Parken. Die **Kurfürsten Galerie** ist mit 1,95 Metern Einfahrtshöhe die niedrigste. Mit einem Transporter passt am ehesten der Parkplatz Rathaus, seine Einfahrt am Karlsplatz ist 3,60 Meter hoch. Ins **Parkhaus Wilhelmsstraße** am Kino kommst du auch spät abends noch hinein und wieder heraus.
 
-Die übrigen Parkhäuser haben eigene Tarife ihrer Betreiber.
+Auf dem **Parkplatz Rathaus** zahlst du dieselben Gebühren wie am Straßenrand in der Zone Zentrum, er wird von der Stadt betrieben. Die Preise der übrigen Parkhäuser legen ihre Betreiber fest, schau dafür vor dem Besuch auf deren Seiten.
 
 ## Parken am Straßenrand: Zonen und Gebühren
 
@@ -44,17 +44,17 @@ Am Straßenrand gilt in der Innenstadt die Zone Zentrum. Hier zahlst du montags 
 
 Du kannst am Automaten zahlen oder per Handyparken, dann minutengenau. Die Zonennummer steht am Automaten, für das Zentrum ist es 341051. Gekennzeichnete Elektroautos parken mit ausgelegter Parkscheibe noch bis Ende 2026 gebührenfrei.
 
-Seit Mai 2026 weitet die Stadt die gebührenpflichtigen Zonen Stadtteil für Stadtteil aus. Achte deshalb auch außerhalb der Innenstadt auf Automaten und Schilder.
+Nach letztem Stand weitet die Stadt die gebührenpflichtigen Zonen nach und nach auf weitere Stadtteile aus. Achte deshalb auch außerhalb der Innenstadt auf Automaten und Schilder.
 
 ## Parken am Sonntag
 
-Sonntags ist der Straßenrand im Zentrum und in der Zone II frei. Ausnahmen sind der Auedamm und der Willy-Brandt-Platz am Bahnhof Wilhelmshöhe, dort zahlst du auch am Sonntag. Bei den Parkhäusern haben City Point und Martinskirche sonntags geschlossen, die Tiefgarage Friedrichsplatz öffnet um 9 Uhr, die Wilhelmsstraße um 11 Uhr.
+Sonntags ist der Straßenrand im Zentrum und in der Zone II frei. Ausnahmen sind der Auedamm, der Willy-Brandt-Platz am Bahnhof Wilhelmshöhe und die Berta-von-Suttner-Straße in Bad Wilhelmshöhe, dort zahlst du auch am Sonntag von 9 bis 18 Uhr. Bei den Parkhäusern haben City Point und Martinskirche sonntags geschlossen, die Tiefgarage Friedrichsplatz öffnet um 9 Uhr, die Wilhelmsstraße um 11 Uhr.
 
 ## Park and Ride: Auto stehen lassen, mit der Tram in die Stadt
 
 ![Straßenbahn am Friedrichsplatz](strassenbahn-friedrichsplatz.jpg)
 
-Wenn du dir die Parkplatzsuche ganz sparen willst, stell das Auto am Stadtrand ab. Visit Kassel nennt fünf Park-and-Ride-Plätze:
+Wenn du dir die Parkplatzsuche ganz sparen willst, stell das Auto am Stadtrand ab. Fünf Park-and-Ride-Plätze liegen in der Stadt und im nahen Umland:
 
 - Auestadion, Damaschkestraße 35
 - Ihringshäuser Straße, Linderweg 53, an der Straßenbahnhaltestelle Ihringshäuser Straße
@@ -62,15 +62,15 @@ Wenn du dir die Parkplatzsuche ganz sparen willst, stell das Auto am Stadtrand a
 - Bahnhof Niedervellmar, Kasseler Straße 1 in Vellmar
 - Papierfabrik, Leipziger Straße 24 in Kaufungen
 
-Vom Bahnhof Wilhelmshöhe fahren die Linien 1, 3 und 4 direkt zum Friedrichsplatz. Auf dem Graf-Bernadotte-Platz dort kostet ein ganzer Tag 5 Euro, eine Woche 15 Euro. Noch günstiger ist die Leister'sche Wiese am Platz der Deutschen Einheit mit 1 Euro pro Tag. Mehr zum Parken rund um den ICE-Bahnhof steht unter [Parken am Bahnhof Wilhelmshöhe](/parken-bahnhof-wilhelmshoehe/).
+Vom Bahnhof Wilhelmshöhe fahren die Linien 1, 3 und 4 direkt zum Friedrichsplatz. Auf dem Graf-Bernadotte-Platz dort kostet ein ganzer Tag 5 Euro, eine Woche 15 Euro. Am Auestadion und an der Ihringshäuser Straße war das Parken nach letztem Stand kostenfrei, auf der Leister'schen Wiese am Platz der Deutschen Einheit kostet ein Tag nach letztem Stand 1 Euro. Eine Anhebung ist geplant, prüf die Preise deshalb vor dem Besuch. Mehr zum Parken rund um den ICE-Bahnhof steht unter [Parken am Bahnhof Wilhelmshöhe](/parken-bahnhof-wilhelmshoehe/).
 
 ## Umweltzone, Feste und Wohnmobil
 
-Eine Umweltzone gibt es in Kassel bisher nicht, eine Plakette brauchst du also nicht.
+Nach letztem Stand ist in Kassel keine Umweltzone eingeführt, eine Plakette brauchst du dann nicht. Prüf das vor der Fahrt kurz nach, falls sich etwas ändert.
 
 Bei Großveranstaltungen gelten eigene Tagessätze, für ein Auto im Stadtgebiet 5 Euro, am Bergpark 7 Euro. Rund um den Weihnachtsmarkt liegen unter anderem die Tiefgarage Friedrichsplatz, City Point und die Kurfürsten Galerie, alles Weitere zum Markt unter [Weihnachtsmarkt Kassel](/weihnachtsmarkt-kassel/). Wer zum Herkules oder zu den Wasserspielen will, parkt nicht in der Innenstadt, dafür gibt es eigene Parkplätze, siehe [Parken am Bergpark](/parken-bergpark-wilhelmshoehe/).
 
-Mit dem Wohnmobil passt du in kein Parkhaus. Ein Stellplatz liegt an der Giesenallee 9, gegenüber dem Campingplatz. Eine Nacht kostet in der Wintersaison bis 3. Januar 2027 16 Euro, reservieren kannst du nicht.
+Fürs Wohnmobil gibt es einen privat betriebenen Stellplatz an der Giesenallee 9, gegenüber dem Campingplatz. Eine Nacht kostet dort nach letztem Stand in der Wintersaison bis 3. Januar 2027 16 Euro, reservieren kannst du nicht. Preise und Bedingungen prüfst du vor dem Besuch beim Betreiber.
 
 ## Häufige Fragen
 
@@ -84,19 +84,19 @@ Die Kurfürsten Galerie und das Parkhaus Galeria an der Neuen Fahrt sind durchge
 
 ### Was kostet Parken in der Kasseler Innenstadt?
 
-Am Straßenrand in der Zone Zentrum zahlst du 2 Euro je Stunde, höchstens drei Stunden lang. In der Tiefgarage Friedrichsplatz ist mit der Online-ParkCard die erste halbe Stunde frei, danach kostet jede angefangene Stunde 2 Euro.
+Am Straßenrand in der Zone Zentrum zahlst du 2 Euro je Stunde, höchstens drei Stunden lang. In der Tiefgarage Friedrichsplatz ist mit der Online-ParkCard nach letztem Stand die erste halbe Stunde frei, danach kostet jede angefangene Stunde 2 Euro.
 
 ### Ist Parken in Kassel am Sonntag kostenlos?
 
-Am Straßenrand im Zentrum und in der Zone II ja, sonntags musst du dort nichts zahlen. Am Auedamm und am Willy-Brandt-Platz zahlst du auch sonntags.
+Am Straßenrand im Zentrum und in der Zone II ja, sonntags musst du dort nichts zahlen. Am Auedamm, am Willy-Brandt-Platz und in der Berta-von-Suttner-Straße in Bad Wilhelmshöhe zahlst du auch sonntags.
 
 ### Braucht man in Kassel eine Umweltplakette?
 
-Nein, Kassel hat bisher keine Umweltzone eingeführt, eine Plakette ist nicht nötig.
+Nach letztem Stand nicht, denn in Kassel ist bisher keine Umweltzone eingeführt. Prüf das vor der Fahrt kurz nach, falls sich etwas ändert.
 
 ### Wo kann man in Kassel günstig parken und mit der Tram in die Stadt fahren?
 
-Am günstigsten ist die Leister'sche Wiese mit 1 Euro pro Tag. Am Bahnhof Wilhelmshöhe kostet der Graf-Bernadotte-Platz 5 Euro am Tag, von dort fahren die Linien 1, 3 und 4 zum Friedrichsplatz.
+Nach letztem Stand kostenfrei waren die Park-and-Ride-Plätze am Auestadion und an der Ihringshäuser Straße, auf der Leister'schen Wiese am Platz der Deutschen Einheit kostet ein Tag nach letztem Stand 1 Euro; prüf die Preise vor dem Besuch. Am Bahnhof Wilhelmshöhe kostet der Graf-Bernadotte-Platz 5 Euro am Tag, von dort fahren die Linien 1, 3 und 4 zum Friedrichsplatz.
 
 ## Quellen
 
@@ -105,10 +105,10 @@ Am günstigsten ist die Leister'sche Wiese mit 1 Euro pro Tag. Am Bahnhof Wilhel
 - [Stadt Kassel, Parkhaus Kurfürsten Galerie](https://www.kassel.de/buerger/verkehr_und_mobilitaet/mit-dem-auto/inhaltsseiten/parken/parkhaus-kurfuersten-galerie.php), abgerufen 17.11.2026
 - [Stadt Kassel, Parkhaus City Point](https://www.kassel.de/buerger/verkehr_und_mobilitaet/mit-dem-auto/inhaltsseiten/parken/parkhaus-city-point.php), abgerufen 17.11.2026
 - [Stadt Kassel, Parkhaus Galeria](https://www.kassel.de/buerger/verkehr_und_mobilitaet/mit-dem-auto/inhaltsseiten/parken/parkhaus-galeria-kaufhof.php), abgerufen 17.11.2026
-- [Stadt Kassel, Parkhaus Martinskirche](https://www.kassel.de/buerger/verkehr_und_mobilitaet/mit-dem-auto/inhaltsseiten/parken/parkhaus-martinskirche.php), abgerufen 17.11.2026
+- [Stadt Kassel, Parkhaus Martinskirche](https://www.kassel.de/buerger/verkehr_und_mobilitaet/mit-dem-auto/inhaltsseiten/parken/parkhaus-martinskirche.php), abgerufen 01.12.2026
 - [Stadt Kassel, Parkhaus Wilhelmsstraße](https://www.kassel.de/buerger/verkehr_und_mobilitaet/mit-dem-auto/inhaltsseiten/parken/parkhaus-wilhelmsstrasse.php), abgerufen 17.11.2026
 - [Stadt Kassel, Parkplatz Rathaus](https://www.kassel.de/buerger/verkehr_und_mobilitaet/mit-dem-auto/inhaltsseiten/parken/parkplatz-rathaus.php), abgerufen 17.11.2026
-- [Stadt Kassel, Gebührenpflichtige Parkzonen](https://www.kassel.de/buerger/verkehr_und_mobilitaet/mit-dem-auto/inhaltsseiten/gebuehrenpflichte-parkzonen.php), abgerufen 17.11.2026
+- [Stadt Kassel, Gebührenpflichtige Parkzonen](https://www.kassel.de/buerger/verkehr_und_mobilitaet/mit-dem-auto/inhaltsseiten/gebuehrenpflichte-parkzonen.php), abgerufen 01.12.2026
 - [Stadt Kassel, Parkgebührenordnung](https://www.kassel.de/satzungen/3.18-parkgebuehrenordnung.php), abgerufen 17.11.2026
 - [Stadt Kassel, Feinstaubplakette](https://www.kassel.de/service/produkte/kassel/Buergeramt/kfz-zulassung/feinstaubplakette.php), abgerufen 17.11.2026
 - [Visit Kassel, Tiefgarage Friedrichsplatz](https://visit.kassel.de/en/poi/underground-car-park-friedrichsplatz), abgerufen 17.11.2026

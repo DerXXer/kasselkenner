@@ -4,13 +4,13 @@ beschreibung: Altstadt Kassel: was nach 1943 blieb, von Martinskirche bis Drusel
 slug: kassel-altstadt
 kurz: Altstadt
 bild: martinskirche-kassel.jpg
-stand: 2026-10-20
-blick: Zerstört=Nacht vom 22. auf den 23. Oktober 1943 | Erhalten=Martinskirche, Druselturm, Brüderkirche, Zwehrenturm | Rundgang=rund 25 Min. reine Gehzeit | Stadtmuseum=4 Euro, bis 18 Jahre frei | Markthalle=Do und Fr 7 bis 18 Uhr, Sa 7 bis 14 Uhr
+stand: 2026-12-01
+blick: Zerstört=Nacht vom 22. auf den 23. Oktober 1943 | Mittelalterlich=Martinskirche, Druselturm, Zwehrenturm, Brüderkirche (wieder aufgebaut) | Rundgang=rund 25 Min. reine Gehzeit | Stadtmuseum=4 Euro, Kinder und Jugendliche frei | Markthalle=Do und Fr 7 bis 18 Uhr, Sa 7 bis 14 Uhr
 weiter: kassel-sehenswuerdigkeiten, kassel-bei-regen, kassel-wochenende
 ---
 # Altstadt Kassel: was von ihr blieb und wie du sie zu Fuß findest
 
-Eine geschlossene Fachwerk-Altstadt findest du in Kassel nicht mehr, sie ging 1943 im Bombenkrieg fast vollständig unter. Was blieb, liegt aber nah beieinander: zwei mittelalterliche Türme, die große Kirche, ein altes Kloster und die Gassen um den Altmarkt. In einer guten Stunde hast du alles gesehen, mit Pausen und Markthalle eher einen halben Tag.
+Eine geschlossene Fachwerk-Altstadt findest du in Kassel nicht mehr, sie ging 1943 im Bombenkrieg fast vollständig unter. Was an das alte Kassel erinnert, liegt aber nah beieinander: zwei mittelalterliche Türme, die große Kirche, eine wieder aufgebaute Klosterkirche mit den Resten des Klosters daneben und die Gassen um den Altmarkt. Die Wege dazwischen sind kurz, du kannst also an jeder Station so lange bleiben, wie du magst.
 
 ## Warum hat Kassel kaum noch eine Altstadt?
 
@@ -24,7 +24,7 @@ Darum wirkt die Innenstadt heute so, wie sie wirkt: breite Straßen, viel Fünfz
 - **Druselturm:** 1415 zur Verstärkung der Stadtmauer gebaut, später Gefängnis mit tiefen Verliesen, Einlass nur durch ein rundes Loch, das „Astloch“. Ansehen kannst du ihn nur von außen. Achte an der Hedwigstraße auf das farbige Pflaster: Es zeigt, wo früher die Stadtmauer verlief.
 - **Zwehrenturm:** ein gotischer Torturm von 1330 am Ende des Steinwegs. 1709 bekam er eine Sternwarte mit drehbarer Kuppel, heute gehört er als Ausstellungsfläche zum Fridericianum. Schau nach der bemalten Sonnenuhr.
 - **Brüderkirche und Renthof:** die frühere Kirche der Karmeliter, nach dem Krieg in ihrer ursprünglichen Form wieder aufgebaut, heute Ort für Ausstellungen und Veranstaltungen. Im Renthof daneben stecken die Reste des Klosters, mit Renaissanceportal von 1617 und einem Brunnen aus der Zeit um 1600. Heute ist dort ein Hotel mit Restaurant und Bar.
-- **Altmarkt und Freiheit:** die Freiheit führt vom Altmarkt am Marstall vorbei zur Martinskirche, 1330 von Landgraf Heinrich II. gegründet. Schon im 18. Jahrhundert ließ Landgraf Friedrich II. fast alle Fachwerkhäuser der Altstadt verputzen.
+- **Altmarkt und Freiheit:** die Freiheit, 1330 von Landgraf Heinrich II. gegründet, führt vom Altmarkt am Marstall vorbei zur Martinskirche. Schon im 18. Jahrhundert ließ Landgraf Friedrich II. fast alle Fachwerkhäuser der Altstadt verputzen.
 
 ## Wie sieht ein Rundgang durch die Altstadt aus?
 
@@ -42,23 +42,23 @@ Die Stationen liegen so dicht, dass du kaum Gehzeit brauchst. Ein Weg, der ohne 
 
 Zusammen sind das rund 25 Minuten reine Gehzeit. Start am Zwehrenturm ist praktisch, weil du vom Friedrichsplatz aus nur ein paar Schritte hast. Vom Bahnhof Wilhelmshöhe fahren die Trams 1, 3 und 4 dorthin.
 
-Am Ende stehst du jenseits der Fulda in der **Unterneustadt**. Sie entstand Ende des 13. Jahrhunderts als ummauerter Brückenkopf und wurde 1943 ebenfalls fast völlig zerstört. Seit 1994 wird sie unter dem Motto „Stadt am Fluss“ neu gebaut, auf dem alten Grundriss, aber mit heutigen Häusern. Hier lässt sich gut sehen, wie anders Kassel heute mit der Lücke umgeht als in den Fünfzigern.
+Am Ende stehst du jenseits der Fulda in der **Unterneustadt**. Sie entstand Ende des 13. Jahrhunderts als ummauerter Brückenkopf und wurde 1943 ebenfalls fast völlig zerstört. 1994 beschlossen die Stadtverordneten ihren Neuaufbau unter dem Motto „Stadt am Fluss“, mit dem alten Grundriss als Vorlage. Das ist der Unterschied zum Wiederaufbau der Fünfziger, der den alten Stadtgrundriss nicht wiederhergestellt hat.
 
 ## Wo esse und kaufe ich in der Altstadt?
 
-In der **Markthalle** im alten Marstall am Altmarkt, donnerstags und freitags von 7 bis 18 Uhr und samstags von 7 bis 14 Uhr. Regionale Händler verkaufen dort, was Nordhessen ausmacht, zum Beispiel Ahle Wurscht. Am Donnerstag- und Samstagvormittag ist zusätzlich Wochenmarkt. Wer den Rundgang auf einen dieser Tage legt, verbindet beides.
+In der **Markthalle** im alten Marstall am Altmarkt, donnerstags und freitags von 7 bis 18 Uhr und samstags von 7 bis 14 Uhr. Regionale Händler verkaufen dort, was Nordhessen ausmacht, zum Beispiel Ahle Wurscht. Dazu kommt der Wochenmarkt, donnerstags von 7 bis 13 Uhr und samstags von 7 bis 14 Uhr. Wer den Rundgang auf einen dieser Tage legt, verbindet beides.
 
 ## Wo erfahre ich mehr über das alte Kassel?
 
-Im **Stadtmuseum** am Ständeplatz, rund 10 Minuten zu Fuß vom Zwehrenturm. Es erzählt die Geschichte der Stadt und ist stufenfrei. Geöffnet dienstags und donnerstags bis sonntags von 10 bis 17 Uhr, mittwochs bis 20 Uhr, montags geschlossen. Eintritt 4 Euro, ermäßigt 3 Euro, unter 18 Jahren frei. Seit dem 31. Oktober 2026 läuft dort die Sonderausstellung „Unterwegs. Mobilität und Verkehr in Kassel“.
+Im **Stadtmuseum** am Ständeplatz, rund 10 Minuten zu Fuß vom Zwehrenturm. Das Haus ist stufenfrei. Geöffnet dienstags und donnerstags bis sonntags von 10 bis 17 Uhr, mittwochs bis 20 Uhr, montags geschlossen. Eintritt 4 Euro, ermäßigt 3 Euro, Kinder und Jugendliche kommen frei hinein. Bist du genau 18, frag kurz an der Kasse. Seit dem 31. Oktober 2026 läuft dort die Sonderausstellung „Unterwegs. Mobilität und Verkehr in Kassel“.
 
-Für Gruppen bietet Kassel Marketing einen Stadtrundgang durch die Innenstadt an: 1,5 Stunden, bis zu 20 Personen, 110 Euro je Gruppe. An einem Regentag passt das Museum gut zu den Tipps für [Kassel bei Regen](/kassel-bei-regen/).
+An einem Regentag passt das Museum gut zu den Tipps für [Kassel bei Regen](/kassel-bei-regen/).
 
 ## Häufige Fragen
 
 ### Hat Kassel eine Altstadt?
 
-Nur noch in Resten. Die Fachwerk-Altstadt wurde in der Nacht vom 22. auf den 23. Oktober 1943 fast vollständig zerstört und nicht rekonstruiert. Erhalten sind unter anderem Martinskirche, Druselturm, Zwehrenturm und Brüderkirche.
+Nur noch in Resten. Die Fachwerk-Altstadt wurde in der Nacht vom 22. auf den 23. Oktober 1943 fast vollständig zerstört und nicht rekonstruiert. Aus dem Mittelalter stammen Martinskirche, Druselturm und Zwehrenturm; die Brüderkirche wurde nach dem Krieg in ihrer ursprünglichen Form wieder aufgebaut.
 
 ### Wo ist die Altstadt in Kassel?
 
@@ -66,7 +66,7 @@ Rund um Martinskirche, Altmarkt und Freiheit, wenige Gehminuten vom Friedrichspl
 
 ### Wie lange dauert ein Rundgang durch die Kasseler Altstadt?
 
-Die reine Gehzeit zwischen den Stationen liegt bei rund 25 Minuten. Mit Kirche, Fotos und einem Halt in der Markthalle bist du eine bis zwei Stunden unterwegs.
+Die reine Gehzeit zwischen den Stationen liegt bei rund 25 Minuten. Dazu kommt die Zeit, die du dir an den Stationen nimmst: Kirche von innen, Fotos, ein Halt in der Markthalle.
 
 ### Kann man den Druselturm besichtigen?
 
@@ -78,7 +78,7 @@ Rund 73 Meter. Ihre heutige Form mit den blaugrünen Kupferhelmen bekamen sie na
 
 ### Wo parke ich für die Altstadt?
 
-Direkt an der Martinskirche liegt ein Parkhaus mit 113 Plätzen. Größer ist die Tiefgarage Friedrichsplatz mit 980 Plätzen.
+In der Innenstadt gibt es mehrere Parkhäuser, zum Beispiel das Parkhaus Martinskirche mit 113 Plätzen und die größere Tiefgarage Friedrichsplatz mit 980 Plätzen.
 
 ## Quellen
 
@@ -92,8 +92,8 @@ Direkt an der Martinskirche liegt ein Parkhaus mit 113 Plätzen. Größer ist di
 - [Stadt Kassel, Unterneustadt](https://www.kassel.de/buerger/bauen_und_wohnen/stadtteile/unterneustadt/unterneustadt.php), abgerufen 20.10.2026
 - [Stadt Kassel, Treppenstraße](https://www.kassel.de/buerger/kunst_und_kultur/sehenswertes/strassen-und-plaetze/treppenstrasse.php), abgerufen 14.10.2026
 - [Stadt Kassel, Stadtmuseum](https://www.kassel.de/einrichtungen/stadtmuseum/besuch/index.php), abgerufen 20.10.2026
-- [Stadt Kassel, Stadtrundgang Kunst und Kultur](https://www.kassel.de/einrichtungen/gaeste/kassel-gruppen/gruppenfuehrungen/Stadtrundgang_Kassel-Kunst-Kultur.php), abgerufen 20.10.2026
 - [Kasseler Markthalle](https://kasseler-markthalle.de/), abgerufen 20.10.2026
+- [Kasseler Weihnachtsmarkt, Anreise und Parken](https://www.weihnachtsmarkt-kassel.de/services/anreise.php), abgerufen 09.10.2026
 - [Visit Kassel, Druselturm](https://visit.kassel.de/poi/druselturm), abgerufen 20.10.2026
 - [Wikipedia, Kassel](https://de.wikipedia.org/wiki/Kassel), abgerufen 14.10.2026
 - [OpenStreetMap-Routing, Fußwege](https://routing.openstreetmap.de), abgerufen 20.10.2026
