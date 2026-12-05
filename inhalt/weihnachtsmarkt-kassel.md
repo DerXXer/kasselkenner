@@ -4,7 +4,7 @@ beschreibung: Märchenweihnachtsmarkt Kassel 2026: vom 23. November bis 30. Deze
 slug: weihnachtsmarkt-kassel
 kurz: Weihnachtsmarkt
 bild: weihnachtsmarkt-kassel.jpg
-stand: 2026-11-17
+stand: 2026-12-01
 blick: Termin 2026=23. November bis 30. Dezember | Geöffnet=täglich 11 bis 20 Uhr | Gastronomie=bis 22 Uhr | Geschlossen=24. bis 26. Dezember | Ort=Königsplatz und Friedrichsplatz
 weiter: kassel-sehenswuerdigkeiten, grimmwelt-kassel, bergpark-wilhelmshoehe
 ---
@@ -26,7 +26,7 @@ In der Innenstadt, verteilt auf fünf Bereiche zwischen Königsplatz und Friedri
 | Friedrichsplatz | Essen, Riesenrad, FlicFlac-Zelt, Märchenwald mit Lagerfeuer |
 | Opernplatz | regionale Spezialitäten wie „Schmeggewöhlerchen“, Märchenbühne |
 | Florentiner Platz | skandinavische Spezialitäten, Waffeln, Glühwein, Ochsenbraterei |
-| Grimms Märchendorf am Obelisken | Märchenlesungen, Kinderprogramm |
+| Grimms Märchendorf am Obelisken | Punsch, Herzhaftes und Süßes, Märchenhütte zum Anhören |
 
 Welcher Stand auf welchem Platz steht, kann sich von Jahr zu Jahr ändern. Frag im Zweifel vor Ort kurz nach.
 
@@ -48,7 +48,7 @@ Prüf die Zeiten kurz vor deinem Besuch. Verzehrgutscheine zu 4 Euro gibt es in 
 
 ### Wie komme ich mit Tram und Bus zum Weihnachtsmarkt?
 
-Der Markt liegt mitten in der Stadt, Tram und Bus sind der entspannteste Weg. Wichtig für 2026: Vom 23. November bis 30. Dezember fahren die Straßenbahnen zwischen 10.45 und 22.20 Uhr eine Umleitung über Scheidemannplatz und Lutherplatz, am Königsplatz hältst du erst ab 22.30 Uhr wieder. Schau vor der Fahrt in die Fahrplanauskunft der KVG.
+Der Markt liegt mitten in der Stadt, Tram und Bus sind der entspannteste Weg. Wichtig während des Markts: Montags bis freitags fahren die Straßenbahnen von 11 bis 15 Uhr wie gewohnt durch die Obere Königsstraße, danach bis 22 Uhr eine Umleitung über Scheidemannplatz und Lutherplatz. Samstags und sonntags ist die Obere Königsstraße von etwa 11 bis 22 Uhr für Straßenbahnen gesperrt. Schau vor der Fahrt in die Fahrplanauskunft der KVG.
 
 An den Adventswochenenden fahren mehr Bahnen. Für Familien und Gruppen lohnt das MultiTicket.
 
@@ -104,19 +104,19 @@ Welche Viertel passen, steht unter [Übernachten in Kassel](/uebernachten-kassel
 
 ### Wo bekomme ich Verzehrgutscheine?
 
-Die Gutscheine zu 4 Euro gibt es in der Tourist Information, Wilhelmsstraße 23, montags bis freitags von 10 bis 17 Uhr und samstags von 10 bis 15 Uhr, und online im KasselShop (beim Versand kommt Porto dazu).
+Die Gutscheine zu 4 Euro gibt es in der Tourist Information, Wilhelmsstraße 23, montags bis freitags von 10 bis 17 Uhr und samstags von 10 bis 15 Uhr, an den Adventssamstagen bis 17 Uhr, und online im KasselShop (beim Versand kommt Porto dazu).
 
 ### Halten die Straßenbahnen während des Markts am Königsplatz?
 
-Tagsüber nicht. Vom 23. November bis 30. Dezember fahren die Bahnen zwischen 10.45 und 22.20 Uhr über Scheidemannplatz und Lutherplatz, ab 22.30 Uhr halten sie wieder am Königsplatz.
+Montags bis freitags bis 15 Uhr ja, dann fahren die Bahnen regulär durch die Obere Königsstraße. Danach werden sie bis 22 Uhr über Scheidemannplatz und Lutherplatz umgeleitet. Am Wochenende ist die Strecke von etwa 11 bis 22 Uhr gesperrt.
 
 ## Quellen
 
 - [Kassel Marketing, Märchenweihnachtsmarkt](https://www.weihnachtsmarkt-kassel.de/), abgerufen 01.11.2026
-- [Kassel Marketing, Standorte](https://www.weihnachtsmarkt-kassel.de/standorte/index.php), abgerufen 01.11.2026
+- [Kassel Marketing, Standorte](https://www.weihnachtsmarkt-kassel.de/standorte/index.php), abgerufen 01.12.2026
 - [Kassel Marketing, Highlights](https://www.weihnachtsmarkt-kassel.de/highlights/index.php), abgerufen 01.11.2026
-- [Kassel Marketing, Anreise](https://www.weihnachtsmarkt-kassel.de/services/anreise.php), abgerufen 01.11.2026
-- [Kassel Marketing, Service](https://www.weihnachtsmarkt-kassel.de/services/index.php), abgerufen 01.11.2026
+- [Kassel Marketing, Anreise](https://www.weihnachtsmarkt-kassel.de/services/anreise.php), abgerufen 01.12.2026
+- [Kassel Marketing, Service](https://www.weihnachtsmarkt-kassel.de/services/index.php), abgerufen 01.12.2026
 - [Gartenfestivals, Winterzauber Kassel](https://www.gartenfestivals.de/winterzauber-kassel/), abgerufen 01.11.2026
 - [Stadt Kassel, Märchenhafte Veranstaltungen](https://www.kassel.de/buerger/sport_und_freizeit/wiederkehrende-veranstaltungen/maerchenhafte-veranstaltungen.php), abgerufen 01.11.2026
 - [Stadt Kassel, Anreise mit dem ÖPNV](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/anreise-mit-dem-oepnv.php), abgerufen 01.11.2026

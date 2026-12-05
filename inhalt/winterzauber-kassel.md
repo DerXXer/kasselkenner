@@ -4,7 +4,7 @@ beschreibung: Winterzauber Kassel 2027 an der Orangerie: 4. bis 7. und 11. bis 1
 slug: winterzauber-kassel
 kurz: Winterzauber
 bild: orangerie-winter-laser.jpg
-stand: 2026-11-17
+stand: 2026-12-01
 blick: Termin 2027=4. bis 7. und 11. bis 13. November | Ort=Orangerie in der Karlsaue | Eintritt=12 Euro, Vorverkauf 10 Euro | Kinder=bis 17 Jahre frei | Bis dahin=Märchenweihnachtsmarkt ab 23. November
 weiter: weihnachtsmarkt-kassel, orangerie-karlsaue, kassel-sehenswuerdigkeiten
 ---
@@ -26,8 +26,9 @@ Der Veranstalter hat die Termine schon genannt: vom 4. bis 7. November und vom 1
 |---|---|
 | Donnerstag | 14 bis 20 Uhr |
 | Freitag und Samstag | 12 bis 21 Uhr |
+| Sonntag, 7. November | 11 bis 19 Uhr |
 
-Die Zeiten für den Sonntag, 7. November, nennt der Veranstalter noch nicht. 2026 war sonntags von 11 bis 19 Uhr geöffnet. Wer die Lichter sehen will, kommt am späten Nachmittag oder abends.
+Am Sonntag, 14. November, ist Volkstrauertag, dann bleibt der Winterzauber zu, deshalb endet das zweite Wochenende schon am Samstag. Wer die Lichter sehen will, kommt am späten Nachmittag oder abends.
 
 ## Was kostet der Eintritt?
 
@@ -37,7 +38,7 @@ Erwachsene zahlen an der Tageskasse 12 Euro. Im Online-Vorverkauf bis zum 3. Nov
 
 ![Karlsaue im Winter](karlsaue-winter-schnee.jpg)
 
-Am bequemsten auf dem Parkplatz der Messe Kassel: Von dort fuhr 2026 ein kostenloser Bus-Shuttle alle 15 Minuten vom Parkplatz Messehallen an der Damaschkestraße über den Auedamm zur Orangerie. Weitere Parkplätze liegen am Regierungspräsidium, an der Schwanenwiese, am Messeplatz und am Auedamm bis zur Insel Siebenbergen. Zu Fuß erreichbar sind die Parkhäuser Königsgalerie, Friedrichsplatz und Staatstheater.
+Am bequemsten auf dem Parkplatz der Messe Kassel: Nur von dort fährt ein kostenloser Bus-Shuttle alle 15 Minuten vom Parkplatz Messehallen an der Damaschkestraße über den Auedamm zur Orangerie. Weitere Parkplätze gibt es am Regierungspräsidium und am Auedamm. Zu Fuß erreichbar sind die Parkhäuser Königsgalerie, Friedrichsplatz und Staatstheater.
 
 Ohne Auto fährst du vom Bahnhof Wilhelmshöhe mit den Linien 1, 3 oder 4 zum Friedrichsplatz und gehst 8 bis 12 Minuten hinunter zur Orangerie.
 
@@ -61,7 +62,7 @@ Vor der Orangerie in der Karlsaue, die Veranstalteradresse ist Auedamm 20B, 3412
 
 ### Wo kann man beim Winterzauber Kassel parken?
 
-Am besten auf dem Parkplatz der Messe Kassel, denn 2026 fuhr nur von dort ein kostenloser Shuttle alle 15 Minuten zur Orangerie. Weitere Parkplätze gibt es am Regierungspräsidium, an der Schwanenwiese und am Auedamm.
+Am besten auf dem Parkplatz der Messe Kassel, denn nur von dort fährt ein kostenloser Shuttle alle 15 Minuten zur Orangerie. Weitere Parkplätze gibt es am Regierungspräsidium und am Auedamm.
 
 ### Ist der Winterzauber der Weihnachtsmarkt in Kassel?
 
@@ -69,11 +70,11 @@ Nein. Der Winterzauber ist eine Ausstellung mit Eintritt an der Orangerie im Nov
 
 ### Darf man Hunde mit zum Winterzauber nehmen?
 
-2026 waren Hunde angeleint erlaubt.
+Ja, angeleint dürfen Hunde mit.
 
 ## Quellen
 
-- [Gartenfestivals, Winterzauber Kassel an der Orangerie](https://www.gartenfestivals.de/winterzauber-kassel), abgerufen 17.11.2026
+- [Gartenfestivals, Winterzauber Kassel an der Orangerie](https://www.gartenfestivals.de/winterzauber-kassel), abgerufen 01.12.2026
 - [Märchenweihnachtsmarkt Kassel](https://www.weihnachtsmarkt-kassel.de/), abgerufen 01.11.2026
 - [Hessen Kassel Heritage, Planetarium](https://www.heritage-kassel.de/standorte/planetarium), abgerufen 16.11.2026
 - [documenta, Besuch FAQ (Tram zum Friedrichsplatz)](https://documentasixteen.com/de/besuch/faq), abgerufen 01.11.2026
