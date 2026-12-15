@@ -317,7 +317,7 @@ EMPFEHLUNG = {  # Titel, Satz, Tipp, Wohnung (Kurzname oder "" = Übersicht), Ze
              "Mit der Linie 4 vom ICE-Bahnhof bis vor unsere Ferienwohnungen."),
     "kunst": ("Kunst am Tag, Ruhe am Abend",
               "Mit der Linie 4 bist du schnell in der Innenstadt und abends zurück im Grünen am Bergpark.",
-              "Unser Tipp: die Romantische Wohnung mit Balkon und Blick auf den Herkules, für bis zu 4 Personen.", "romantisch",
+              "Unser Tipp: die „Löwenburg“ mit zwei Schlafzimmern für bis zu 4 Personen.", "loewenburg",  # statt romantisch, derzeit gesperrt (Aaron, 15.12.2026)
               "Für die documenta: Ferienwohnungen am Bergpark, mit der Linie 4 in die Innenstadt."),
     "familie": ("Platz für die ganze Familie",
                 "Mehr Raum als im Hotelzimmer, eine eigene Küche und der Bergpark gleich um die Ecke.",
@@ -391,7 +391,7 @@ ZEILE_SEITE = {
     "termine-kassel-2027": "Für die großen Termine 2027 eine eigene Ferienwohnung am Bergpark, mit Küche und kostenlosem Parken.",
     "uebernachten-kassel": "Schöne Ferienwohnungen direkt am Bergpark, vom Apartment für zwei bis zur Wohnung mit Garten für sechs.",
     "zissel-kassel": "Nach dem Zissel an der Fulda mit der Tram zurück in die Ferienwohnung am Bergpark.",
-    "aussichtspunkte-kassel": "Den Herkules jeden Tag im Blick, in unseren Ferienwohnungen am Bergpark.",
+    "aussichtspunkte-kassel": "Unsere Wohnung Löwenburg liegt 14 Minuten zu Fuß vom Schloss Wilhelmshöhe.",
     "parken-kassel-innenstadt": "Bei uns parkst du kostenlos an der Straße, die Linie 4 fährt dich zum Friedrichsplatz.",
     "kassel-im-winter": "Nach dem Winterspaziergang in den beheizten Whirlpool im Garten unserer Wohnung Herkules.",
 }
