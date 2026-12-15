@@ -4,13 +4,31 @@ beschreibung: Alle Termine Kassel 2027 auf einen Blick: 49 Wasserspieltage vom 1
 slug: termine-kassel-2027
 kurz: Termine 2027
 bild: peneuskaskaden.jpg
-stand: 2026-11-17
+stand: 2026-12-15
 blick: Wasserspiele=1. Mai bis 3. Oktober 2027 | Wasserspieltage=49 | documenta 16=12. Juni bis 19. September | Zissel=30. Juli bis 2. August | Beleuchtete Wasserspiele=14. und 15. Mai
 weiter: wasserspiele-kassel, documenta-2027, zissel-kassel
 ---
-# Termine Kassel 2027: alle großen Termine auf einen Blick
+# Termine Kassel 2027: alle großen Veranstaltungen auf einen Blick
 
-2027 wird ein volles Jahr für Kassel: Die Wasserspiele laufen den ganzen Sommer, dazu kommen die documenta 16 und der Zissel. Hier stehen alle Termine, die die Veranstalter schon genannt haben, und was noch offen ist. Sobald ein Veranstalter einen neuen Termin nennt, steht er hier.
+2027 wird ein volles Jahr für Kassel: Die Wasserspiele laufen den ganzen Sommer, dazu kommen die documenta 16, der Zissel, das Kulturzelt und der Marathon. Hier stehen alle Termine, die die Veranstalter schon genannt haben, und was noch offen ist. Sobald ein Veranstalter einen neuen Termin nennt, steht er hier.
+
+## Welche großen Veranstaltungen gibt es 2027 in Kassel?
+
+| Veranstaltung | Termin 2027 |
+|---|---|
+| Flic Flac, Festival der Artisten | bis 10. Januar |
+| Ausstellung „Dürer, für hessische Fürsten“ | bis 17. Januar |
+| Frühjahrs-Ausstellung, Messe Kassel | 27. Februar bis 7. März |
+| Wasserspiele im Bergpark | 49 Termine zwischen 1. Mai und 3. Oktober |
+| Beleuchtete Wasserspiele | 14. und 15. Mai |
+| documenta 16 | 12. Juni bis 19. September |
+| Kulturzelt an der Drahtbrücke | 18. Juni bis 17. Juli |
+| Zissel | 30. Juli bis 2. August |
+| Kassel Marathon | 24. bis 26. September |
+| Winterzauber an der Orangerie | 4. bis 7. und 11. bis 13. November |
+| Märchenweihnachtsmarkt | 22. November bis 30. Dezember, geschlossen vom 24. bis 26. Dezember |
+
+Die Museumsnacht macht im documenta-Jahr Pause, die nächste ist am 2. September 2028.
 
 ## Wasserspiele 2027: alle 49 Termine
 
@@ -45,6 +63,12 @@ Die documenta 16 läuft 100 Tage lang an ihren Ausstellungsorten in Kassel. Los 
 
 Quelle: [documenta 16, Besuch und FAQ](https://documentasixteen.com/de/besuch/faq)
 
+## Kulturzelt 2027: 18. Juni bis 17. Juli
+
+Konzerte direkt am Fuldaufer: Das Kulturzelt steht 2027 vom 18. Juni bis 17. Juli an der Drahtbrücke, also mitten in der documenta-Zeit. Die ersten Konzerte sind schon im Vorverkauf.
+
+Quelle: [Kulturzelt Kassel](https://www.kulturzelt-kassel.de/)
+
 ## Zissel 2027: 30. Juli bis 2. August
 
 ![Der Zisselbrunnen mit dem goldenen Hering](zisselbrunnen.jpg)
@@ -53,11 +77,23 @@ Der [Zissel](/zissel-kassel/), das Kasseler Volks- und Wasserfest, findet vom 30
 
 Quelle: [Zissel in Kassel e.V.](https://www.zissel.de/) und [Drachenboot-Cup](https://www.zissel.de/drachenbootcup)
 
+## Kassel Marathon 2027: 24. bis 26. September
+
+Am Wochenende nach der documenta gehört Kassel den Läuferinnen und Läufern. Der Marathon geht von Freitag, 24., bis Sonntag, 26. September, die Anmeldung ist offen.
+
+Quelle: [Kassel Marathon](https://www.kassel-marathon.de/)
+
 ## Winterzauber 2027: 4. bis 7. und 11. bis 13. November
 
 Der [Winterzauber](/winterzauber-kassel/) an der Orangerie kommt an zwei Wochenenden im November wieder, jeweils ab Donnerstag. Karten gibt es schon im Online-Vorverkauf für 10 Euro plus Gebühr, an der Tageskasse zahlen Erwachsene 12 Euro, Kinder bis 17 Jahre in Begleitung sind frei.
 
 Quelle: [Gartenfestivals, Winterzauber Kassel](https://www.gartenfestivals.de/winterzauber-kassel/)
+
+## Weihnachtsmarkt 2027: 22. November bis 30. Dezember
+
+Der Märchenweihnachtsmarkt beginnt 2027 am Montag, 22. November, und geht bis 30. Dezember. Vom 24. bis 26. Dezember bleibt er geschlossen. Was dich dort erwartet, steht auf der Seite zum [Weihnachtsmarkt](/weihnachtsmarkt-kassel/).
+
+Quelle: [Kassel Marketing, Ausblick Veranstaltungen 2027](https://visit.kassel.de/jahreshighlights-in-kassel)
 
 ## Was 2027 noch offen ist
 
@@ -65,7 +101,6 @@ Quelle: [Gartenfestivals, Winterzauber Kassel](https://www.gartenfestivals.de/wi
 |---|---|
 | Uhrzeiten der beleuchteten Wasserspiele, zweiter Termin | noch nicht bekannt |
 | Programm des Zissel | erscheint vor dem Fest |
-| Weihnachtsmarkt 2027 | noch nicht bekannt |
 
 ## Häufige Fragen
 
@@ -89,6 +124,14 @@ Vom 30. Juli bis 2. August 2027.
 
 Am Freitag, 14. Mai, und Samstag, 15. Mai 2027. Die Uhrzeiten stehen noch nicht fest.
 
+### Wann ist der Weihnachtsmarkt in Kassel 2027?
+
+Vom 22. November bis 30. Dezember 2027, vom 24. bis 26. Dezember ist geschlossen.
+
+### Wann ist der Kassel Marathon 2027?
+
+Vom 24. bis 26. September 2027.
+
 ## Quellen
 
 - [Kassel Marketing, Beleuchtete Wasserspiele](https://www.beleuchtete-wasserspiele.de), abgerufen 11.11.2026
@@ -99,3 +142,8 @@ Am Freitag, 14. Mai, und Samstag, 15. Mai 2027. Die Uhrzeiten stehen noch nicht 
 - [Zissel in Kassel e.V.](https://www.zissel.de/), abgerufen 05.11.2026
 - [Zissel in Kassel e.V., Drachenboot-Cup](https://www.zissel.de/drachenbootcup), abgerufen 16.11.2026
 - [Gartenfestivals, Winterzauber Kassel](https://www.gartenfestivals.de/winterzauber-kassel/), abgerufen 17.11.2026
+- [Kassel Marketing, Jahreshighlights](https://visit.kassel.de/jahreshighlights-in-kassel), abgerufen 15.12.2026
+- [Kulturzelt Kassel](https://www.kulturzelt-kassel.de/), abgerufen 15.12.2026
+- [Kassel Marathon](https://www.kassel-marathon.de/), abgerufen 15.12.2026
+- [Messe Kassel, Veranstaltungen](https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/), abgerufen 15.12.2026
+- [Kasseler Museumsnacht](https://museumsnacht.kassel.de/programm.php), abgerufen 15.12.2026

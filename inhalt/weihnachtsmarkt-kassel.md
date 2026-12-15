@@ -4,7 +4,7 @@ beschreibung: Märchenweihnachtsmarkt Kassel 2026: vom 23. November bis 30. Deze
 slug: weihnachtsmarkt-kassel
 kurz: Weihnachtsmarkt
 bild: weihnachtsmarkt-kassel.jpg
-stand: 2026-12-01
+stand: 2026-12-15
 blick: Termin 2026=23. November bis 30. Dezember | Geöffnet=täglich 11 bis 20 Uhr | Gastronomie=bis 22 Uhr | Geschlossen=24. bis 26. Dezember | Ort=Königsplatz und Friedrichsplatz
 weiter: kassel-sehenswuerdigkeiten, grimmwelt-kassel, bergpark-wilhelmshoehe
 ---
@@ -73,6 +73,10 @@ Mit dem Rad findest du während des Markts zusätzliche Ständer in der Innensta
 
 Vom 23. November bis 30. Dezember 2026. Vom 24. bis 26. Dezember ist geschlossen.
 
+### Wann ist der Weihnachtsmarkt in Kassel 2027?
+
+Vom 22. November bis 30. Dezember 2027, vom 24. bis 26. Dezember ist geschlossen. Alle großen Termine des Jahres stehen bei [Termine Kassel 2027](/termine-kassel-2027/).
+
 ### Wie lange dauert der Weihnachtsmarkt in Kassel?
 
 Vom 23. November bis 30. Dezember 2026, täglich von 11 bis 20 Uhr und an den Gastronomieständen bis 22 Uhr. Vom 24. bis 26. Dezember bleibt er zu.
@@ -122,3 +126,4 @@ Montags bis freitags bis 15 Uhr ja, dann fahren die Bahnen regulär durch die Ob
 - [Stadt Kassel, Anreise mit dem ÖPNV](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/anreise-mit-dem-oepnv.php), abgerufen 01.11.2026
 - [documenta 16, Besuch und FAQ](https://documentasixteen.com/de/besuch/faq), abgerufen 01.11.2026
 - [Stadt Kassel, Parkhäuser und Parkplätze Innenstadt](https://www.kassel.de/buerger/verkehr_und_mobilitaet/mit-dem-auto/inhaltsseiten/parkhaeuser-parkplaetze-innenstadt.php), abgerufen 17.11.2026
+- [Kassel Marketing, Jahreshighlights](https://visit.kassel.de/jahreshighlights-in-kassel), abgerufen 15.12.2026
