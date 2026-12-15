@@ -19,7 +19,7 @@ Regel: Seiten dürfen nur Fakten aus diesem Speicher verwenden. Jeder Fakt hat e
 - [KS-012] Kirchditmold ist mit der Straßenbahnlinie 8, mehreren Buslinien und seit April 2008 mit einem RegioTram-Haltepunkt (RT1, RT4) angebunden. | Quelle: https://de.wikipedia.org/wiki/Kirchditmold | geprüft: 2026-10-09
 - [KS-013] Wehlheiden liegt südwestlich der Innenstadt und ist dicht mit Gründerzeit-Mehrfamilienhäusern bebaut; im Süden liegen Park Schönfeld und der Botanische Garten. | Quelle: https://de.wikipedia.org/wiki/Wehlheiden | geprüft: 2026-10-09
 - [KS-014] Westlich von Wehlheiden, jenseits des Bahnhofs Wilhelmshöhe, liegt Bad Wilhelmshöhe; über Ludwig-Mond-Straße und Auedamm geht es zu A 49, A 44 und A 7. | Quelle: https://de.wikipedia.org/wiki/Wehlheiden | geprüft: 2026-10-09
-- OFFEN: Straßenbahnlinien in Wehlheiden und im Vorderen Westen – in den abgerufenen Quellen nicht genannt.
+- OFFEN (Vorderer Westen gelöst durch KS-996): Straßenbahnlinien in Wehlheiden und im Vorderen Westen – in den abgerufenen Quellen nicht genannt.
 - [KS-015] Bettenhausen ist ein östlicher Stadtteil, früher Keimzelle der Industrialisierung Kassels und heute gemischtes Gewerbe- und Wohngebiet. | Quelle: https://de.wikipedia.org/wiki/Bettenhausen_(Kassel) | geprüft: 2026-10-09
 - [KS-016] Durch Bettenhausen fahren seit 2001 die Straßenbahnlinien 4 und 8; die A 7 ist über die Anschlussstellen Kassel-Ost und Kassel-Nord erreichbar. | Quelle: https://de.wikipedia.org/wiki/Bettenhausen_(Kassel) | geprüft: 2026-10-09
 
