@@ -1,14 +1,14 @@
 ---
-titel: Unterkunft zur documenta 2027: welcher Stadtteil passt?
-beschreibung: Übernachten zur documenta 2027 in Kassel: Innenstadt, Vorderer Westen, Bad Wilhelmshöhe, Bahnhof Wilhelmshöhe, Kirchditmold im Vergleich, mit Tram.
+titel: Unterkunft documenta 2027: welcher Stadtteil mit der Bahn?
+beschreibung: Unterkunft zur documenta 2027 in Kassel: fünf Gegenden im Vergleich, mit Fahrzeit der Tram vom ICE-Bahnhof und zum Friedrichsplatz.
 slug: documenta-uebernachten
 kurz: Unterkunft documenta
 bild: vorderer-westen-goethestern.jpg
-stand: 2026-11-18
-blick: documenta=100 Tage, 10 bis 20 Uhr | ICE-Halt=Kassel-Wilhelmshöhe | Zum Friedrichsplatz=Tram 1, 3 oder 4
+stand: 2026-12-15
+blick: documenta=100 Tage, 10 bis 20 Uhr | ICE-Halt=Kassel-Wilhelmshöhe | Vom ICE zum Friedrichsplatz=rund 11 Min. mit Tram 1 oder 3
 weiter: documenta-2027, uebernachten-kassel, bergpark-wilhelmshoehe
 ---
-# Unterkunft zur documenta 2027: wo übernachten in Kassel?
+# Unterkunft zur documenta 2027: in welchem Stadtteil wohnen?
 
 Für die documenta 2027 musst du nicht direkt am Friedrichsplatz schlafen. Wichtiger ist, dass du ohne Umsteigen hinkommst und abends gern dorthin zurückkehrst: mitten in die Stadt, ins Altbauviertel oder ins Grüne an den Bergpark. Wer vor allem Kunst sehen und abends in der Stadt sein will, wohnt in der Innenstadt; wer mit dem ICE kommt oder den Bergpark mitnimmt, wohnt rund um den Bahnhof Wilhelmshöhe oder in Bad Wilhelmshöhe, von beiden bringt dich die Tram direkt zum Friedrichsplatz.
 
@@ -22,17 +22,23 @@ Drei Fragen helfen dir beim Sortieren:
 2. **Wie viele Tage bleibst du?** Für zwei Tage am Stück gibt es ein eigenes Ticket, für die ganze Laufzeit eine Dauerkarte.
 3. **Willst du mehr sehen als die documenta?** Der [Bergpark Wilhelmshöhe](/bergpark-wilhelmshoehe/) mit Herkules und Schloss liegt im Westen der Stadt, die Ausstellungshäuser rund um den Friedrichsplatz in der Mitte. Dort liegt auch das Welcome Center, an dem alle Rundgänge der [documenta 2027](/documenta-2027/) beginnen.
 
-## Welcher Stadtteil passt zur documenta?
+## Welcher Stadtteil passt, wenn ich mit der Bahn zur documenta komme?
 
-Fünf Gegenden kommen infrage: Innenstadt, Vorderer Westen, Bad Wilhelmshöhe, der Bahnhof Wilhelmshöhe und Kirchditmold. Zum Friedrichsplatz kommst du von dort zu Fuß oder mit der Tram.
+Mit einer einzigen Tramfahrt von rund 11 Minuten kommst du vom ICE-Bahnhof Wilhelmshöhe zum Friedrichsplatz. Am bequemsten wohnst du deshalb an einem der beiden Enden: am Bahnhof, dann ist der Koffer sofort abgestellt, oder in der Innenstadt, dann gehst du zur Kunst zu Fuß. Der Vordere Westen liegt dazwischen, Bad Wilhelmshöhe und Kirchditmold sind ruhiger und etwas weiter draußen.
 
-| Stadtteil | So fühlt es sich an | Zum Friedrichsplatz | Passt für |
+| Wo du wohnst | Vom ICE-Bahnhof | Zum Friedrichsplatz | Passt für |
 |---|---|---|---|
-| Innenstadt (Mitte) | mittendrin, kurze Wege | zu Fuß | Abende in der Stadt |
-| Vorderer Westen | Gründerzeitviertel, nah am Zentrum | je nach Adresse | Stadtleben abseits des Zentrums |
-| Bad Wilhelmshöhe | ruhig und grün am Bergpark | Tram 1 und 4 | documenta plus Bergpark und Wald |
-| Rund um den Bahnhof Wilhelmshöhe | an der großen Allee, praktisch | Tram 1, 3 und 4 | Anreise mit dem ICE |
-| Kirchditmold | Wohnviertel am Habichtswald | Tram 8 | ruhig, mit eigener Tram |
+| Rund um den Bahnhof Wilhelmshöhe | zu Fuß | Tram 1 oder 3, rund 11 Min. | Anreise mit dem ICE, wenig Zeit |
+| Innenstadt (Mitte) | Tram 1 oder 3, rund 11 Min. | zu Fuß | Abende in der Stadt |
+| Vorderer Westen (Bebelplatz) | Tram 4, rund 5 Min. | Tram 4 oder 8, rund 9 Min. | Altbauviertel mit Stadtleben |
+| Bad Wilhelmshöhe (Wilhelmshöhe Park) | Tram 1, rund 6 Min. | Tram 1, rund 17 Min. | documenta plus Bergpark |
+| Kirchditmold (Kirche) | Bus 11 und Tram 8, einmal umsteigen | Tram 8, rund 15 Min. | ruhig, mit eigener Tram |
+
+Die Zeiten gelten von Haltestelle zu Haltestelle. Dazu kommt der Weg zu deiner Unterkunft, frag deshalb vor dem Buchen nach der nächsten Haltestelle. Montags bis freitags fahren die Trams 1, 3, 4 und 8 tagsüber etwa alle 15 Minuten, sonntags und spät am Abend seltener. Das ist der Stand vom Dezember 2026. Schau kurz vor der Reise in die Fahrplanauskunft, denn im documenta-Sommer können andere Zeiten gelten.
+
+### Rund um den Bahnhof Wilhelmshöhe
+
+Wer mit Gepäck und wenig Zeit kommt, ist hier richtig. Am Bahnhof halten die ICE, und die Straßenbahnen 1, 3 und 4 fahren ohne Umsteigen zum Friedrichsplatz. Nimm die 1 oder die 3, wenn du die Wahl hast: Die 4 fährt über den Bebelplatz und braucht etwa drei Minuten länger.
 
 ### Innenstadt: mittendrin
 
@@ -40,11 +46,11 @@ Vom Bett ins Fridericianum ist es nur ein Spaziergang, und nach einem langen Aus
 
 ### Vorderer Westen: Altbau und Stadtleben
 
-Hohe Gründerzeithäuser, dichte Straßen, nah an der Innenstadt: Hier wohnst du wie die Kasseler selbst. Welche Tram zu deiner Adresse passt, zeigt dir die Fahrplanauskunft des NVV.
+Hohe Gründerzeithäuser, dichte Straßen, nah an der Innenstadt: Hier wohnst du wie die Kasseler selbst. Am Bebelplatz mitten im Viertel halten die Tram 4 und die Tram 8, beide fahren direkt zum Friedrichsplatz. Mit der 4 kommst du auch ohne Umsteigen vom ICE-Bahnhof hierher.
 
 ### Bad Wilhelmshöhe: ruhig und grün
 
-Am Fuß des Habichtswalds liegt der Bergpark mit Herkules, Schloss und Löwenburg direkt vor der Tür. Nach einem Tag voller Kunst ist das der ruhige Gegenpol: morgens ein Gang durch den Park, danach mit der Tram 1 oder 4 zum Friedrichsplatz.
+Am Fuß des Habichtswalds liegt der Bergpark mit Herkules, Schloss und Löwenburg direkt vor der Tür. Nach einem Tag voller Kunst ist das der ruhige Gegenpol: morgens ein Gang durch den Park, danach mit der Tram 1 oder 4 zum Friedrichsplatz. Die Tram 1 startet an der Haltestelle Wilhelmshöhe (Park), die Tram 4 im Druseltal, von dort sind es rund 24 Minuten.
 
 Wie nah der Park ist, zeigt ein Beispiel. Von der Lindenstraße aus gehst du etwa so lange:
 
@@ -56,10 +62,6 @@ Wie nah der Park ist, zeigt ein Beispiel. Von der Lindenstraße aus gehst du etw
 | Herkules | knapp 2 Std. | bergauf über Wege und Treppen |
 
 Unser Tipp: Wenn du die documenta mit dem Bergpark verbinden willst, wohn hier. Dann hast du beides, Kunst am Tag und Ruhe am Abend.
-
-### Rund um den Bahnhof Wilhelmshöhe
-
-Wer mit Gepäck und wenig Zeit kommt, ist hier richtig. Am Bahnhof halten die ICE, und die Straßenbahnen 1, 3 und 4 fahren ohne Umsteigen zum Friedrichsplatz.
 
 ### Kirchditmold: Wohnviertel am Wald
 
@@ -83,11 +85,11 @@ Ja, während der documenta gibt es 15 Prozent auf ICE und IC/EC nach Kassel. Du 
 
 ### Wo übernachtet man am besten zur documenta 2027?
 
-Dort, wo eine Straßenbahn direkt zum Friedrichsplatz fährt: in der Innenstadt, rund um den Bahnhof Wilhelmshöhe, in Bad Wilhelmshöhe oder in Kirchditmold.
+Dort, wo eine Straßenbahn direkt zum Friedrichsplatz fährt: rund um den Bahnhof Wilhelmshöhe, im Vorderen Westen, in Bad Wilhelmshöhe oder in Kirchditmold. In der Innenstadt gehst du zu Fuß.
 
 ### Wie komme ich vom Bahnhof Wilhelmshöhe zur documenta?
 
-Mit der Tram 1, 3 oder 4 fährst du ohne Umsteigen zum Friedrichsplatz.
+Mit der Tram 1 oder 3 in rund 11 Minuten, mit der Tram 4 in rund 14 Minuten, immer ohne Umsteigen bis zur Haltestelle Friedrichsplatz.
 
 ### Kann ich mit dem documenta-Ticket zur Unterkunft fahren?
 
@@ -107,8 +109,13 @@ Rund 11 Minuten für 0,8 Kilometer bis zum Fridericianum am Friedrichsplatz. Du 
 
 ## Quellen
 
-- [documenta 16, Häufige Fragen](https://documentasixteen.com/de/besuch/faq), abgerufen 12.11.2026
+- [documenta 16, Häufige Fragen](https://documentasixteen.com/de/besuch/faq), abgerufen 15.12.2026
 - [documenta 16, Visit FAQ (englisch)](https://documentasixteen.com/visit/faq), abgerufen 01.11.2026
+- [NVV, Fahrplanauskunft](https://www.nvv.de/fahrtinfo/fahrplanauskunft), abgerufen 15.12.2026
+- [KVG, Fahrplan der Tram 1](https://www.kvg.de/fileadmin/kvg/Dokumente/Plaene/Fahrplan/Tram/2026/Tram_1_2026.pdf), abgerufen 15.12.2026
+- [KVG, Fahrplan der Tram 3](https://www.kvg.de/fileadmin/kvg/Dokumente/Plaene/Fahrplan/Tram/2026/Tram_3_2026.pdf), abgerufen 15.12.2026
+- [KVG, Fahrplan der Tram 4](https://www.kvg.de/fileadmin/kvg/Dokumente/Plaene/Fahrplan/Tram/2026/Tram_4_2026.pdf), abgerufen 15.12.2026
+- [KVG, Fahrplan der Tram 8](https://www.kvg.de/fileadmin/kvg/Dokumente/Plaene/Fahrplan/Tram/2026/Tram_8_2026.pdf), abgerufen 15.12.2026
 - [Stadt Kassel, Anreise mit dem ÖPNV zum Bergpark](https://www.kassel.de/buerger/kunst_und_kultur/parks_und_gaerten/wilhelmshoehe/anreise/anreise-mit-dem-oepnv.php), abgerufen 01.11.2026
 - [Hessen Kassel Heritage, Wasserspiele und Anreise](https://www.heritage-kassel.de/besuch/wasserspiele), abgerufen 01.11.2026
 - [documenta, Besuchszahlen documenta fifteen](https://documenta.de/en/news/documenta-fifteen-schliesst-mit-sehr-guten-besuchszahlen), abgerufen 01.11.2026
