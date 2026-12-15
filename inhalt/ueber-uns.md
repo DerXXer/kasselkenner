@@ -5,7 +5,7 @@ slug: ueber-uns
 kurz: Über uns
 art: rechtliches
 eigenwerbung: nein
-stand: 2026-11-17
+stand: 2026-12-15
 ---
 # Über Kasselkenner
 
@@ -21,7 +21,7 @@ Zu Wohnen am Bergpark gehören zehn Ferienwohnungen. Neun liegen in Bad Wilhelms
 
 - Jede Zahl auf dieser Seite, von Öffnungszeiten über Preise bis zu Fahrzeiten, stammt aus einer genannten Quelle, meist von den Betreibern selbst: Hessen Kassel Heritage, Stadt Kassel, documenta, Nordhessischer Verkehrsverbund.
 - Unter jeder Überschrift steht, wann die Seite zuletzt geprüft wurde. Termine prüfen wir regelmäßig nach.
-- Beim Recherchieren und Formulieren helfen uns KI-Werkzeuge. Veröffentlicht wird keine Seite, bevor ich sie gelesen und freigegeben habe.
+- Beim Recherchieren und Formulieren helfen uns KI-Werkzeuge. Vor dem Veröffentlichen wird jede Seite noch einmal gegen ihre Quellen geprüft, auch das mit KI-Unterstützung. Verantwortlich für alle Inhalte bin ich.
 
 ## Offen gesagt
 
@@ -41,6 +41,12 @@ Du schreibst über Kassel, planst eine Fahrt oder brauchst für deine Mitglieder
 
 | Datum | Seite | Was sich geändert hat |
 |---|---|---|
+| 15.12.2026 | Termine 2027 | Weihnachtsmarkt, Kulturzelt, Kassel Marathon und Frühjahrs-Ausstellung ergänzt |
+| 15.12.2026 | Unterkunft zur documenta | Fahrzeiten der Tram je Stadtteil ergänzt |
+| 05.12.2026 | Weihnachtsmarkt | Umleitung der Straßenbahnen berichtigt: montags bis freitags gilt sie erst ab 15 Uhr |
+| 04.12.2026 | Kassel bei Regen | Schließtage der Museen über Weihnachten und Neujahr ergänzt |
+| 20.11.2026 | Herkules | Gehzeit ab Bad Wilhelmshöhe berichtigt: knapp zwei Stunden statt 46 Minuten |
+| 20.11.2026 | Bergpark Wilhelmshöhe | Tagesticket berichtigt: bis 17. Januar 2027 kostet es 12 Euro statt 8 Euro |
 | 16.11.2026 | Kassel Altstadt | Einen Link auf eine Seite entfernt, die es nicht mehr gibt |
 | 12.11.2026 | documenta 2027 | Bahnrabatt von 15 Prozent zur documenta ergänzt |
 | 11.11.2026 | Termine 2027 | Termin der beleuchteten Wasserspiele am 14. und 15. Mai 2027 ergänzt |

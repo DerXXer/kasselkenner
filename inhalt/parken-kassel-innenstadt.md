@@ -1,6 +1,6 @@
 ---
-titel: Parkhaus Kassel: so parkst du in der Innenstadt
-beschreibung: Parkhäuser in der Kasseler Innenstadt mit Plätzen und Öffnungszeiten, Parkgebühren am Straßenrand, Park and Ride und was am Sonntag gilt.
+titel: Parkhaus Kassel Innenstadt: Öffnungszeiten und Gebühren
+beschreibung: Sieben Parkhäuser und Parkplätze in der Kasseler Innenstadt mit Öffnungszeiten, zwei rund um die Uhr. Am Straßenrand 2 Euro je Stunde, sonntags frei.
 slug: parken-kassel-innenstadt
 kurz: Parken Innenstadt
 bild: parkhaus-blick-innenstadt.jpg
