@@ -5,7 +5,7 @@ slug: datenschutz
 art: rechtliches
 eigenwerbung: nein
 sitemap: nein
-stand: 2026-11-04
+stand: 2026-11-05
 ---
 # Datenschutz
 
@@ -20,7 +20,7 @@ Wohnen am Bergpark UG (haftungsbeschränkt), vertreten durch den Geschäftsführ
 
 ## Hosting
 
-Die Seite liegt bei GitHub Pages, einem Dienst der GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf verarbeitet GitHub deine IP-Adresse und technische Angaben wie Browser, Uhrzeit und aufgerufene Adresse, um die Seite auszuliefern und vor Missbrauch zu schützen. Rechtsgrundlage ist unser berechtigtes Interesse an einer sicheren und schnellen Bereitstellung (Art. 6 Abs. 1 lit. f DSGVO). GitHub ist über den Mutterkonzern Microsoft nach dem EU-US Data Privacy Framework zertifiziert. Mehr dazu in der [Datenschutzerklärung von GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
+Die Seite liegt bei GitHub Pages, einem Dienst der GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf verarbeitet GitHub deine IP-Adresse und technische Angaben wie Browser, Uhrzeit und aufgerufene Adresse, um die Seite auszuliefern und vor Missbrauch zu schützen. Rechtsgrundlage ist unser berechtigtes Interesse an einer sicheren und schnellen Bereitstellung (Art. 6 Abs. 1 lit. f DSGVO). GitHub ist selbst nach dem EU-US Data Privacy Framework zertifiziert. Mehr dazu in der [Datenschutzerklärung von GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
 
 ?zaehler: ## Besucherzählung mit Cloudflare Web Analytics
 ?zaehler:

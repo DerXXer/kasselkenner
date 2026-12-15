@@ -2,12 +2,13 @@
 
 Termine nur aus dem Faktenspeicher: BP-218 (49 Wasserspieltage), BP-004 (14.30 bis ca. 16 Uhr), BP-219
 (Beleuchtete Wasserspiele 14./15. Mai, Uhrzeit offen), DO-001 (documenta 16), KS-060 (Zissel), KS-227
-(Drachenboot-Cup). Ändert sich ein Termin: hier ändern und STAND hochsetzen; Abonnenten bekommen es beim
+(Drachenboot-Cup), KS-905 (Winterzauber), KS-989 (Weihnachtsmarkt), KS-990 (Kulturzelt), KS-991 (Marathon),
+KS-992 (Frühjahrs-Ausstellung). Ändert sich ein Termin: hier ändern und STAND hochsetzen; Abonnenten bekommen es beim
 nächsten Abgleich (REFRESH-INTERVAL ein Tag). UIDs nie ändern, sonst doppeln sich Termine bei Abonnenten.
 """
 from datetime import date, timedelta
 
-STAND = "20261117T120000Z"   # DTSTAMP und LAST-MODIFIED; bei jeder Änderung hochsetzen
+STAND = "20261215T135952Z"   # DTSTAMP und LAST-MODIFIED; bei jeder Änderung hochsetzen
 DOMAIN = "https://kasselkenner.de"
 
 WASSERSPIELTAGE = {5: [1, 2, 5, 6, 9, 12, 16, 17, 19, 23, 26, 27, 30], 6: [2, 6, 9, 13, 16, 20, 23, 27, 30],
@@ -85,6 +86,20 @@ def weitere():
         {"uid": "zissel-drachenboot-2027@kasselkenner.de", "start": "TZID=Europe/Berlin:20270731T093000",
          "ende": "TZID=Europe/Berlin:20270731T170000", "titel": "Zissel Drachenboot-Cup", "ort": "Gelände des CKS98, Kassel",
          "text": f"9.30 bis etwa 17 Uhr. Mehr zum Zissel: {DOMAIN}/zissel-kassel/", "url": f"{DOMAIN}/zissel-kassel/"},
+        ganztag("fruehjahrsausstellung-2027", date(2027, 2, 27), date(2027, 3, 7), "Frühjahrs-Ausstellung Kassel", "Messe Kassel",
+                f"Täglich 9.30 bis 18 Uhr. Alle Termine 2027: {DOMAIN}/termine-kassel-2027/", f"{DOMAIN}/termine-kassel-2027/"),
+        ganztag("kulturzelt-2027", date(2027, 6, 18), date(2027, 7, 17), "Kulturzelt Kassel", "Drahtbrücke am Fuldaufer, Kassel",
+                f"Konzerte am Fuldaufer, 18. Juni bis 17. Juli 2027. Alle Termine 2027: {DOMAIN}/termine-kassel-2027/", f"{DOMAIN}/termine-kassel-2027/"),
+        ganztag("kassel-marathon-2027", date(2027, 9, 24), date(2027, 9, 26), "Kassel Marathon", "Kassel",
+                f"24. bis 26. September 2027. Alle Termine 2027: {DOMAIN}/termine-kassel-2027/", f"{DOMAIN}/termine-kassel-2027/"),
+        ganztag("winterzauber-2027-1", date(2027, 11, 4), date(2027, 11, 7), "Winterzauber in der Orangerie", "Orangerie, Auedamm 20B, Kassel",
+                f"Erstes von zwei Wochenenden. Mehr dazu: {DOMAIN}/winterzauber-kassel/", f"{DOMAIN}/winterzauber-kassel/"),
+        ganztag("winterzauber-2027-2", date(2027, 11, 11), date(2027, 11, 13), "Winterzauber in der Orangerie", "Orangerie, Auedamm 20B, Kassel",
+                f"Zweites von zwei Wochenenden. Mehr dazu: {DOMAIN}/winterzauber-kassel/", f"{DOMAIN}/winterzauber-kassel/"),
+        ganztag("weihnachtsmarkt-2027-1", date(2027, 11, 22), date(2027, 12, 23), "Märchenweihnachtsmarkt Kassel", "Innenstadt, Kassel",
+                f"Vom 24. bis 26. Dezember geschlossen, danach bis 30. Dezember offen. Mehr dazu: {DOMAIN}/weihnachtsmarkt-kassel/", f"{DOMAIN}/weihnachtsmarkt-kassel/"),
+        ganztag("weihnachtsmarkt-2027-2", date(2027, 12, 27), date(2027, 12, 30), "Märchenweihnachtsmarkt Kassel", "Innenstadt, Kassel",
+                f"Die letzten Tage nach Weihnachten. Mehr dazu: {DOMAIN}/weihnachtsmarkt-kassel/", f"{DOMAIN}/weihnachtsmarkt-kassel/"),
     ]
 
 
@@ -104,14 +119,14 @@ def ics(name, beschreibung, ereignisse):
 DATEIEN = {
     "wasserspiele-2027.ics": ("Wasserspiele Kassel 2027", "Alle 49 Wasserspieltage im Bergpark Wilhelmshöhe 2027, "
                               "gepflegt von kasselkenner.de", wasserspiele),
-    "kassel-2027.ics": ("Termine Kassel 2027", "Wasserspiele, Beleuchtete Wasserspiele, documenta 16 und Zissel 2027, "
+    "kassel-2027.ics": ("Termine Kassel 2027", "Wasserspiele, documenta 16, Zissel, Kulturzelt, Marathon, Winterzauber und Weihnachtsmarkt 2027, "
                         "gepflegt von kasselkenner.de", lambda: wasserspiele() + weitere()),
 }
 
 # Kasten auf diesen Seiten (Datei, Satz)
 KASTEN = {
     "wasserspiele-kassel": ("wasserspiele-2027.ics", "Hol dir alle 49 Wasserspieltage 2027 in deinen Kalender. Ändert sich ein Termin, ändert er sich bei dir mit."),
-    "termine-kassel-2027": ("kassel-2027.ics", "Hol dir alle Termine 2027 in deinen Kalender: Wasserspiele, beleuchtete Wasserspiele, documenta und Zissel. Ändert sich ein Termin, ändert er sich bei dir mit."),
+    "termine-kassel-2027": ("kassel-2027.ics", "Hol dir alle Termine 2027 in deinen Kalender: von den Wasserspielen über documenta und Zissel bis zum Weihnachtsmarkt. Ändert sich ein Termin, ändert er sich bei dir mit."),
 }
 
 

@@ -19,7 +19,7 @@ Zu Wohnen am Bergpark gehören zehn Ferienwohnungen. Neun liegen in Bad Wilhelms
 
 ## Wie wir prüfen
 
-- Jede Zahl auf dieser Seite, von Öffnungszeiten über Preise bis zu Fahrzeiten, stammt aus einer genannten Quelle, meist von den Betreibern selbst: Museumslandschaft Hessen Kassel, Stadt Kassel, documenta, Nordhessischer Verkehrsverbund.
+- Jede Zahl auf dieser Seite, von Öffnungszeiten über Preise bis zu Fahrzeiten, stammt aus einer genannten Quelle, meist von den Betreibern selbst: Hessen Kassel Heritage, Stadt Kassel, documenta, Nordhessischer Verkehrsverbund.
 - Unter jeder Überschrift steht, wann die Seite zuletzt geprüft wurde. Termine prüfen wir regelmäßig nach.
 - Beim Recherchieren und Formulieren helfen uns KI-Werkzeuge. Veröffentlicht wird keine Seite, bevor ich sie gelesen und freigegeben habe.
 
