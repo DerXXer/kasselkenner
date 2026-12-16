@@ -7,7 +7,7 @@ kleines Markdown: # bis ###, Absätze, - Listen, 1. Listen, | Tabellen |,
 **fett**, [Text](Link), > Hinweis. Ein Abschnitt '## Häufige Fragen' mit
 '### Frage' + Antwort wird zusätzlich als FAQPage ausgegeben.
 """
-import html, json, os, re, shutil, subprocess, sys
+import base64, html, json, os, re, shutil, subprocess, sys
 from datetime import date
 from pathlib import Path
 
@@ -802,21 +802,17 @@ DEMNAECHST = [("2026-11-23", "2026-12-30", "23. Nov. bis 30. Dez.", "Weihnachtsm
               ("2027-09-24", "2027-09-26", "24. bis 26. Sept.", "Kassel Marathon", "termine-kassel-2027"),
               ("2027-11-04", "2027-11-13", "ab 4. Nov.", "Winterzauber", "winterzauber-kassel"),
               ("2027-11-22", "2027-12-30", "ab 22. Nov.", "Weihnachtsmarkt", "weihnachtsmarkt-kassel")]
-# „Worauf hast du Lust?“: (Titel, Satz, Seite, Bild, Ort in heute.js oder None, Merkmale, von MMTT, bis MMTT); nur Fakten von den Seiten
-IDEEN = [
-    ("Über den Weihnachtsmarkt bummeln", "Riesenrad, Märchenwald mit Lagerfeuer und Glühwein.", "weihnachtsmarkt-kassel", "weihnachtsmarkt-kassel.jpg", "markt", "kinder zwei raus", "1120", "1230"),
-    ("Dem Wasser hinterherlaufen", "Vom Herkules bergab bis zur Großen Fontäne.", "wasserspiele-kassel", "wasserspiele-kaskaden.jpg", "wasser", "kinder zwei raus sehen", "0420", "1003"),
-    ("Eine echte Ritterburg erkunden", "Hinein geht es mit Führung, immer zur vollen Stunde.", "loewenburg-kassel", "loewenburg.jpg", "burg", "kinder zwei sehen", "0101", "1231"),
-    ("In warmer Sole treiben", "31 Grad warmes Wasser, drinnen und draußen.", "kurhessen-therme", "kurhessen-therme-aussen.jpg", "therme", "zwei warm", "0101", "1231"),
-    ("Vor echten Rembrandts stehen", "Alte Meister im Schloss, vor den Fenstern der Bergpark.", "schloss-wilhelmshoehe", "gemaeldegalerie.jpg", "schloss", "zwei warm sehen", "0101", "1231"),
-    ("In Grimms Märchen stöbern", "Anfassen und ausprobieren, dazu eine Dachterrasse mit Stadtblick.", "grimmwelt-kassel", "kinder-und-hausmaerchen.jpg", "grimm", "kinder zwei warm sehen", "0101", "1231"),
-    ("Unter 7.000 Sternen sitzen", "Im größten Planetarium Hessens geht das Licht aus.", "planetarium-kassel", "orangerie-winter-laser.jpg", "planetarium", "kinder zwei warm sehen", "0101", "1231"),
-    ("Im Winter unter Palmen stehen", "Orchideen und Kamelien im Großen Gewächshaus.", "kassel-im-winter", "gewaechshaus-kamelien.jpg", "gewaechs", "zwei warm sehen", "1101", "0331"),
-    ("Einem Saurier begegnen", "Saurier, Haie und Mammuts im Naturkundemuseum.", "kassel-bei-regen", "iguanodon-ottoneum-skelett.jpg", "natur", "kinder warm sehen", "0101", "1231"),
-    ("Durch den Habichtswald wandern", "Rundwege ab 2 Kilometern, einer mit Aussichtsturm.", "habichtswald-wandern", "kassel-steig-markierung-herkules.jpg", None, "kinder zwei hund raus", "0101", "1231"),
-    ("Durch die Karlsaue streifen", "Ein weiter Park an der Fulda, gleich neben der Innenstadt.", "orangerie-karlsaue", "karlsaue-spaziergang-hund.jpg", None, "hund raus zwei", "0101", "1231"),
-    ("Den Bergpark entdecken", "UNESCO-Welterbe, Eintritt frei, das ganze Jahr offen.", "bergpark-wilhelmshoehe", "blick-vom-herkules.jpg", None, "hund raus zwei kinder", "0101", "1231"),
+# Bühne „Worauf hast du Lust?“: (Titel, Satz, Seite, Ort in heute.js oder None, [(von, bis, Bild)…]); ein Moment ohne passendes Bild entfällt
+MOMENTE = [
+    ("Über der Stadt stehen", "Vom Herkules schaust du über den ganzen Bergpark bis in die Innenstadt.", "herkules-kassel", None, [("1101", "0331", "herkules-achse-daemmerung.jpg"), ("0401", "1031", "herkules-abendrot.jpg")]),
+    ("Zwischen Lichtern bummeln", "Riesenrad, Glühwein und ein Märchenwald mit Lagerfeuer.", "weihnachtsmarkt-kassel", "markt", [("1120", "1230", "weihnachtsmarkt-kassel.jpg")]),
+    ("Dem Wasser folgen", "Um 14.30 Uhr geht es am Herkules los, dann wandern alle mit bergab.", "wasserspiele-kassel", "wasser", [("0420", "1003", "kaskaden-besucher.jpg")]),
+    ("Eine Ritterburg erobern", "Türme, Zinnen und ein Burghof, mitten im Wald.", "loewenburg-kassel", "burg", [("0101", "1231", "loewenburg-abendsonne.jpg")]),
+    ("Den Kopf frei laufen", "Alte Bäume, stille Wege, Welterbe: der Bergpark Wilhelmshöhe.", "bergpark-wilhelmshoehe", None, [("1101", "0331", "sichelbachbecken-wintersonne.jpg"), ("0401", "1031", "herkules-abendhimmel-teich.jpg")]),
+    ("Unter Sternen sitzen", "In der Orangerie geht das Licht aus, und über dir stehen bis zu 7.000 Sterne.", "planetarium-kassel", "planetarium", [("0101", "1231", "orangerie-nacht.jpg")]),
+    ("Rembrandt treffen", "Alte Meister im Schloss, draußen vor den Fenstern der Park.", "schloss-wilhelmshoehe", "schloss", [("0101", "1231", "schloss-wilhelmshoehe-nacht.jpg")]),
 ]
+MOMENTE_MEHR = [("Mit Kindern", "kassel-mit-kindern"), ("Mit Hund", "kassel-mit-hund"), ("Bei Regen", "kassel-bei-regen"), ("In die Therme", "kurhessen-therme"), ("Ein ganzes Wochenende", "kassel-wochenende"), ("Wo übernachten?", "uebernachten-kassel")]
 # Tagesplan: (Überschrift, Satz, [(Zeit, Titel, Satz, Seite, Bild, bis oder None)])
 TAG_WINTER = ("Ein Wintertag in Kassel", "Geht dienstags bis sonntags. Über Weihnachten und den Jahreswechsel gelten andere Zeiten.",
               [("10 Uhr", "Rembrandt im Schloss", "Drinnen hängen die alten Meister, draußen liegt der Bergpark.", "schloss-wilhelmshoehe", "schloss-wilhelmshoehe.jpg", None),
@@ -841,26 +837,31 @@ def zur_zeit(reihe, md):
     return reihe[0]
 
 
-def lust_abschnitt(art, alle, md):
-    """Drei Varianten zur Auswahl (Aaron, 17.12.2026): a Bildwand, b Satz zum Ausfüllen, c Karten ziehen."""
-    def idee(i):
-        t, satz, s, b, ort, tags, _, _ = i
+def gilt(von, bis, md):
+    return von <= md <= bis if von <= bis else md >= von or md <= bis
+
+
+def vorschau(datei):
+    """Winzige Fassung des Fotos als Platzhalter, damit die Bühne beim Laden nicht schwarz ist."""
+    r = subprocess.run(["cwebp", "-quiet", "-q", "30", "-resize", "24", "0", str(WURZEL / "bilder" / datei), "-o", "-"], capture_output=True)
+    return "data:image/webp;base64," + base64.b64encode(r.stdout).decode() if r.returncode == 0 else ""
+
+
+def buehne(alle, md):
+    """„Worauf hast du Lust?“ als randlose Bühne: Laptop wechselt das Bild beim Scrollen oder Überfahren, am Handy schieben sich die Bilder übereinander."""
+    li = []
+    for t, satz, s, ort, bilder in MOMENTE:
+        b = next((x for v, e, x in bilder if gilt(v, e, md)), None)
+        if not b or s not in alle:
+            continue
         st = Path(b).stem
-        live = f'<span class="live" data-lust="{ort}" hidden></span>' if ort else '<span class="live r0">Ganzjährig offen</span>' if s != "habichtswald-wandern" else ""
-        return (f'<li class="idee" data-tags="{tags}"><a href="{s}/"><img src="bilder/{st}-600.webp" srcset="bilder/{st}-600.webp 600w, bilder/{st}.webp 1200w" '
-                f'sizes="(max-width:600px) 85vw, 600px" alt="{html.escape(BILDNACHWEIS.get(b, {}).get("alt", ""))}" width="1200" height="900" loading="lazy">'
-                f'<span class="txt">{live}<b>{html.escape(t)}</b><span>{html.escape(satz)}</span></span></a></li>')
-    da = [i for i in IDEEN if i[2] in alle and ((i[6] <= md <= i[7]) if i[6] <= i[7] else (md >= i[6] or md <= i[7]))]
-    liste = f'<ul class="ideen">{"".join(idee(i) for i in (da[:7] if art == "a" else da))}</ul>'
-    if art == "b":
-        kopf = """<h2>Worauf hast du Lust?</h2><p class="satz">Ich bin <select name="wer" aria-label="Mit wem"><option value="zwei">zu zweit</option><option value="kinder">mit Kindern</option><option value="hund">mit Hund</option><option value="zwei">allein</option></select> in Kassel, habe <select name="zeit" aria-label="Wie lange"><option value="tag">heute Zeit</option><option value="zwei">ein ganzes Wochenende</option></select> und will <select name="lust" aria-label="Worauf"><option value="warm">ins Warme</option><option value="raus">raus an die Luft</option><option value="sehen">etwas Besonderes sehen</option></select>.</p><p class="satz-hinweis" aria-live="polite">Ideen für dich:</p>"""
-        fuss = '<p class="satz-nacht" hidden>Zwei Tage, gut gefüllt: <a href="kassel-wochenende/">der Plan fürs Wochenende</a> und <a href="uebernachten-kassel/">in welchem Stadtteil du am besten schläfst</a>.</p>'
-    elif art == "c":
-        kopf = "<h2>Worauf hast du Lust?</h2>"
-        fuss = '<div class="zug"><button type="button" class="zug-zurueck" aria-label="Vorige Idee"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="zug-weiter">Lieber was anderes</button><span class="zug-zahl" aria-live="polite"></span></div>'
-    else:
-        kopf, fuss = "<h2>Worauf hast du Lust?</h2>", ""
-    return f'<section class="lust2 lust-{art}" data-art="{art}"><div class="breite"><div class="lust-kopf">{kopf}</div>{liste}{fuss}</div></section>'
+        live = f'<span class="live" data-lust="{ort}" hidden></span>' if ort else '<span class="live r0">Eintritt frei</span>' if s == "bergpark-wilhelmshoehe" else ""
+        li.append(f'<li class="idee m-{st}"><img src="bilder/{st}.webp" srcset="bilder/{st}-600.webp 600w, bilder/{st}.webp 1200w, bilder/{st}-1920.webp 1920w" sizes="100vw" '
+                  f'alt="{html.escape(BILDNACHWEIS.get(b, {}).get("alt", ""))}" width="1200" height="800" loading="lazy" decoding="async" style="background-image:url({vorschau(b)})">'
+                  f'<a href="{s}/"><b>{html.escape(t)}</b><span class="dazu"><span>{html.escape(satz)}</span>{live}</span></a></li>')
+    mehr = "".join(f'<li><a href="{s}/">{t}</a></li>' for t, s in MOMENTE_MEHR if s in alle)
+    return (f'<section class="momente" style="--n:{len(li)}"><div class="momente-feld"><h2>Worauf hast du Lust?</h2><ul class="momente-liste">{"".join(li)}</ul></div></section>'
+            f'<nav class="momente-mehr" aria-label="Weitere Ideen"><ul class="breite">{mehr}</ul></nav>')
 
 
 def polaroid_link(s, alle, titel=None):
@@ -897,7 +898,7 @@ def startseite(meta, h1_text, lede, rest, alle):
 <div class="breite"><div class="start-titel"><h1>{h1_text}</h1><p>{lede}</p></div>
 <div class="heute"><h2>Jetzt in Kassel</h2><p class="heute-tag">Übliche Öffnungszeiten</p><ul>{zeilen}</ul>
 <button class="heute-mehr" type="button" aria-expanded="false">Alle Ziele anzeigen</button></div></div></section>
-{lust_abschnitt(os.environ.get("LUST", "a"), alle, md)}
+{buehne(alle, md)}
 <section class="tagesplan"><div class="breite"><h2>{html.escape(tag_titel)}</h2><p>{html.escape(tag_satz)}</p><ol>{stationen_html}</ol></div></section>
 <section class="breite demnaechst"><div><h2>Das kommt in Kassel</h2><p>Alle Termine 2027 gibt es auch als Kalender fürs Handy.</p><a class="knopf" href="termine-kassel-2027/">Termine 2027 ansehen</a></div><ol>{kommt}</ol></section>
 <section class="breite start-eigen">{eigenwerbung("index", "", quer=True)}</section>
@@ -933,7 +934,8 @@ def bilder_kopieren(benutzt):
             continue
         # WebP in zwei Breiten: 1200 für große Bildschirme, 600 für Handy und Polaroids (SEO-Prüfung 09.10.2026)
         # Zielgröße statt fester Qualität: 1200er höchstens ca. 110 KB, 600er ca. 40 KB
-        for breite, endung, ziel_kb in ((1200, "", 110), (600, "-600", 40)):
+        gross = ((1920, "-1920", 240),) if q.name in {b[2] for m in MOMENTE for b in m[4]} else ()
+        for breite, endung, ziel_kb in ((1200, "", 110), (600, "-600", 40)) + gross:
             webp = ziel / (Path(name).stem + endung + ".webp")
             if not webp.exists() or webp.stat().st_mtime < q.stat().st_mtime:
                 subprocess.run(["cwebp", "-quiet", "-size", str(ziel_kb * 1000), "-pass", "6", "-m", "6", "-resize", str(breite), "0",
@@ -983,7 +985,7 @@ def main():
         seiten["bildnachweise"] = ({"titel": "Bildnachweise | Kasselkenner", "beschreibung": "Urheber, Lizenzen und Quellen aller Fotos auf kasselkenner.de. Die Fotos sind zugeschnitten, verkleinert und umgewandelt.",
                                     "slug": "bildnachweise", "art": "rechtliches", "eigenwerbung": "nein", "sitemap": "nein"}, rumpf)
     alle = {s: m for s, (m, _) in seiten.items()}
-    benutzt = {m["bild"] for m in alle.values() if m.get("bild")} | {EIGEN_BILD} | {r[2] for r in START_BILD} | {i[3] for i in IDEEN} | {st[4] for tg in (TAG_WINTER, TAG_WASSER) for st in tg[2]} | {w[1] for w in WOHNUNG.values()} | {u[0] for u in UEBERSICHT_FOTO.values()} | \
+    benutzt = {m["bild"] for m in alle.values() if m.get("bild")} | {EIGEN_BILD} | {r[2] for r in START_BILD} | {b[2] for m in MOMENTE for b in m[4]} | {st[4] for tg in (TAG_WINTER, TAG_WASSER) for st in tg[2]} | {w[1] for w in WOHNUNG.values()} | {u[0] for u in UEBERSICHT_FOTO.values()} | \
         {b for _, r in seiten.values() for b in re.findall(r"^!\[[^\]]*\]\(([^)\s]+)\)", r, re.M)}
     bilder_kopieren(benutzt)  # vorab, damit Bildmaße für og:image und JSON-LD bekannt sind
     for slug, (meta, rumpf) in seiten.items():

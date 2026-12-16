@@ -1,24 +1,11 @@
-/* „Worauf hast du Lust?“ – Varianten b (Satz) und c (Karten ziehen); a braucht nur die Sortierung */
+/* Bühne „Worauf hast du Lust?“ am Laptop: Bild wechselt beim Scrollen, Überfahren und mit der Tabtaste */
 (function(){
-var l=document.querySelector('.lust2');if(!l)return;
-var alle=[].slice.call(l.querySelectorAll('.idee')),K=window.KKheute,art=l.getAttribute('data-art');
-function rang(e){return +(e.getAttribute('data-rang')||0)}
-var sort=alle.slice().sort(function(a,b){return (rang(a)>1)-(rang(b)>1)||alle.indexOf(a)-alle.indexOf(b)});
-var ul=l.querySelector('.ideen');sort.forEach(function(e){ul.appendChild(e)});
-if(art==='b'){
- var w=l.querySelector('[name=wer]'),m=l.querySelector('[name=lust]'),z=l.querySelector('[name=zeit]'),h=l.querySelector('.satz-hinweis'),n=l.querySelector('.satz-nacht');
- function hat(e,t){return (' '+e.getAttribute('data-tags')+' ').indexOf(' '+t+' ')>-1}
- function neu(){var p=sort.filter(function(e){return hat(e,w.value)}),g=p.filter(function(e){return hat(e,m.value)}),r=g.concat(p.filter(function(e){return g.indexOf(e)<0}));
-  if(g.length)r=g.length>2?g:r;r=r.slice(0,3);sort.forEach(function(e){e.hidden=r.indexOf(e)<0});r.forEach(function(e){ul.appendChild(e)});
-  h.textContent=w.value==='hund'&&m.value!=='raus'?'In die meisten Häuser darf dein Hund nicht mit. Draußen geht das:':'Dann mach das:';n.hidden=z.value!=='zwei'}
- [w,m,z].forEach(function(x){x.onchange=neu});l.classList.add('lebt');neu();
-}
-if(art==='c'){
- var i=0,zahl=l.querySelector('.zug-zahl');
- function zeig(){sort.forEach(function(e,k){var d=(k-i+sort.length)%sort.length;e.setAttribute('data-lage',d<3?d:'weg');e.inert=d!==0});zahl.textContent='Idee '+(i+1)+' von '+sort.length}
- function geh(s){i=(i+s+sort.length)%sort.length;zeig()}
- l.querySelector('.zug-weiter').onclick=function(){geh(1)};l.querySelector('.zug-zurueck').onclick=function(){geh(-1)};
- var x0=null;ul.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
- ul.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>45)geh(dx<0?1:-1)},{passive:true});
- l.classList.add('lebt');zeig();
-}})();
+var m=document.querySelector('.momente');if(!m)return;
+var l=[].slice.call(m.querySelectorAll('.idee')),q=matchMedia('(min-width:900px)'),vorher=-1;
+function an(i){l.forEach(function(e,j){e.classList.toggle('an',i===j)})}
+function schritt(){if(!q.matches)return;var r=m.getBoundingClientRect(),w=r.height-innerHeight,i=w<50?0:Math.max(0,Math.min(l.length-1,Math.floor(-r.top/w*l.length)));if(i!==vorher){vorher=i;an(i)}}
+l.forEach(function(e,i){var a=e.querySelector('a');a.addEventListener('mousemove',function(){if(!e.classList.contains('an'))an(i)});a.addEventListener('focus',function(){an(i)})});
+/* Bilder laden, kurz bevor die Bühne kommt, damit kein Wechsel leer ist */
+new IntersectionObserver(function(x,o){if(x[0].isIntersecting){if(q.matches)l.forEach(function(e){e.querySelector('img').loading='eager'});o.disconnect()}},{rootMargin:'1600px'}).observe(m);
+m.classList.add('lebt');schritt();addEventListener('scroll',schritt,{passive:true});addEventListener('resize',function(){vorher=-1;schritt()});
+})();
