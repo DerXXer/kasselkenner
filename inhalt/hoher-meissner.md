@@ -5,14 +5,14 @@ slug: hoher-meissner
 kurz: Hoher Meißner
 bild: hoher-meissner-frau-holle-teich.jpg
 stand: 2026-12-16
-blick: Höhe=rund 751 Meter | Große Runde P1=13,7 Kilometer, gut 4 Stunden | Barfußpfad=ab Frühjahr 2027, 2 Euro | Bus=Linie 290 bis Schwalbenthal | Ab Kassel=rund 40 Kilometer
+blick: Höhe=rund 751 Meter | Große Runde=13,7 Kilometer ~ gut 4 Stunden, Weg P1 | Barfußpfad=2 Euro ~ ab Frühjahr 2027 | Bus=Linie 290 ~ bis Schwalbenthal | Ab Kassel=rund 40 Kilometer
 weiter: doernberg, habichtswald-wandern, ausflugsziele-nordhessen
 ---
 # Hoher Meißner: wandern auf dem Berg der Frau Holle
 
 Der Hohe Meißner ist der Berg, auf dem Frau Holle ihre Betten ausschüttelt. Oben gibt es dunkle Teiche, Felder aus Basaltblöcken und weite Blicke ins Land. Du kannst hier vier Stunden wandern oder einfach nur zum Teich spazieren.
 
-:::kacheln Die Sagen am Wegesrand | Sechs Orte liegen auf der großen Runde.
+:::kacheln Sagen und Steine am Wegesrand | Sechs Stopps auf der großen Runde.
 Wo wohnt Frau Holle? | frau-holle-figur.jpg@50% 15% | Frau-Holle-Teich | Auf dem Grund, so erzählt die Sage, steht ihr silbernes Schloss. Am Ufer wacht sie als Figur aus Holz.
 Was riecht hier so? | stinksteinwand.jpg | Stinksteinwand | Unter der Wand schwelt noch heute Kohle. Du riechst sie, bevor du sie siehst.
 Wo läufst du durch ein Meer aus Stein? | =Basalt | Seesteine | Steile Stufen führen mitten durch die Felsblöcke. Geh gegen den Uhrzeigersinn, dann nimmst du sie bergauf.

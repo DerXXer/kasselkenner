@@ -5,7 +5,7 @@ slug: zissel-kassel
 kurz: Zissel
 bild: drahtbruecke-nacht.jpg
 stand: 2026-12-01
-blick: Termin 2027=30. Juli bis 2. August | Ort=Auedamm und Karlswiese | Programm=steht noch nicht fest | Drachenboot-Cup=31. Juli 2027 | Anreise=Tram bis Friedrichsplatz | Veranstalter=Zissel in Kassel e.V.
+blick: Termin 2027=30. Juli ~ bis 2. August | Ort=Auedamm ~ und Karlswiese | Programm=kommt noch ~ es steht noch nicht fest | Drachenboote=31. Juli ~ Drachenboot-Cup | Anreise=mit der Tram ~ bis Friedrichsplatz
 weiter: kassel-mit-kindern, weihnachtsmarkt-kassel, uebernachten-kassel
 ---
 # Zissel Kassel: wann ist das Volks- und Wasserfest?

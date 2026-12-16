@@ -6,7 +6,7 @@ kurz: Tierpark Sababurg
 bild: tierpark-sababurg-wisent.jpg
 bildlage: 30% 12%
 stand: 2026-12-16
-blick: Eintritt=12 Euro, Kinder 7,50 Euro | Familie=31 Euro | Geöffnet=täglich, April bis September 8 bis 18 Uhr | Flugschau=März bis November, außer montags | Parken=kostenlos | Hunde=frei, an der Leine
+blick: Eintritt=12 Euro ~ Kinder 7,50 Euro | Familie=31 Euro | Geöffnet=täglich ~ April bis September 8 bis 18 Uhr | Flugschau=ab März ~ bis November, außer montags | Parken=kostenlos | Hunde=frei ~ an der Leine
 weiter: ausflugsziele-nordhessen, wildpark-edersee, kassel-mit-hund
 ---
 # Tierpark Sababurg: Wisente, Wölfe und Adler im Reinhardswald
@@ -16,7 +16,7 @@ Der Tierpark Sababurg ist ein Ausflug für den ganzen Tag: ein weiter Park mitte
 :::uhr Wann kommst du an? | 8 | 17 | 10
 10.30, 15.00 | Pinguine | Fütterung im Kinderzoo, gleich am Eingang.
 11.00, 15.30 | Erdmännchen und Kattas | Fütterung im Kinderzoo.
-11.30, 14.00, 16.15 | Flugschau | Falken, Eulen und Adler, rund 30 Minuten. Von März bis Oktober, außer montags.
+11.30, 14.00, 16.15 | Flugschau | Falken, Eulen und Adler, rund 30 Minuten. Außer montags. Im November ohne die letzte Schau, danach ist bis Ende Februar Pause.
 15.15 | Waschbären | Fütterung von April bis Oktober.
 :::
 

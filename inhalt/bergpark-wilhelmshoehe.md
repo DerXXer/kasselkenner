@@ -5,7 +5,7 @@ slug: bergpark-wilhelmshoehe
 kurz: Bergpark
 bild: teufelsbruecke.jpg
 stand: 2026-12-01
-blick: Eintritt=Park frei | Geöffnet=ganzjährig | Rundweg=rund 2,3 km bergab | Anreise=Tram 4, dann Bus 22 | Parken=am Herkules und am Schloss | Welterbe=seit 2013
+blick: Eintritt=frei ~ das ganze Jahr offen | Rundweg=rund 2,3 Kilometer ~ bergab | Welterbe=seit 2013 | Anreise=Tram 4 ~ dann Bus 22 | Parken=oben oder unten ~ am Herkules und am Schloss
 weiter: wasserspiele-kassel, herkules-kassel, kassel-im-winter
 sprung: Erleben=#was-gibt-es-im-bergpark | Rundweg=#wie-laeuft-man-den-bergpark-an-einem-tag-ab | Preise=#was-kosten-die-tickets-im-bergpark | Anreise=#wie-komme-ich-zum-bergpark-wilhelmshoehe | Fragen=#haeufige-fragen
 ---
@@ -14,7 +14,7 @@ sprung: Erleben=#was-gibt-es-im-bergpark | Rundweg=#wie-laeuft-man-den-bergpark-
 Der Bergpark Wilhelmshöhe zieht sich im Westen Kassels einen steilen Hang hinauf, mit dem Herkules ganz oben, Schloss Wilhelmshöhe unten und der Löwenburg dazwischen. Für einen Tag draußen ist er die erste Adresse in Kassel, am entspanntesten, wenn du oben startest und bergab gehst.
 
 :::momente Was gibt es im Bergpark?
-loewenburg-abendsonne.jpg@24% 50% | In einer Ritterburg landen | Die Löwenburg wurde gleich als Ruine gebaut. Hinein kommst du mit Führung zur vollen Stunde. | [Zur Löwenburg](/loewenburg-kassel/)
+loewenburg-abendsonne.jpg@24% 50% | In einer Ritterburg landen | Die Löwenburg wurde gleich als Ruine gebaut. Hinein kommst du mit Führung zur halben Stunde. | [Zur Löwenburg](/loewenburg-kassel/)
 =515 Meter | Vom Herkules hinunterschauen | So hoch steht er über dem Meer. Von dort siehst du, wie Park, Schloss und Stadt in einer Linie liegen. | [Zum Herkules](/herkules-kassel/)
 grosse-fontaene.jpg@56% 50% | Die Fontäne steigen sehen | Rund 50 Meter hoch, ganz ohne Pumpe. Von Mai bis Oktober an festen Tagen um 15.45 Uhr. | [Zu den Wasserspielen](/wasserspiele-kassel/)
 gemaeldegalerie.jpg@60% 50% | Vor den Alten Meistern stehen | Im Schloss hängt die Gemäldegalerie, dazu kommt die Antikensammlung. | [Zum Schloss Wilhelmshöhe](/schloss-wilhelmshoehe/)
@@ -40,7 +40,7 @@ Vom Herkules bis zum Schloss sind es rund 2,3 km, und es geht nur bergab. Am beq
 2. **Herkules und Besucherzentrum:** Blick über Park und Stadt, vom 1. April bis 31. Oktober auch ins Oktogon.
 3. **Die Kaskaden hinunter:** über 500 Stufen ohne Geländer, feste Schuhe und ein sicherer Tritt sind nötig.
 4. **Steinhöfer Wasserfall, Teufelsbrücke und Aquädukt:** die Stationen der Wasserspiele auf dem Weg nach unten.
-5. **Abstecher zur Löwenburg:** Führung zur vollen Stunde, am besten vorab buchen.
+5. **Abstecher zur Löwenburg:** Führung zur halben Stunde, am besten vorab buchen.
 6. **Große Fontäne:** am Fontänenteich unterhalb des Aquädukts.
 7. **Schloss Wilhelmshöhe:** Gemäldegalerie oder Café Jérôme zum Abschluss.
 8. **Zurück:** Tram 1 ab Wilhelmshöhe (Park) über den Bahnhof Wilhelmshöhe in die Innenstadt.

@@ -5,7 +5,7 @@ slug: kassel-im-winter
 kurz: Im Winter
 bild: karlsaue-winter-schnee.jpg
 stand: 2026-11-20
-blick: Bergpark=ganzjährig, Eintritt frei | Gewächshaus=1. November bis 31. März | Weihnachtsmarkt=23. November bis 30. Dezember | Therme=täglich 9 bis 22 Uhr | Herkules-Monument=im Winter geschlossen
+blick: Weihnachtsmarkt=bis 30. Dezember ~ 24. bis 26. Dezember zu | Therme=täglich 9 bis 22 Uhr | Bergpark=frei ~ das ganze Jahr offen | Gewächshaus=bis 31. März ~ seit 1. November | Herkules=geschlossen ~ im Winter
 weiter: weihnachtsmarkt-kassel, winterzauber-kassel, bergpark-wilhelmshoehe
 sprung: Erleben=#was-du-im-winter-alles-machen-kannst | Bergpark=#was-kannst-du-im-winter-im-bergpark-machen | Therme=#wo-waermst-du-dich-nach-einem-kalten-tag-auf | Geschlossen=#was-ist-in-kassel-im-winter-geschlossen | Fragen=#haeufige-fragen
 ---
@@ -42,7 +42,7 @@ Der Bergpark Wilhelmshöhe ist das ganze Jahr geöffnet, die Wege kosten nichts.
 
 Das Herkules-Monument selbst ist in den Wintermonaten geschlossen, geöffnet ist es vom 1. April bis 31. Oktober. Das Besucherzentrum am Herkules hat dagegen auch im Winter offen, dienstags bis sonntags und an Feiertagen von 10 bis 17 Uhr, mit Ausstellung, Shop und kleinen Erfrischungen.
 
-Unten im Park bleibt Schloss Wilhelmshöhe dienstags bis sonntags von 10 bis 17 Uhr geöffnet. Die Löwenburg kannst du von November bis März freitags bis sonntags und an Feiertagen von 10 bis 16 Uhr besichtigen, mit Führung zur vollen Stunde. Mehr zum Park unter [Bergpark Wilhelmshöhe](/bergpark-wilhelmshoehe/).
+Unten im Park bleibt Schloss Wilhelmshöhe dienstags bis sonntags von 10 bis 17 Uhr geöffnet. Die Löwenburg kannst du von November bis März freitags bis sonntags und an Feiertagen von 10 bis 16 Uhr besichtigen, mit Führung zur halben Stunde. Mehr zum Park unter [Bergpark Wilhelmshöhe](/bergpark-wilhelmshoehe/).
 
 ### Warum lohnt sich das Große Gewächshaus im Winter?
 

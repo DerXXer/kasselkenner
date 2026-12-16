@@ -5,7 +5,7 @@ slug: planetarium-kassel
 kurz: Planetarium
 bild: teleskop-orangerie.jpg
 stand: 2026-11-16
-blick: Geöffnet=Do bis So und feiertags 10 bis 17 Uhr | Eintritt=8 Euro, ermäßigt 5 Euro | Unter 18=2 Euro | Plätze=54 | Kinder=ab 3 Jahren | Ort=Orangerie, An der Karlsaue 20d
+blick: Geöffnet=Do bis So ~ und an Feiertagen, 10 bis 17 Uhr | Eintritt=8 Euro ~ ermäßigt 5 Euro | Unter 18=2 Euro | Kinder=ab 3 Jahren | Plätze=54 | Ort=Orangerie ~ An der Karlsaue 20d
 weiter: kassel-bei-regen, kassel-mit-kindern, grimmwelt-kassel
 ---
 # Planetarium Kassel: Sternenhimmel in der Orangerie

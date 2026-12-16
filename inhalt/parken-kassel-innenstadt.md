@@ -5,17 +5,16 @@ slug: parken-kassel-innenstadt
 kurz: Parken Innenstadt
 bild: parkhaus-blick-innenstadt.jpg
 stand: 2026-12-01
-blick: Größte Tiefgarage=Friedrichsplatz, 980 Plätze | Rund um die Uhr=Kurfürsten Galerie und Galeria | Straßenrand Zentrum=2 Euro je Stunde, höchstens 3 Stunden | Sonntags=am Straßenrand im Zentrum frei
+blick: Größte Tiefgarage=980 Plätze ~ Friedrichsplatz | Immer offen=Kurfürsten Galerie ~ und Galeria | Am Straßenrand=2 Euro ~ je Stunde, im Zentrum höchstens 3 Stunden | Sonntags=kostenlos ~ am Straßenrand im Zentrum
 weiter: parken-bahnhof-wilhelmshoehe, parken-bergpark-wilhelmshoehe, weihnachtsmarkt-kassel
 ---
 # Parkhaus Kassel: wo du in der Innenstadt am besten parkst
 
-Wer mit dem Auto in die Kasseler Innenstadt fährt, findet rund um Friedrichsplatz und Königsstraße sieben große Parkhäuser und Parkplätze mit zusammen gut 2.600 Plätzen. Am Straßenrand darfst du im Zentrum höchstens drei Stunden stehen, für einen langen Stadttag ist das Parkhaus deshalb meist die entspanntere Wahl.
+Wer mit dem Auto in die Kasseler Innenstadt fährt, findet rund um Friedrichsplatz und Königsstraße sieben große Parkhäuser und Parkplätze mit zusammen gut 2.600 Plätzen. Das Parkhaus Wilhelmsstraße ist seit einem Brand am 3. Dezember 2026 bis auf Weiteres geschlossen. Am Straßenrand darfst du im Zentrum höchstens drei Stunden stehen, für einen langen Stadttag ist das Parkhaus deshalb meist die entspanntere Wahl.
 
 :::woche Wann kommst du in die Stadt? | 11
 Tiefgarage Friedrichsplatz | Mo-Do 6-24, Fr-Sa 6-25, So 9-24 | 980 | Die größte, mitten zwischen Fridericianum und Königsstraße. Einfahrt 2,10 Meter hoch.
 Kurfürsten Galerie | immer | 560 | Rund um die Uhr offen, mit 1,95 Metern die niedrigste Einfahrt.
-Wilhelmsstraße | Mo-Sa 7-26, So 11-26 | 322 | Am Kino, auch spät am Abend.
 Parkplatz Rathaus | Mo-Do 17-24, Fr 13-24, So 9-24 | 228 | Einfahrt 3,60 Meter hoch, hier passt auch ein Transporter.
 City Point | Mo-Sa 7-21:15 | 220 | An der Ecke Mauerstraße und Hedwigstraße.
 Galeria | immer | 210 | Rund um die Uhr offen. Zahlen kannst du auch später online.
@@ -30,7 +29,7 @@ Alle liegen wenige Gehminuten von der Fußgängerzone entfernt. Welches gerade P
 |---|---|---|---|
 | Tiefgarage Friedrichsplatz | Steinweg und Du-Ry-Straße | 980 | Mo bis Do 6 bis 24 Uhr, Fr und Sa 6 bis 1 Uhr, So 9 bis 24 Uhr |
 | Kurfürsten Galerie | Spohrstraße und Mauerstraße | 560 | rund um die Uhr |
-| Wilhelmsstraße | Garde-du-Corps-Straße 5 | 322 | Mo bis Sa 7 bis 2 Uhr, So 11 bis 2 Uhr |
+| Wilhelmsstraße | Garde-du-Corps-Straße 5 | 322 | zurzeit geschlossen |
 | Parkplatz Rathaus | Karlsplatz | 228 | Mo bis Do ab 17 Uhr, Fr ab 13 Uhr, So ab 9 Uhr |
 | City Point | Mauerstraße, Ecke Hedwigstraße | 220 | Mo bis Sa 7 bis 21.15 Uhr |
 | Galeria | Neue Fahrt 7 | 210 | rund um die Uhr |
@@ -38,7 +37,7 @@ Alle liegen wenige Gehminuten von der Fußgängerzone entfernt. Welches gerade P
 
 Die **Tiefgarage Friedrichsplatz** ist die größte und liegt mitten zwischen Fridericianum, Staatstheater und Königsstraße. Sie erkennt dein Kennzeichen bei der Einfahrt, hat Frauen-, Eltern-Kind- und Behindertenplätze, einen Aufzug und Ladestationen für E-Autos und E-Bikes. Die Einfahrt ist 2,10 Meter hoch. Mit der Online-ParkCard der Parkhausgesellschaft ist nach letztem Stand die erste halbe Stunde frei, danach kostet jede angefangene Stunde 2 Euro; den aktuellen Tarif prüfst du am besten vor dem Besuch.
 
-Im **Parkhaus Galeria** an der Neuen Fahrt zahlst du am Automaten oder online, das geht noch bis 48 Stunden nach dem Parken. Die **Kurfürsten Galerie** ist mit 1,95 Metern Einfahrtshöhe die niedrigste. Mit einem Transporter passt am ehesten der Parkplatz Rathaus, seine Einfahrt am Karlsplatz ist 3,60 Meter hoch. Ins **Parkhaus Wilhelmsstraße** am Kino kommst du auch spät abends noch hinein und wieder heraus.
+Im **Parkhaus Galeria** an der Neuen Fahrt zahlst du am Automaten oder online, das geht noch bis 48 Stunden nach dem Parken. Die **Kurfürsten Galerie** ist mit 1,95 Metern Einfahrtshöhe die niedrigste. Mit einem Transporter passt am ehesten der Parkplatz Rathaus, seine Einfahrt am Karlsplatz ist 3,60 Meter hoch. Das **Parkhaus Wilhelmsstraße** am Kino ist nach einem Brand zurzeit zu. Wann es wieder öffnet, steht noch nicht fest.
 
 Auf dem **Parkplatz Rathaus** zahlst du dieselben Gebühren wie am Straßenrand in der Zone Zentrum, er wird von der Stadt betrieben. Die Preise der übrigen Parkhäuser legen ihre Betreiber fest, schau dafür vor dem Besuch auf deren Seiten.
 
@@ -58,7 +57,7 @@ Nach letztem Stand weitet die Stadt die gebührenpflichtigen Zonen nach und nach
 
 ## Parken am Sonntag
 
-Sonntags ist der Straßenrand im Zentrum und in der Zone II frei. Ausnahmen sind der Auedamm, der Willy-Brandt-Platz am Bahnhof Wilhelmshöhe und die Berta-von-Suttner-Straße in Bad Wilhelmshöhe, dort zahlst du auch am Sonntag von 9 bis 18 Uhr. Bei den Parkhäusern haben City Point und Martinskirche sonntags geschlossen, die Tiefgarage Friedrichsplatz öffnet um 9 Uhr, die Wilhelmsstraße um 11 Uhr.
+Sonntags ist der Straßenrand im Zentrum und in der Zone II frei. Ausnahmen sind der Auedamm, der Willy-Brandt-Platz am Bahnhof Wilhelmshöhe und die Berta-von-Suttner-Straße in Bad Wilhelmshöhe, dort zahlst du auch am Sonntag von 9 bis 18 Uhr. Bei den Parkhäusern haben City Point und Martinskirche sonntags geschlossen, die Tiefgarage Friedrichsplatz öffnet um 9 Uhr.
 
 ## Park and Ride: Auto stehen lassen, mit der Tram in die Stadt
 
@@ -90,7 +89,7 @@ Die Tiefgarage Friedrichsplatz ist mit 980 Plätzen das größte Parkhaus der Ka
 
 ### Welche Parkhäuser in Kassel sind rund um die Uhr geöffnet?
 
-Die Kurfürsten Galerie und das Parkhaus Galeria an der Neuen Fahrt sind durchgehend geöffnet. Die Tiefgarage Friedrichsplatz hat freitags und samstags bis 1 Uhr nachts offen, die Wilhelmsstraße jeden Tag bis 2 Uhr.
+Die Kurfürsten Galerie und das Parkhaus Galeria an der Neuen Fahrt sind durchgehend geöffnet. Die Tiefgarage Friedrichsplatz hat freitags und samstags bis 1 Uhr nachts offen.
 
 ### Was kostet Parken in der Kasseler Innenstadt?
 

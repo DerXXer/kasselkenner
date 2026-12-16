@@ -5,7 +5,7 @@ slug: parken-bergpark-wilhelmshoehe
 kurz: Parken
 bild: parkplatz-herkules.jpg
 stand: 2026-12-01
-blick: Plätze=Herkules 280, Schloss 390 | Normale Tage=erste 30 Min. frei, Tag 5 Euro | Wasserspieltage=8,50 Euro (9.30 bis 15 Uhr) | Shuttle=2 Euro je Fahrt | Ohne Auto=Tram 1 und 4, Bus 22 und 23
+blick: Tagesticket=5 Euro ~ die ersten 30 Minuten sind frei | Wasserspieltage=8,50 Euro ~ von 9.30 bis 15 Uhr | Plätze=280 oben ~ am Schloss 390 | Shuttle=2 Euro ~ je Fahrt | Ohne Auto=Tram 1 und 4 ~ dazu Bus 22 und 23
 weiter: wasserspiele-kassel, herkules-kassel, bergpark-wilhelmshoehe
 ---
 # Wilhelmshöhe Parkplatz: Parken am Bergpark und am Herkules
@@ -85,7 +85,7 @@ Eine einfache Fahrt kostet 2 Euro, Kinder bis 6 Jahre fahren frei, ebenso Mensch
 ### Wie komme ich ohne Auto zum Bergpark?
 
 - **Linie 1:** Die Tram fährt über den Bahnhof Wilhelmshöhe zur Endhaltestelle Wilhelmshöhe (Park) am unteren Bergpark; an Wasserspieltagen von 10.30 bis 17.15 Uhr alle 15 Minuten.
-- **Linie 4:** Die Tram fährt von der Innenstadt und vom Bahnhof Wilhelmshöhe bis Druseltal; sonntags von 12 bis 15 Uhr und werktags bis 20 Uhr alle 15 Minuten, sonst halbstündlich.
+- **Linie 4:** Die Tram fährt von der Innenstadt und vom Bahnhof Wilhelmshöhe bis Druseltal, werktags tagsüber bis 20 Uhr alle 15 Minuten, abends und sonntags halbstündlich.
 - **Bus 22:** halbstündlich von Druseltal zum Herkules.
 - **Bus 23:** nur an Wasserspieltagen alle 10 bis 30 Minuten von Wilhelmshöhe (Park) über Druseltal zum Herkules, bis 18 Uhr; der Beginn ist uneinheitlich mit 11 oder 12 Uhr angegeben.
 - **Linie 24:** täglich von 10 bis 18 Uhr alle 30 Minuten vom Bahnhof Wilhelmshöhe (Bussteig A) über Wilhelmshöhe (Park) und die Haltestelle P+R Wilhelmshöhe (Park) zum Schloss.

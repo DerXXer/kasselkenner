@@ -5,7 +5,7 @@ slug: parken-bahnhof-wilhelmshoehe
 kurz: Parken am Bahnhof
 bild: bahnhof-wilhelmshoehe-haltestelle.jpg
 stand: 2026-12-01
-blick: Parkdeck DB=370 Plätze, 2 Euro je Std., 24 Euro am Tag | Graf-Bernadotte-Platz=5 Euro für 24 Std., 20 Euro für 16 Tage | Atrium=1 Euro je Std., 20 Euro für 24 Std. | Kurz halten=Willy-Brandt-Platz, höchstens 60 Min. | Kostenlos=keiner der acht Plätze
+blick: Am günstigsten=5 Euro ~ 24 Stunden am Graf-Bernadotte-Platz | Parkdeck der Bahn=24 Euro ~ am Tag, 2,20 Euro je Stunde | Atrium=20 Euro ~ für 24 Stunden, 1 Euro je Stunde | Kurz halten=60 Minuten ~ höchstens, Willy-Brandt-Platz | Kostenlos=keiner ~ der acht Plätze
 weiter: mit-bus-und-bahn-zum-bergpark, parken-bergpark-wilhelmshoehe, uebernachten-kassel
 ---
 # Parken am Bahnhof Kassel-Wilhelmshöhe: Preise, Plätze und der günstigste Weg
@@ -15,8 +15,8 @@ Am ICE-Bahnhof Kassel-Wilhelmshöhe gibt es acht Parkplätze, vom Kurzzeitplatz 
 :::dauer Wie lange bleibt dein Auto stehen? | Der günstigste Platz steht oben.
  | 1 Stunde | 1 Tag | 3 Tage | 1 Woche | 16 Tage
 Graf-Bernadotte-Platz | ? | 5 | 10 | 15 | 20 | 102 Plätze, immer offen, rund 5 Minuten zum Bahnhof.
-Atrium | 1 | 20 | ? | ? | ? | 150 Plätze, überdacht, rund 2 Minuten. Nachts und an Feiertagen zu.
-Parkdeck der Bahn | 2 | 24 | ? | ? | ? | 370 Plätze, immer offen, keine 100 Meter zum Gleis.
+Atrium | 1 | 20 | ? | ? | ? | 150 Plätze, offen, rund 2 Minuten. Nachts und an Feiertagen zu.
+Parkdeck der Bahn | 2,20 | 24 | ? | ? | ? | 370 Plätze, überdacht, Tag und Nacht offen, rund 150 Meter.
 City Center | 1,50 | ? | ? | ? | ? | Überdacht, unter einer Minute. Nachts und sonntags zu.
 Rolandstraße | 1 | ? | ? | ? | ? | 50 Plätze, überdacht, rund 6 Minuten. Abends und sonntags zu.
 Willy-Brandt-Platz | 2 | - | - | - | - | 22 Plätze direkt vor der Tür, höchstens 60 Minuten.
@@ -26,10 +26,10 @@ Willy-Brandt-Platz | 2 | - | - | - | - | 22 Plätze direkt vor der Tür, höchst
 
 | Parkplatz | Plätze | Geöffnet | Preis | Zu Fuß zum Bahnhof |
 |---|---|---|---|---|
-| Parkdeck (DB BahnPark), Bertha-von-Suttner-Straße | 370 | rund um die Uhr | 1 Std. 2 Euro, Tag 24 Euro | unter 100 m |
-| Parkplatz Bahnhof (DB BahnPark) | 23, davon 3 barrierefrei | rund um die Uhr | 1 Std. 2 Euro, Tag 24 Euro | unter 50 m |
-| Parkplatz West (DB BahnPark) | 66 | rund um die Uhr | auf der Seite nicht genannt | unter 150 m |
-| Atrium, Wilhelmshöher Allee 262 | 150, überdacht | Mo bis Sa 7 bis 22.30 Uhr, So 11 bis 21.30 Uhr | 1 Std. 1 Euro, 24 Std. 20 Euro | rund 2 Min. |
+| Parkdeck (DB BahnPark), Bertha-von-Suttner-Straße | 370, überdacht | rund um die Uhr | 1 Std. 2,20 Euro, Tag 24 Euro | rund 150 m |
+| Parkplatz Bahnhof (DB BahnPark) | 23, davon 3 barrierefrei | rund um die Uhr | 1 Std. 2,20 Euro, Tag 24 Euro | rund 110 m |
+| Parkplatz West (DB BahnPark) | 66 | rund um die Uhr | auf der Seite nicht genannt | rund 130 m |
+| Atrium, Wilhelmshöher Allee 262 | 150 | Mo bis Sa 7 bis 22.30 Uhr, So 11 bis 21.30 Uhr | 1 Std. 1 Euro, 24 Std. 20 Euro | rund 2 Min. |
 | City Center, Bertha-von-Suttner-Straße | überdacht | Mo bis Sa 7.30 bis 22 Uhr | 1 Std. 1,50 Euro, 2 Std. 3 Euro | unter 1 Min. |
 | Graf-Bernadotte-Platz | 102 | rund um die Uhr | 24 Std. 5 Euro, 3 Tage 10 Euro, 16 Tage 20 Euro | rund 5 Min. |
 | Rolandstraße 1b | 50, überdacht | Mo bis Fr 7 bis 21 Uhr, Sa 7 bis 17 Uhr | 1 Std. 1 Euro | rund 6 Min. |
@@ -41,7 +41,7 @@ Die Gehzeiten sind Richtwerte bis zum Bahnhofsgebäude. Atrium und City Center h
 
 Auf dem Graf-Bernadotte-Platz. Ein ganzer Tag kostet dort 5 Euro, drei Tage 10 Euro und 16 Tage 20 Euro, bezahlt wird am Parkscheinautomaten. Zum Vergleich: Im Parkdeck der Bahn zahlst du für einen einzigen Tag schon 24 Euro. Rund fünf Minuten Fußweg sind der Preis dafür, bei Regen mit Koffer eben ein bisschen länger.
 
-Für einen halben Tag kann das Atrium günstiger sein: 1 Euro je Stunde, überdacht und nah am Bahnhof. Das Parkdeck der Bahn hat dafür die meisten Plätze und ist immer offen. Dort zahlst du mit Münzen, Scheinen, Karte oder Kreditkarte.
+Für einen halben Tag kann das Atrium günstiger sein: 1 Euro je Stunde und nah am Bahnhof. Das Parkdeck der Bahn ist dafür überdacht, hat die meisten Plätze und ist immer offen. Dort zahlst du mit Münzen, Scheinen, Karte oder Kreditkarte.
 
 ## Wo kann ich kurz halten, um jemanden abzuholen?
 
@@ -61,7 +61,7 @@ Nein. Wenn du nur in den [Bergpark](/bergpark-wilhelmshoehe/) willst, fährst du
 
 ### Wie viel kostet das Parken am Bahnhof Wilhelmshöhe?
 
-Im Parkdeck und auf dem Parkplatz der Bahn kostet eine Stunde 2 Euro und ein Tag 24 Euro. Günstiger sind das Atrium mit 1 Euro je Stunde und 20 Euro für 24 Stunden sowie der Graf-Bernadotte-Platz mit 5 Euro für 24 Stunden.
+Im Parkdeck und auf dem Parkplatz der Bahn kostet eine Stunde 2,20 Euro und ein Tag 24 Euro. Günstiger sind das Atrium mit 1 Euro je Stunde und 20 Euro für 24 Stunden sowie der Graf-Bernadotte-Platz mit 5 Euro für 24 Stunden.
 
 ### Kann ich am Bahnhof Wilhelmshöhe kostenlos parken?
 
@@ -73,7 +73,7 @@ Auf dem Graf-Bernadotte-Platz: 16 Tage kosten dort 20 Euro, länger als 384 Stun
 
 ### Hat das Parkdeck am Bahnhof Wilhelmshöhe rund um die Uhr geöffnet?
 
-Ja, das Parkdeck mit 370 Plätzen ist täglich rund um die Uhr offen, auch an Feiertagen. Es ist nicht überdacht.
+Ja, das Parkdeck mit 370 Plätzen ist täglich rund um die Uhr offen, auch an Feiertagen. Es ist überdacht.
 
 ### Wo lasse ich mein Gepäck, bevor ich parke oder abfahre?
 

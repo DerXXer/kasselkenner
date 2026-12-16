@@ -5,7 +5,7 @@ slug: kassel-steig-bus-tram
 kurz: Kassel-Steig
 bild: kassel-steig-markierung-herkules.jpg
 stand: 2026-12-01
-blick: Etappen=12 | Länge=rund 160 km | Längste Etappe=20,6 km | Kürzeste Etappe=8,0 km | Start und Ziel=Herkules | Betreut von=HWGV Kassel
+blick: Länge=rund 160 Kilometer | Etappen=12 | Längste=20,6 Kilometer | Kürzeste=8 Kilometer | Start und Ziel=Herkules | Betreut von=HWGV Kassel
 weiter: habichtswald-wandern, herkules-kassel, mit-bus-und-bahn-zum-bergpark
 ---
 # Kassel-Steig mit Bus und Tram: jede Etappe ohne Auto

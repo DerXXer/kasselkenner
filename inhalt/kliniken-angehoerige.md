@@ -5,7 +5,7 @@ slug: kliniken-angehoerige
 kurz: Kliniken
 bild: kliniken-wigandstrasse.jpg
 stand: 2026-11-05
-blick: Kliniken=5 am Bergpark | Tram=Linie 1 und 4 | Vom Bahnhof zu Fuß=18 bis 23 Min. | Parken=Tiefgarage und Klinikparkplätze | Zum Schloss zu Fuß=12 bis 20 Min.
+blick: Kliniken=fünf ~ am Bergpark | Tram=Linie 1 und 4 | Vom Bahnhof=18 bis 23 Minuten ~ zu Fuß | Zum Schloss=12 bis 20 Minuten ~ zu Fuß | Parken=Tiefgarage ~ und Klinikparkplätze
 weiter: bergpark-wilhelmshoehe, parken-bergpark-wilhelmshoehe, uebernachten-kassel
 ---
 # Kliniken in Bad Wilhelmshöhe: Was Angehörige für den Besuch wissen müssen
@@ -48,7 +48,7 @@ Alle liegen im Stadtteil, in dem auch der Bergpark Wilhelmshöhe beginnt. Das ma
 Vom Bahnhof Kassel-Wilhelmshöhe sind es zu Fuß rund 18 Minuten bis zur Vitos Orthopädischen Klinik und rund 23 Minuten bis zur Habichtswald-Klinik. Mit dem Gepäck oder bei schlechtem Wetter nimmst du besser die Tram.
 
 - **Linie 1** fährt über den Bahnhof Wilhelmshöhe bis zur Endhaltestelle Wilhelmshöhe (Park). Für die Vitos-Kliniken steigst du an der Haltestelle Hessischer Rundfunk aus, für die Habichtswald Privat-Klinik an der Endhaltestelle.
-- **Linie 4** fährt vom Bahnhof Richtung Druseltal. Für die Habichtswald Reha-Klinik steigst du an der Haltestelle Wigandstraße aus. Werktags bis 20 Uhr kommt sie alle 15 Minuten, sonntags von 12 bis 15 Uhr ebenfalls, sonst fährt sie halbstündlich.
+- **Linie 4** fährt vom Bahnhof Richtung Druseltal. Für die Habichtswald Reha-Klinik steigst du an der Haltestelle Wigandstraße aus. Werktags kommt sie tagsüber bis 20 Uhr alle 15 Minuten, abends und sonntags halbstündlich.
 - **Taxi:** Die Habichtswald Reha-Klinik gibt vom Bahnhof etwa 1,5 Kilometer an.
 
 Aus der Innenstadt kommst du mit denselben Linien vom Friedrichsplatz. Fahrplanänderungen zeigt die NVV-App.

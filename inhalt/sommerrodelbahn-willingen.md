@@ -5,7 +5,7 @@ slug: sommerrodelbahn-willingen
 kurz: Rodelbahn Willingen
 bild: sommerrodelbahn-willingen.jpg
 stand: 2026-12-16
-blick: Eine Fahrt=4,50 Euro, Kinder 3,50 Euro | Sechs Fahrten=24 Euro, Kinder 19 Euro | Unter 5 Jahren=frei | Allein fahren=ab 8 Jahren | Im Sommer=täglich 9 bis 18 Uhr | Parken=kostenlos
+blick: Eine Fahrt=4,50 Euro ~ Kinder 3,50 Euro | Sechs Fahrten=24 Euro ~ Kinder 19 Euro | Unter 5 Jahren=frei | Allein fahren=ab 8 Jahren | Im Sommer=9 bis 18 Uhr ~ jeden Tag | Parken=kostenlos
 weiter: skywalk-willingen, kassel-mit-kindern, diemelsee
 ---
 # Sommerrodelbahn Willingen: zwei Bahnen, ein Ticket

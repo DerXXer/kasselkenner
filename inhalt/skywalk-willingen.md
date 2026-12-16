@@ -6,7 +6,7 @@ kurz: Skywalk Willingen
 bild: skywalk-willingen-bruecke.jpg
 bildlage: 75% 50%
 stand: 2026-12-16
-blick: Länge=665 Meter | Höhe=bis 100 Meter über dem Tal | Eintritt=12 Euro, Kinder 9 Euro | Geöffnet=täglich ab 9 Uhr, bis 20 Uhr, im Winter bis 17 Uhr | Hunde=nicht erlaubt
+blick: Länge=665 Meter | Höhe=bis 100 Meter ~ über dem Tal | Eintritt=12 Euro ~ Kinder 9 Euro | Geöffnet=ab 9 Uhr ~ täglich bis 20 Uhr, im Winter bis 17 Uhr | Hunde=nicht erlaubt
 weiter: sommerrodelbahn-willingen, diemelsee, ausflugsziele-nordhessen
 ---
 # Skywalk Willingen: über die Hängebrücke an der Skisprungschanze

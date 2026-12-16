@@ -5,7 +5,7 @@ slug: aussichtspunkte-kassel
 kurz: Aussichtspunkte
 bild: blick-bergpark-stadtteile.jpg
 stand: 2026-11-17
-blick: Herkules-Plattform=1. April bis 31. Oktober | Grimmwelt-Dach=ganzjährig, ohne Eintritt | Löwenburg-Turm=2 Euro zusätzlich | Landesmuseum=Turm zur vollen und halben Stunde | Hohes Gras=Turm, rund 31 m hoch
+blick: Herkules=ab 1. April ~ Plattform offen bis 31. Oktober | Grimmwelt-Dach=kostenlos ~ das ganze Jahr | Löwenburg-Turm=2 Euro ~ zusätzlich zum Eintritt | Landesmuseum=jede halbe Stunde ~ geht es auf den Turm | Hohes Gras=31 Meter ~ hoher Aussichtsturm
 weiter: herkules-kassel, loewenburg-kassel, grimmwelt-kassel
 ---
 # Aussichtspunkte in Kassel: wo du am weitesten schaust
@@ -29,7 +29,7 @@ Das Monument mit der großen Aussichtsplattform ist vom 1. April bis 31. Oktober
 
 ![Die Löwenburg vom Herkules aus](loewenburg-vom-herkules.jpg)
 
-Die Löwenburg liegt mitten im Bergpark, und ihr Bergfried hat eine Aussichtsplattform. Der Aufstieg kostet 2 Euro zusätzlich zum Ticket. Die Burg selbst besichtigst du nur mit Führung zur vollen Stunde, die letzte startet eine Stunde vor Schluss.
+Die Löwenburg liegt mitten im Bergpark, und ihr Bergfried hat eine Aussichtsplattform. Der Aufstieg kostet 2 Euro zusätzlich zum Ticket. Die Burg selbst besichtigst du nur mit Führung zur halben Stunde, die letzte startet anderthalb Stunden vor Schluss.
 
 Von April bis Oktober ist die Löwenburg dienstags bis sonntags von 10 bis 17 Uhr geöffnet, von November bis März nur freitags bis sonntags von 10 bis 16 Uhr. Buch die Führung am besten vorher, das Tagesticket allein garantiert keinen Platz. Mehr unter [Löwenburg Kassel](/loewenburg-kassel/).
 
@@ -75,7 +75,7 @@ Nein, das Herkules-Monument mit der Aussichtsplattform ist in den Wintermonaten 
 
 ### Was kostet der Turm der Löwenburg?
 
-Der Aufstieg auf den Bergfried der Löwenburg kostet 2 Euro zusätzlich zum Ticket. Die Löwenburg besichtigst du nur mit Führung zur vollen Stunde.
+Der Aufstieg auf den Bergfried der Löwenburg kostet 2 Euro zusätzlich zum Ticket. Die Löwenburg besichtigst du nur mit Führung zur halben Stunde.
 
 ### Kann man den Turm am Hohen Gras besteigen?
 

@@ -5,7 +5,7 @@ slug: kassel-altstadt
 kurz: Altstadt
 bild: martinskirche-kassel.jpg
 stand: 2026-12-01
-blick: Zerstört=Nacht vom 22. auf den 23. Oktober 1943 | Mittelalterlich=Martinskirche, Druselturm, Zwehrenturm, Brüderkirche (wieder aufgebaut) | Rundgang=rund 25 Min. reine Gehzeit | Stadtmuseum=4 Euro, Kinder und Jugendliche frei | Markthalle=Do und Fr 7 bis 18 Uhr, Sa 7 bis 14 Uhr
+blick: Rundgang=25 Minuten ~ reine Gehzeit | Zerstört=Oktober 1943 ~ in der Nacht vom 22. auf den 23. | Noch da=vier Bauten ~ Martinskirche, Druselturm, Zwehrenturm, Brüderkirche | Stadtmuseum=4 Euro ~ Kinder und Jugendliche frei | Markthalle=Do bis Sa ~ ab 7 Uhr
 weiter: kassel-sehenswuerdigkeiten, kassel-bei-regen, kassel-wochenende
 ---
 # Altstadt Kassel: was von ihr blieb und wie du sie zu Fuß findest

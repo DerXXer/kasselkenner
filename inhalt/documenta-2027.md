@@ -7,7 +7,7 @@ bild: fridericianum-sommernacht.jpg
 bildlage: 50% 50%
 sprung: Erleben=#was-ist-die-documenta | Tickets=#was-kosten-tickets-fuer-die-documenta-2027 | Anreise=#wie-komme-ich-mit-dem-ice-zur-documenta | Parken=#wo-parke-ich-zur-documenta | Fragen=#haeufige-fragen
 stand: 2026-12-01
-blick: Zeitraum=12. Juni bis 19. September 2027 | Geöffnet=täglich 10 bis 20 Uhr | Tagesticket=29 Euro, ermäßigt 19 Euro | Kinder=bis zwölf Jahre frei | Start=Welcome Center Friedrichsplatz | Anreise=ICE bis Kassel-Wilhelmshöhe
+blick: Zeitraum=12. Juni bis 19. September | Geöffnet=10 bis 20 Uhr ~ jeden Tag | Tagesticket=29 Euro ~ ermäßigt 19 Euro | Kinder=frei ~ bis zwölf Jahre | Start=Welcome Center ~ am Friedrichsplatz | Anreise=mit dem ICE ~ bis Kassel-Wilhelmshöhe
 weiter: documenta-uebernachten, termine-kassel-2027, uebernachten-kassel
 ---
 # documenta 2027 in Kassel: was du jetzt schon wissen kannst
@@ -20,7 +20,7 @@ Seit den Fünfzigerjahren kommt die documenta alle fünf Jahre für 100 Tage nac
 
 :::reise Eine Zeitreise durch die documenta
 1955 | fridericianum-friedrichsplatz.jpg@88% 50% | Arnold Bode ruft die documenta ins Leben. Das Fridericianum ist von Anfang an ihr Mittelpunkt.
-1977 | laserscape-karlsaue.jpg@50% 50% | Zur documenta 6 ziehen Laserstrahlen durch die Nacht, einer vom Fridericianum bis zum Herkules. Samstags leuchten sie heute noch.
+1977 | laserscape-karlsaue.jpg@50% 50% | Zur documenta 6 ziehen Laserstrahlen durch die Nacht, einer vom Fridericianum bis zum Herkules. Samstags leuchten bis heute Laser über der Stadt.
 1982 | =wein 7000 Eichen | Joseph Beuys beginnt mit seinen 7000 Eichen. Fünf Jahre später ist das Kunstwerk fertig, und die Stadt ist grüner.
 1992 | himmelsstuermer.jpg@86% 50% | Zur documenta 9 läuft vor dem Kulturbahnhof der Himmelsstürmer los. Am Friedrichsplatz kommt die documenta Halle dazu.
 2027 | =blau 100 Tage Kunst | Diesmal bist du dabei. Am 12. Juni geht die documenta 16 los.
@@ -122,7 +122,7 @@ Für zwei Tage am Stück das 2-Tagesticket für 45 Euro. Ab dem fünften Besuchs
 
 ### Wer kuratiert die nächste documenta?
 
-Künstlerische Leiterin ist Naomi Beckwith vom Solomon R. Guggenheim Museum in New York, im Dezember 2024 ernannt. Zum Team gehören die Kuratorinnen Carla Acevedo-Yates, Romi Crawford und Xiaoyu Weng.
+Künstlerische Leiterin ist Naomi Beckwith vom Solomon R. Guggenheim Museum in New York, im Dezember 2024 ernannt. Zu ihrem Kernteam gehören Carla Acevedo-Yates, Romi Crawford, Mayra A. Rodríguez Castro und Xiaoyu Weng. Seit Oktober 2026 ist auch der Komponist Raven Chacon dabei.
 
 ### Gibt es schon ein Programm der documenta 16?
 

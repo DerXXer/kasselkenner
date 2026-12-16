@@ -5,7 +5,7 @@ slug: herkules-kassel
 kurz: Herkules
 bild: herkules-oktogon.jpg
 stand: 2026-12-01
-blick: Geöffnet=1. April bis 31. Oktober | Zeiten=Di bis So 10 bis 17 Uhr | Eintritt=8 Euro ab 1. April, unter 18 frei | Anreise=Tram 4, dann Bus 22 | Parken=280 Plätze, Tag 5 Euro
+blick: Geöffnet=ab 1. April ~ bis 31. Oktober | Zeiten=10 bis 17 Uhr ~ dienstags bis sonntags | Eintritt=8 Euro ~ ab 1. April, unter 18 frei | Anreise=Tram 4 ~ dann Bus 22 | Parken=5 Euro am Tag ~ 280 Plätze
 weiter: loewenburg-kassel, wasserspiele-kassel, schloss-wilhelmshoehe
 sprung: Erleben=#was-dich-oben-erwartet | Zeiten=#wann-hat-der-herkules-geoeffnet | Eintritt=#was-kostet-der-eintritt-am-herkules | Anreise=#wie-komme-ich-zum-herkules-mit-bus-und-auto | Fragen=#haeufige-fragen
 ---

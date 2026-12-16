@@ -5,7 +5,7 @@ slug: wasserspiele-kassel
 kurz: Wasserspiele
 bild: wasserspiele-kaskaden.jpg
 stand: 2026-12-01
-blick: Saison=1. Mai bis 3. Oktober | Tage=Mi, So und Feiertage | Start=14.30 Uhr am Herkules | Ende=gegen 16 Uhr, Große Fontäne | Eintritt=frei | Strecke=rund 2,3 km bergab
+blick: Start=14.30 Uhr ~ am Herkules | Tage=Mi und So ~ und an Feiertagen | Saison=ab 1. Mai ~ bis 3. Oktober | Finale=gegen 16 Uhr ~ an der Großen Fontäne | Eintritt=frei | Strecke=rund 2,3 Kilometer ~ bergab
 weiter: beleuchtete-wasserspiele, herkules-kassel, loewenburg-kassel
 sprung: Ablauf=#mit-dem-wasser-ins-tal | Termine=#wann-gibt-es-wieder-wasserspiele-in-kassel | Anreise=#wie-komme-ich-ohne-auto-zu-den-wasserspielen | Parken=#was-kostet-das-parken-an-wasserspieltagen | Fragen=#haeufige-fragen
 ---

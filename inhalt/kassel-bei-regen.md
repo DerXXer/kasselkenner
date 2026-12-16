@@ -5,7 +5,7 @@ slug: kassel-bei-regen
 kurz: Bei Regen
 bild: marmorbad-kassel.jpg
 stand: 2026-12-01
-blick: Museen=Di bis So, an Feiertagen meist auch Mo, Heiligabend zu | Planetarium=Do bis So 10 bis 17 Uhr, 24./25./31.12. zu | Therme=täglich 9 bis 22 Uhr, 24.12. zu | Thermalbad=ab 18 Euro (2 Stunden) | Grimmwelt=10 Euro, unter 6 frei
+blick: Museen=Di bis So ~ an Feiertagen meist auch montags | Therme=täglich 9 bis 22 Uhr ~ nur am 24. Dezember zu | Thermalbad=ab 18 Euro ~ für 2 Stunden | Grimmwelt=10 Euro ~ unter 6 frei | Planetarium=Do bis So ~ 10 bis 17 Uhr
 weiter: grimmwelt-kassel, kassel-mit-kindern, schloss-wilhelmshoehe
 ---
 # Kassel bei Regen: was du drinnen machen kannst
@@ -44,7 +44,7 @@ Mit dem Tagesticket Wilhelmshöhe für 8 Euro (während der Ausstellung „DÜRE
 
 **Schloss Wilhelmshöhe** ist wie gemacht für einen Regentag: Drinnen hängen Rembrandt, Rubens, Dürer und Tizian, und durch die Fenster schaust du auf den nassen, grünen Park. Im Erd- und Untergeschoss wartet die Antikensammlung. Das Tagesticket Wilhelmshöhe kostet 8 Euro, unter 18 ist frei; während der Ausstellung „DÜRER“ sind es 12 Euro. Mehr unter [Schloss Wilhelmshöhe](/schloss-wilhelmshoehe/).
 
-**Die Löwenburg** besichtigst du nur mit Führung, sie startet zur vollen Stunde. Im Winter ist die Burg freitags bis sonntags und feiertags von 10 bis 16 Uhr geöffnet, am 24., 25. und 31. Dezember bleibt sie zu. Mehr unter [Löwenburg Kassel](/loewenburg-kassel/).
+**Die Löwenburg** besichtigst du nur mit Führung, sie startet zur halben Stunde. Im Winter ist die Burg freitags bis sonntags und feiertags von 10 bis 16 Uhr geöffnet, am 24., 25. und 31. Dezember bleibt sie zu. Mehr unter [Löwenburg Kassel](/loewenburg-kassel/).
 
 **Die Kurhessen-Therme** liegt am Rand des Bergparks und hat fast jeden Tag von morgens bis abends offen, nur an Heiligabend nicht. Draußen prasselt der Regen, drinnen liegst du im warmen Wasser – besser lässt sich ein grauer Tag kaum nutzen.
 
@@ -69,7 +69,7 @@ Grimmwelt, Naturkundemuseum und Landesmuseum sind alle dienstags bis sonntags ge
 
 ## Lohnt das Planetarium bei Regen?
 
-Eine Vorstellung kostet 8 Euro, ermäßigt 5 Euro. Unter 18 Jahren zahlst du höchstens 2 Euro, vielleicht auch gar nichts – frag an der Kasse kurz nach. In der Orangerie liegt Hessens größtes Planetarium: Wenn draußen die Wolken hängen, siehst du hier trotzdem die Sterne. Kinder unter 3 Jahren dürfen nicht mit in den Saal. Geöffnet ist donnerstags bis sonntags und an Feiertagen von 10 bis 17 Uhr, hinein kommst du zu einer Vorstellung. Am 24., 25. und 31. Dezember bleibt es zu, an Neujahr öffnet es von 12 bis 17 Uhr. Mehr unter [Planetarium Kassel](/planetarium-kassel/).
+Eine Vorstellung kostet 8 Euro, ermäßigt 5 Euro. Unter 18 Jahren zahlst du 2 Euro. In der Orangerie liegt Hessens größtes Planetarium: Wenn draußen die Wolken hängen, siehst du hier trotzdem die Sterne. Kinder unter 3 Jahren dürfen nicht mit in den Saal. Geöffnet ist donnerstags bis sonntags und an Feiertagen von 10 bis 17 Uhr, hinein kommst du zu einer Vorstellung. Am 24., 25. und 31. Dezember bleibt es zu, an Neujahr öffnet es von 12 bis 17 Uhr. Mehr unter [Planetarium Kassel](/planetarium-kassel/).
 
 ## Wie plane ich einen Regentag in Kassel?
 

@@ -5,7 +5,7 @@ slug: kassel-sehenswuerdigkeiten
 kurz: Sehenswürdigkeiten
 bild: loewenburg-abendsonne.jpg
 stand: 2026-12-01
-blick: Bergpark=Eintritt frei | Wasserspiele=Mi, So und Feiertag ab 14.30 Uhr | Museen=meist 8 Euro | Montag=fast alle Museen zu | Herkules=Tram 4, dann Bus 22
+blick: Wasserspiele=14.30 Uhr ~ mittwochs, sonntags und an Feiertagen | Bergpark=Eintritt frei | Museen=8 Euro ~ in den meisten Häusern | Montags=fast alles zu ~ bei den Museen | Herkules=Tram 4 ~ dann Bus 22
 weiter: bergpark-wilhelmshoehe, kassel-wochenende, kassel-geheimtipps
 ---
 # Kassel Sehenswürdigkeiten und Ausflugsziele im Überblick
@@ -17,7 +17,7 @@ Kassel hat zwei Herzen: im Westen den [Bergpark Wilhelmshöhe](/bergpark-wilhelm
 ? Wie viel willst du laufen? | Den ganzen Hang=Berg | Eine kleine Runde=Aue+Burg | Am liebsten kaum=Grimm+Kunst
 ? Was soll auf dein Foto? | Wasser und Weite=Berg+Aue | Türme und Zinnen=Burg | Etwas Verrücktes=Kunst+Grimm
 ! Berg | kaskaden-morgenlicht.jpg@50% 60% | Der Bergpark | Fahr hinauf zum Herkules und lauf bergab bis zum Schloss. Der Park kostet keinen Eintritt. | [Zum Bergpark](/bergpark-wilhelmshoehe/)
-! Burg | loewenburg-burghof.jpg@60% 50% | Die Löwenburg | Eine Ritterburg mitten im Wald. Hinein kommst du mit Führung zur vollen Stunde. | [Zur Löwenburg](/loewenburg-kassel/)
+! Burg | loewenburg-burghof.jpg@60% 50% | Die Löwenburg | Eine Ritterburg mitten im Wald. Hinein kommst du mit Führung zur halben Stunde. | [Zur Löwenburg](/loewenburg-kassel/)
 ! Grimm | grimmwelt.jpg | Die Grimmwelt | Märchen zum Mitmachen, und oben eine Dachterrasse mit Blick bis zum Herkules. | [Zur Grimmwelt](/grimmwelt-kassel/)
 ! Kunst | spitzhacke-fulda.jpg@40% 50% | Kunst unter freiem Himmel | 22 Werke früherer documenta-Ausstellungen stehen noch in der Stadt. Du kannst sie alle suchen. | [Zu den Kunstwerken](/documenta-kunstwerke-kassel/)
 ! Aue | karlsaue-wasserachse.jpg | Die Karlsaue | Lange Alleen, viel Wasser und ein Planetarium. Der Park liegt gleich neben der Innenstadt. | [Zur Karlsaue](/orangerie-karlsaue/)
@@ -46,7 +46,7 @@ Der Bergpark ist immer offen und kostet nichts, bezahlt wird nur für die Gebäu
 
 - **Herkules:** Ganz oben über dem Park. Von hier schaust du den ganzen Hang hinunter bis über die Stadt, an klaren Tagen weit ins Land.
 - **Wasserspiele:** Ab 14.30 Uhr rauscht das Wasser am Herkules los und stürzt Kaskade für Kaskade bergab, ganz ohne Pumpe, bis es an der Großen Fontäne in die Höhe schießt. Am besten läufst du einfach mit.
-- **Löwenburg:** Eine Ritterburg wie aus dem Bilderbuch, mitten im Wald. Hinein geht es nur mit Führung zur vollen Stunde, also Tickets früh holen.
+- **Löwenburg:** Eine Ritterburg wie aus dem Bilderbuch, mitten im Wald. Hinein geht es nur mit Führung zur halben Stunde, also Tickets früh holen.
 - **Schloss Wilhelmshöhe:** Drinnen hängen Rembrandt, Rubens und Dürer, draußen liegt dir der ganze Park zu Füßen.
 
 Wer nur einen Tag hat, nimmt oben den Herkules und unten das Schloss mit. Zu Fuß dauert der Weg dazwischen ca. 1,5 Stunden – bergab ist es die schönere Richtung.
@@ -55,7 +55,7 @@ Wer nur einen Tag hat, nimmt oben den Herkules und unten das Schloss mit. Zu Fu�
 
 ![Treppenstraße](treppenstrasse.jpg)
 
-In der Innenstadt liegt alles nah beieinander: Vom Fridericianum zum Marmorbad sind es rund 10 Minuten zu Fuß, von dort zur Neuen Galerie 9 Minuten und weiter zur Grimmwelt 5 Minuten. Du läufst gemütlich von Ort zu Ort.
+In der Innenstadt liegt alles nah beieinander: Vom Fridericianum zum Marmorbad sind es rund 8 Minuten zu Fuß, von dort zur Neuen Galerie 9 Minuten und weiter zur Grimmwelt 5 Minuten. Du läufst gemütlich von Ort zu Ort.
 
 - **Friedrichsplatz und Fridericianum:** Das Fridericianum ist das Herz der documenta. Zwischen 12. Juni und 19. September 2027 ist die nächste Ausgabe zu sehen, dann ist die ganze Stadt voller Kunst.
 - **Karlsaue und Orangerie:** Ein weiter Park an der Fulda mit Alleen, Wasserflächen und viel Platz zum Durchatmen. In der Orangerie wartet ein Planetarium, daneben das Marmorbad, das im Sommerhalbjahr kostenlos offen ist.
@@ -124,7 +124,7 @@ Die Neue Galerie liegt an der Schönen Aussicht 1, das Hessische Landesmuseum am
 
 ### Wo parke ich in der Kasseler Innenstadt?
 
-980 Plätze hat die Tiefgarage Friedrichsplatz, die Kurfürsten Galerie 560 und das Parkhaus Wilhelmsstraße 322. Was eine Stunde kostet, schau vor dem Einfahren auf die Tafel an der Einfahrt.
+980 Plätze hat die Tiefgarage Friedrichsplatz, die Kurfürsten Galerie 560. Was eine Stunde kostet, schau vor dem Einfahren auf die Tafel an der Einfahrt.
 
 ## Quellen
 

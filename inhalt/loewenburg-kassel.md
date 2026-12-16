@@ -5,7 +5,7 @@ slug: loewenburg-kassel
 kurz: Löwenburg
 bild: loewenburg.jpg
 stand: 2026-12-01
-blick: Sommer=Di bis So 10 bis 17 Uhr | Winter=Fr bis So 10 bis 16 Uhr | Besuch=nur mit Führung | Führungen=zur vollen Stunde | Eintritt=8 Euro (Tagesticket Wilhelmshöhe), unter 18 frei | Barrierefrei=nein
+blick: Besuch=nur mit Führung ~ zur halben Stunde | Eintritt=8 Euro ~ bis 17.1.2027 12 Euro, unter 18 frei | Sommer=Di bis So ~ 10 bis 17 Uhr | Winter=Fr bis So ~ 10 bis 16 Uhr | Ticket=ein Tagesticket ~ auch für Schloss und Herkules | Barrierefrei=nein
 weiter: bergpark-wilhelmshoehe, schloss-wilhelmshoehe, herkules-kassel
 ---
 # Löwenburg Kassel: Öffnungszeiten, Führung und Tickets
@@ -13,15 +13,15 @@ weiter: bergpark-wilhelmshoehe, schloss-wilhelmshoehe, herkules-kassel
 Die Löwenburg ist eine Ritterburg im [Bergpark Wilhelmshöhe](/bergpark-wilhelmshoehe/), die von Anfang an als romantische Ruine gebaut wurde. Von außen kannst du sie beim Spaziergang durch den Park bestaunen, hinein geht es nur mit Führung, also plan einen festen Termin ein.
 
 :::uhr Wann kommst du an? | 9.5 | 16 | 10.5
-10.00, 11.00, 12.00, 13.00, 14.00, 15.00 | Führung durch die Burg | Sie dauert eine Stunde. Reservier deinen Platz vorher online.
-16.00 | Letzte Führung | Nur von April bis Oktober. Im Winter ist um 15 Uhr Schluss.
+10.30, 11.30, 12.30, 13.30, 14.30 | Führung durch die Burg | Sie dauert eine Stunde. Reservier deinen Platz vorher online.
+15.30 | Letzte Führung | Nur von April bis Oktober. Im Winter beginnt die letzte um 14.30 Uhr.
 :::
 
 ## Wann beginnen die Führungen in der Löwenburg?
 
 ![Burghof](loewenburg-burghof.jpg)
 
-Die Rundgänge beginnen zur vollen Stunde, die letzte eine Stunde vor Schließung. Auf eigene Faust kommst du nicht hinein, die Besichtigung geht nur mit Führung. Buch dein Ticket am besten vorab.
+Die Rundgänge beginnen zur halben Stunde, der letzte anderthalb Stunden vor Schließung. Im Sommer ist das um 15.30 Uhr, im Winter um 14.30 Uhr. Auf eigene Faust kommst du nicht hinein, die Besichtigung geht nur mit Führung. Buch dein Ticket am besten vorab.
 
 ## Wer ließ die Löwenburg bauen?
 
@@ -78,11 +78,11 @@ An Wasserspieltagen (1. Mai bis 3. Oktober, mittwochs, sonntags, feiertags) brin
 
 ### Kann man die Löwenburg in Kassel besichtigen?
 
-Ja, aber nur mit Führung, ohne kommst du nicht hinein. Die Rundgänge beginnen zur vollen Stunde, am besten buchst du vorab.
+Ja, aber nur mit Führung, ohne kommst du nicht hinein. Die Rundgänge beginnen zur halben Stunde, am besten buchst du vorab.
 
 ### Was kostet eine Führung durch die Löwenburg?
 
-Sie ist im Tagesticket Wilhelmshöhe enthalten: 8 Euro, ermäßigt 5 Euro, unter 18 Jahren frei. Für den Bergfried kommen 2 Euro dazu.
+Sie ist im Tagesticket Wilhelmshöhe enthalten: 8 Euro, ermäßigt 5 Euro, unter 18 Jahren frei. Bis zum 17. Januar 2027 kostet es 12 Euro, ermäßigt 9 Euro. Für den Bergfried kommen 2 Euro dazu.
 
 ### Hat die Löwenburg im Winter geöffnet?
 
@@ -110,7 +110,7 @@ Am Parkplatz unterhalb von Schloss Wilhelmshöhe oder am Herkules, im Park selbs
 
 ### Wie lange dauert der Besuch der Löwenburg?
 
-Plan neben der Führung den Weg und die Zeit bis zur nächsten vollen Stunde ein. Die letzte Führung beginnt eine Stunde vor Schließung.
+Plan neben der Führung den Weg und die Zeit bis zum nächsten Rundgang ein, er beginnt zur halben Stunde. Die letzte Führung startet anderthalb Stunden vor Schließung.
 
 ### Wie komme ich ohne Auto zur Löwenburg?
 

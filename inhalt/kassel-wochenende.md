@@ -5,7 +5,7 @@ slug: kassel-wochenende
 kurz: Wochenende
 bild: strassenbahn-friedrichsplatz.jpg
 stand: 2026-11-20
-blick: Samstag=Innenstadt zu Fuß | Sonntag=Bergpark Wilhelmshöhe | Wasserspiele=14.30 Uhr am Herkules | Löwenburg=vorab buchen | Anreise=ICE bis Kassel-Wilhelmshöhe | Auto=nicht nötig
+blick: Samstag=Innenstadt ~ zu Fuß | Sonntag=Bergpark ~ Wilhelmshöhe | Wasserspiele=14.30 Uhr ~ am Herkules | Löwenburg=vorab buchen | Anreise=mit dem ICE ~ bis Kassel-Wilhelmshöhe | Auto=nicht nötig
 weiter: kassel-sehenswuerdigkeiten, wasserspiele-kassel, uebernachten-kassel
 ---
 # Kassel am Wochenende: zwei Tage mit Zeiten und Wegen
@@ -21,7 +21,7 @@ Mittags | Karlsaue | Lange Alleen, viel Grün und das Planetarium in der Oranger
 16 Uhr | Grimmwelt | Bis 18 Uhr offen. Vom Dach siehst du schon den Herkules.
 Nachts | Laserscape | Samstags leuchten nach Einbruch der Dunkelheit die Laser über der Stadt.
 = Sonntag | kaskaden-besucher.jpg@50% 60%
-10 Uhr | Löwenburg | Mit der Tram 1 zum Park, dann bergauf. Hinein kommst du nur mit Führung.
+10.30 | Löwenburg | Mit der Tram 1 zum Park, dann bergauf. Hinein kommst du nur mit Führung.
 12 Uhr | Schloss Wilhelmshöhe | 12 Minuten zu Fuß. Die Gemäldegalerie schaffst du gut vor dem Mittag.
 13.30 | Hinauf zum Herkules | An Wasserspieltagen fährt der Bus 23 ab Wilhelmshöhe (Park).
 14.30 | Wasserspiele | Vom 1. Mai bis 3. Oktober. Du läufst mit dem Wasser den Berg hinunter.
@@ -29,8 +29,8 @@ Nachts | Laserscape | Samstags leuchten nach Einbruch der Dunkelheit die Laser �
 = Im Winter | gewaechshaus-kamelien.jpg
 10 Uhr | Großes Gewächshaus | Orchideen, Palmen und Kamelien, mitten in der kalten Zeit.
 12 Uhr | Schloss Wilhelmshöhe | Dasselbe Tagesticket gilt auch hier, bis 17 Uhr.
-14 Uhr | Löwenburg | Von November bis März freitags bis sonntags geöffnet.
-Abends | Märchenweihnachtsmarkt | 2026 bis zum 30. Dezember in der Innenstadt.
+14.30 | Löwenburg | Von November bis März freitags bis sonntags geöffnet.
+Abends | Weihnachtsmarkt | 2026 bis zum 30. Dezember in der Innenstadt.
 :::
 
 ## Was macht man samstags in Kassel?
@@ -64,7 +64,7 @@ Der Bergpark ist immer offen und kostet nichts; für Herkules, Löwenburg und Sc
 | Station | Geöffnet | Weg |
 |---|---|---|
 | [Herkules](/herkules-kassel/) | 10 bis 17 Uhr | Tram 4 bis Druseltal, dann Bus 22 bis Herkules |
-| [Löwenburg](/loewenburg-kassel/) | Führung zur vollen Stunde | rund 19 Minuten bergab |
+| [Löwenburg](/loewenburg-kassel/) | Führung zur halben Stunde | rund 19 Minuten bergab |
 | [Schloss Wilhelmshöhe](/schloss-wilhelmshoehe/) | 10 bis 17 Uhr | 12 Minuten |
 | Rückfahrt | – | 10 Minuten zur Tram 1 ab Wilhelmshöhe (Park) |
 
@@ -94,7 +94,7 @@ Fast alle Museen haben dienstags bis sonntags offen und montags zu – ein Woche
 
 ### Was kostet das Tagesticket Wilhelmshöhe?
 
-Das Tagesticket Wilhelmshöhe kostet 8 Euro und gilt für Schloss, Löwenburg mit Führung und Herkules. Bis zum 17. Januar 2027 läuft im Schloss die Ausstellung „DÜRER“, so lange kostet es 12 Euro, ermäßigt 9 Euro. In die Löwenburg kommst du nur mit Führung zur vollen Stunde, und die Plätze sind begrenzt – also früh buchen.
+Das Tagesticket Wilhelmshöhe kostet 8 Euro und gilt für Schloss, Löwenburg mit Führung und Herkules. Bis zum 17. Januar 2027 läuft im Schloss die Ausstellung „DÜRER“, so lange kostet es 12 Euro, ermäßigt 9 Euro. In die Löwenburg kommst du nur mit Führung zur halben Stunde, und die Plätze sind begrenzt – also früh buchen.
 
 ### Wie komme ich vom ICE-Bahnhof in die Innenstadt?
 

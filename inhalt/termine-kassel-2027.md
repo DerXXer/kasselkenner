@@ -5,7 +5,7 @@ slug: termine-kassel-2027
 kurz: Termine 2027
 bild: peneuskaskaden.jpg
 stand: 2026-12-15
-blick: Wasserspiele=1. Mai bis 3. Oktober 2027 | Wasserspieltage=49 | documenta 16=12. Juni bis 19. September | Zissel=30. Juli bis 2. August | Beleuchtete Wasserspiele=14. und 15. Mai
+blick: documenta 16=ab 12. Juni ~ bis 19. September | Wasserspiele=ab 1. Mai ~ an 49 Tagen bis 3. Oktober | Mit Licht=14. und 15. Mai ~ Beleuchtete Wasserspiele | Zissel=30. Juli ~ bis 2. August
 weiter: wasserspiele-kassel, documenta-2027, zissel-kassel
 ---
 # Termine Kassel 2027: alle großen Veranstaltungen auf einen Blick

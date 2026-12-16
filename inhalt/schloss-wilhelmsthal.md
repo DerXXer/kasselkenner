@@ -5,7 +5,7 @@ slug: schloss-wilhelmsthal
 kurz: Schloss Wilhelmsthal
 bild: schloss-wilhelmsthal.jpg
 stand: 2026-12-16
-blick: Eintritt=8 Euro, unter 18 Jahren frei | Besichtigung=nur mit Führung, zur halben Stunde | Sommer=Dienstag bis Sonntag, 10 bis 17 Uhr | Park=ganzjährig kostenlos | Ab Kassel=rund 14 Kilometer
+blick: Eintritt=8 Euro ~ unter 18 Jahren frei | Besichtigung=nur mit Führung ~ zur halben Stunde | Sommer=10 bis 17 Uhr ~ dienstags bis sonntags | Park=kostenlos ~ das ganze Jahr | Ab Kassel=rund 14 Kilometer
 weiter: schloss-wilhelmshoehe, schloss-arolsen, doernberg
 ---
 # Schloss Wilhelmsthal: Rokoko im Grünen vor Kassel

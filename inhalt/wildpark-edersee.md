@@ -6,7 +6,7 @@ kurz: Wildpark Edersee
 bild: wildpark-edersee-uhu.jpg
 bildlage: 35% 25%
 stand: 2026-12-16
-blick: Eintritt=9 Euro, Kinder 4,50 Euro | Familie=22 Euro | Geöffnet=April bis Oktober täglich 9 bis 18 Uhr | Flugschau=April bis Oktober, 11 und 15 Uhr, Dienstag bis Sonntag | Parken=kostenlos | Hunde=nicht erlaubt
+blick: Eintritt=9 Euro ~ Kinder 4,50 Euro | Familie=22 Euro | Geöffnet=9 bis 18 Uhr ~ April bis Oktober, jeden Tag | Flugschau=11 und 15 Uhr ~ April bis Oktober, Dienstag bis Sonntag | Parken=kostenlos | Hunde=nicht erlaubt
 weiter: edersee-atlantis, tierpark-sababurg, wildpark-knuell
 ---
 # Wildpark Edersee: Wölfe, Luchse und Greifvögel über dem See
@@ -25,7 +25,7 @@ Der WildtierPark Edersee liegt im Wald oberhalb des Sees und zeigt Tiere, die hi
 14 Uhr | Baumkronenweg | Du gehst 250 Meter durch die Wipfel, rund 30 Meter über dem Boden. Heb den Kassenbon auf, er bringt dir 20 Prozent Rabatt.
 Danach | Edersee | Schau nach, ob gerade die versunkenen Dörfer zu sehen sind.
 = Im Winter | edersee-sperrmauer.jpg
-10 Uhr | Wildpark | Von November bis März dienstags bis sonntags bis 16 Uhr offen. Die Flugschau macht Pause.
+10 Uhr | Wildpark | Von November bis März dienstags bis sonntags bis 16 Uhr offen. Die Flugschau macht Pause, nur im März kannst du um 11.30 Uhr beim Flugtraining zusehen.
 13 Uhr | Baumkronenweg | Im Dezember nur an einzelnen Wochenenden offen. Ruf vorher an.
 15 Uhr | Sperrmauer | Vom Wildpark ist es nicht weit.
 :::

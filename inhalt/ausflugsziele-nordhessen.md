@@ -5,7 +5,7 @@ slug: ausflugsziele-nordhessen
 kurz: Ausflugsziele Nordhessen
 bild: edersee-blick.jpg
 stand: 2026-12-16
-blick: Mit Kindern=Tierpark Sababurg, Wildpark Knüll | Kostenlos=Seen, Dörnberg, Fachwerkstädte | Mit Hund=Sababurg, Diemelsee, Dörnberg, Meißner | Bei Regen=Schlösser, Weser-Therme, Tropenhaus
+blick: Mit Kindern=Tierpark Sababurg ~ oder Wildpark Knüll | Kostenlos=Dörnberg ~ die Seen und die Fachwerkstädte | Mit Hund=Diemelsee ~ Sababurg, Dörnberg und Meißner | Bei Regen=Schlösser ~ Weser-Therme und Tropenhaus
 weiter: edersee-atlantis, tierpark-sababurg, kassel-sehenswuerdigkeiten
 ---
 # Ausflugsziele in Nordhessen: 18 Ideen rund um Kassel

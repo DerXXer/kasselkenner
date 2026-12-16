@@ -389,8 +389,8 @@ def guide_seite(meta, h1_text, lede, rest, alle, tiefe, stand):
     held = f"""<section class="g-titel{ton(slug)}{'' if bild else ' ohne-bild'}{' doppel' if doppel else ''}">{guide_foto(bild + lage, tiefe, '(max-width:899px) 150vw, 100vw', ' fetchpriority="high"') if bild else ''}{doppel}
 <div class="g-text"><div class="krumen"><a href="{tiefe}">Start</a> / {html.escape(meta.get("kurz", ""))}</div>{h1}{f'<div class="marken">{marken}</div>' if marken else ""}</div>
 </section>"""
-    fakten = (f'<section class="g-fakten{ton(slug)}" id="blick" aria-label="Auf einen Blick"><dl style="--n:{len(blick)}">' +
-              "".join(f"<div><dt>{html.escape(k)}</dt><dd>{inline(v)}</dd></div>" for k, v in blick) + "</dl></section>") if blick else ""
+    fakten = (f'<section class="g-fakten{ton(slug)} n{len(blick)}" id="blick" aria-label="Auf einen Blick"><dl>' +
+              "".join(f"<div><dt>{html.escape(k)}</dt>{blick_wert(v)}</div>" for k, v in blick) + "</dl></section>") if blick else ""
     autor = (f'<div class="autor"><img class="kreis" src="{tiefe}aaron-160.webp" alt="" width="36" height="36"><div><a href="{tiefe}ueber-uns/"><strong>Aaron Schiele</strong></a>, '
              f'geprüft am <time datetime="{stand}">{date.fromisoformat(stand).strftime("%d.%m.%Y")}</time></div></div>')
     kacheln = ""
@@ -810,6 +810,12 @@ def blick_lesen(text):
             k, v = teil.split("=", 1)
             paare.append((k.strip(), v.strip()))
     return paare
+
+
+def blick_wert(v):
+    """„12 Euro ~ Kinder 7,50 Euro“: das Wichtige groß, der Rest klein darunter (Aaron, 17.12.2026)."""
+    gross, _, klein = v.partition(" ~ ")
+    return f"<dd>{inline(gross)}" + (f"<small>{inline(klein)}</small>" if klein else "") + "</dd>"
 
 
 def menue_tafel(slug, tiefe, alle):
@@ -1380,7 +1386,7 @@ def main():
     for slug, (meta, _) in seiten.items():
         paare = blick_lesen(meta.get("blick"))
         if meta.get("art", "artikel") == "artikel" and paare:
-            llms.append(f"- {meta.get('kurz', slug)} (geprüft {meta.get('stand', heute)}): " + "; ".join(f"{k}: {v}" for k, v in paare))
+            llms.append(f"- {meta.get('kurz', slug)} (geprüft {meta.get('stand', heute)}): " + "; ".join(f"{k}: {v.replace(' ~ ', ', ')}" for k, v in paare))
     llms += ["", "## Über", "", f"- [Über uns]({DOMAIN}/ueber-uns/): wer schreibt und wie geprüft wird (Autor: Aaron Schiele)",
              f"- [Impressum]({DOMAIN}/impressum/): Anbieter und Kontakt, kontakt@kasselkenner.de",
              # gegen Verwechslung mit Namensvettern, die KI-Antworten am 15.10.2026 vermischten

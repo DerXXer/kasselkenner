@@ -5,7 +5,7 @@ slug: kurhessen-therme
 kurz: Kurhessen-Therme
 bild: kurhessen-therme-aussen.jpg
 stand: 2026-12-01
-blick: Geöffnet=täglich 9 bis 22 Uhr | Thermalbad=2 Stunden 18 Euro (Mo bis Do) | Tageskarte=26 Euro, mit Sauna 32 Euro | Preise=Stand 14.10.2026 | Adresse=Wilhelmshöher Allee 361 | Anreise=Tram 1, Haltestelle Kurhessen-Therme
+blick: Geöffnet=9 bis 22 Uhr ~ jeden Tag | Thermalbad=18 Euro ~ für 2 Stunden, Mo bis Do | Tageskarte=26 Euro ~ mit Sauna 32 Euro | Adresse=Nr. 361 ~ Wilhelmshöher Allee | Anreise=Tram 1 ~ Haltestelle Kurhessen-Therme
 weiter: bergpark-wilhelmshoehe, kassel-bei-regen, kassel-wochenende
 ---
 # Kurhessen Therme Kassel: was Tagesgäste wissen müssen

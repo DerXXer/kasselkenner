@@ -5,7 +5,7 @@ slug: mit-bus-und-bahn-zum-bergpark
 kurz: Bus und Bahn
 bild: tram-wilhelmshoehe-park.jpg
 stand: 2026-12-01
-blick: Zum Herkules=Tram 4 + Bus 22, rund 10 + 7 Min. plus Umstieg | Zum Schloss=Tram 1, 6 Min. + 10 Min. Fußweg | Schlossshuttle=Linie 24, täglich 10 bis 18 Uhr (Stand 2026) | Einzelfahrt=3,40 Euro (Stadt Kassel) | KasselCard=24 Std. 10 Euro für 1 bis 2 Personen
+blick: Zum Herkules=Tram 4 und Bus 22 ~ rund 10 und 7 Minuten, dazu der Umstieg | Zum Schloss=Tram 1 ~ 6 Minuten, dann 10 zu Fuß | Schlossshuttle=Linie 24 ~ täglich 10 bis 18 Uhr, Stand 2026 | Einzelfahrt=3,40 Euro ~ in der Stadt Kassel | KasselCard=10 Euro ~ 24 Stunden für 1 bis 2 Personen
 weiter: parken-bergpark-wilhelmshoehe, wasserspiele-kassel, herkules-kassel
 ---
 # Vom Bahnhof Wilhelmshöhe zum Herkules: mit Bus und Bahn zum Bergpark
@@ -31,7 +31,7 @@ Bus 24 | Ohne Umsteigen | über Wilhelmshöhe (Park)
  | Bahnhof Wilhelmshöhe | hier hält dein ICE
 Tram 1 | Bis Wilhelmshöhe (Park) | 6 Minuten
 Fuß | Bergauf durch den Park | 1,7 Kilometer
- | Vor dem Burgtor | Führung zur vollen Stunde
+ | Vor dem Burgtor | Führung zur halben Stunde
 = Zu den Wasserspielen | Mittwochs, sonntags und feiertags | Vom 1. Mai bis 3. Oktober. Sei um 14.30 Uhr oben.
  | Bahnhof Wilhelmshöhe | hier hält dein ICE
 Tram 1 | Bis Wilhelmshöhe (Park) | 6 Minuten
@@ -48,7 +48,7 @@ Am Bahnhof halten die Straßenbahnlinien 1, 3, 4 und 7 sowie die RegioTram RT5. 
 
 ## Wie komme ich vom Bahnhof Wilhelmshöhe zum Herkules?
 
-Mit der Tram 4 Richtung Druseltal bis zur Endhaltestelle, das dauert laut Fahrplan rund 10 Minuten. Dort steigst du in den Bus 22, der Richtung Herkules halbstündlich fährt und etwa 7 Minuten braucht. Nicht jede Fahrt hält am Herkules, und einzelne Fahrten sind Anrufsammeltaxis, die du vorher bestellen musst. Schau deshalb vorher in die Auskunft. Die Tram 4 fährt werktags bis 20 Uhr und sonntags von 12 bis 15 Uhr alle 15 Minuten, sonst halbstündlich. Plane also die Wartezeit auf den Bus mit ein. Zurück hinunter fährt der Bus 22 an Sonn- und Feiertagen laut Fahrplan 2026 nur stündlich.
+Mit der Tram 4 Richtung Druseltal bis zur Endhaltestelle, das dauert rund 10 Minuten. Dort steigst du in den Bus 22, der Richtung Herkules halbstündlich fährt und etwa 7 Minuten braucht. Nicht jede Fahrt hält am Herkules, und einzelne Fahrten sind Anrufsammeltaxis, die du vorher bestellen musst. Schau deshalb vorher in die Auskunft. Die Tram 4 fährt werktags tagsüber bis 20 Uhr alle 15 Minuten, abends und sonntags halbstündlich. Plane also die Wartezeit auf den Bus mit ein. Zurück hinunter fährt der Bus 22 an Sonn- und Feiertagen laut Fahrplan 2026 nur stündlich.
 
 Oben stehst du am Herkules und hast die ganze Stadt unter dir. Von hier geht es zu Fuß bergab durch den Park, an Kaskaden, Teufelsbrücke und Aquädukt vorbei bis zum Schloss.
 

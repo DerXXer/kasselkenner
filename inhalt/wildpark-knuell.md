@@ -5,7 +5,7 @@ slug: wildpark-knuell
 kurz: Wildpark Knüll
 bild: wildpark-knuell-wolf.jpg
 stand: 2026-12-16
-blick: Eintritt=8 Euro, Kinder 4 Euro | Familie=18 Euro | Sommer=täglich 9 bis 19 Uhr | Bezahlen=nur bar | Hunde=nicht erlaubt | Ab Kassel=rund 48 Kilometer
+blick: Eintritt=8 Euro ~ Kinder 4 Euro | Familie=18 Euro | Sommer=9 bis 19 Uhr ~ jeden Tag | Bezahlen=nur bar | Hunde=nicht erlaubt | Ab Kassel=rund 48 Kilometer
 weiter: tierpark-sababurg, wildpark-edersee, kassel-mit-kindern
 ---
 # Wildpark Knüll: Bären, Wölfe und Hirsche, die frei herumlaufen

@@ -5,7 +5,7 @@ slug: documenta-uebernachten
 kurz: Unterkunft documenta
 bild: karlsaue-abend.jpg
 stand: 2026-12-15
-blick: documenta=100 Tage, 10 bis 20 Uhr | ICE-Halt=Kassel-Wilhelmshöhe | Vom ICE zum Friedrichsplatz=rund 11 Min. mit Tram 1 oder 3
+blick: documenta=100 Tage ~ jeden Tag 10 bis 20 Uhr | ICE-Halt=Wilhelmshöhe ~ Bahnhof Kassel-Wilhelmshöhe | Zum Friedrichsplatz=11 Minuten ~ mit Tram 1 oder 3
 weiter: documenta-2027, uebernachten-kassel, bergpark-wilhelmshoehe
 ---
 # Unterkunft zur documenta 2027: in welchem Stadtteil wohnen?
@@ -98,7 +98,7 @@ Sobald deine Reisetage feststehen, warte nicht bis zum Frühjahr 2027. Zur docum
 
 ### Gilt das documenta-Ticket als Fahrkarte?
 
-Ja: Mit einem Tages- oder Abendticket der documenta fährst du an diesem Tag bis Betriebsschluss gratis Bus und Bahn, also auch zwischen Unterkunft und Ausstellung. Für die Dauerkarte gilt das nicht. Wohnst du außerhalb Kassels, frag vor der Fahrt kurz nach, ob dein Ticket bis dorthin reicht.
+Ja: Mit fast jedem Ticket der documenta fährst du am Besuchstag bis Betriebsschluss gratis Bus und Bahn, also auch zwischen Unterkunft und Ausstellung. Nur für die Dauerkarte und das Schulklassenticket gilt das nicht. Wohnst du außerhalb Kassels, frag vor der Fahrt kurz nach, ob dein Ticket bis dorthin reicht.
 
 ### Gibt es Rabatt auf die Bahnfahrt nach Kassel?
 
@@ -116,7 +116,7 @@ Mit der Tram 1 oder 3 in rund 11 Minuten, mit der Tram 4 in rund 14 Minuten, imm
 
 ### Kann ich mit dem documenta-Ticket zur Unterkunft fahren?
 
-Ja, Tages- und Abendtickets gelten am selben Tag bis Betriebsschluss in Bus und Bahn. Wohnst du außerhalb Kassels, frag vorher kurz nach, ob das Ticket bis zu deiner Unterkunft reicht.
+Ja, am Besuchstag bis Betriebsschluss, mit fast jedem Ticket. Ausgenommen sind die Dauerkarte und das Schulklassenticket. Wohnst du außerhalb Kassels, frag vorher kurz nach, ob das Ticket bis zu deiner Unterkunft reicht.
 
 ### Lohnt sich eine Unterkunft am Bergpark für die documenta?
 

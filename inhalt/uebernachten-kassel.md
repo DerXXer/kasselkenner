@@ -5,7 +5,7 @@ slug: uebernachten-kassel
 kurz: Übernachten
 bild: herkules-abendrot.jpg
 stand: 2026-11-18
-blick: Für Bergpark=Bad Wilhelmshöhe | Für Stadt=Mitte | ICE-Halt=Kassel-Wilhelmshöhe
+blick: Für den Bergpark=Bad Wilhelmshöhe | Für die Stadt=Mitte | ICE-Halt=Wilhelmshöhe ~ Bahnhof Kassel-Wilhelmshöhe
 weiter: documenta-uebernachten, kliniken-angehoerige, bergpark-wilhelmshoehe
 ---
 # Kassel übernachten: welcher Stadtteil passt zu dir?

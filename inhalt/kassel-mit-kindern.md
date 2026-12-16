@@ -5,7 +5,7 @@ slug: kassel-mit-kindern
 kurz: Mit Kindern
 bild: kaskaden-besucher.jpg
 stand: 2026-12-01
-blick: Bergpark=Eintritt frei | Löwenburg=unter 18 frei | Grimmwelt=unter 6 frei | Planetarium=unter 18 Jahren 2 Euro | Wasserspiele=1. Mai bis 3. Oktober
+blick: Bergpark=frei ~ das ganze Jahr | Löwenburg=frei ~ unter 18 Jahren | Grimmwelt=frei ~ unter 6 Jahren | Planetarium=2 Euro ~ unter 18 Jahren | Wasserspiele=ab 1. Mai ~ bis 3. Oktober
 weiter: grimmwelt-kassel, kassel-bei-regen, bergpark-wilhelmshoehe
 ---
 # Kassel mit Kindern: was sich lohnt und was es kostet
@@ -38,7 +38,7 @@ Grimmwelt | 6..14 | Für Kinder ab 6 gedacht. Die Dornenhecke mögen auch Jünge
 
 Der Bergpark kostet keinen Eintritt und ist für Kinder ein riesiger Abenteuerspielplatz aus Wald, Wegen und Wasser. Drei Ziele sind besonders spannend.
 
-**Die Löwenburg** sieht aus wie eine Ritterburg aus dem Mittelalter – ein Fest für kleine Ritter und Burgfräulein. Hinein kommst du nur mit Führung zur vollen Stunde, also Tickets früh buchen. Kinder unter 18 sind frei, Erwachsene zahlen mit dem Tagesticket Wilhelmshöhe 8 Euro, bis 17. Januar 2027 12 Euro. Im Winter ist nur freitags bis sonntags offen. Barrierefrei ist die Burg nicht. Mehr unter [Löwenburg Kassel](/loewenburg-kassel/).
+**Die Löwenburg** sieht aus wie eine Ritterburg aus dem Mittelalter – ein Fest für kleine Ritter und Burgfräulein. Hinein kommst du nur mit Führung zur halben Stunde, also Tickets früh buchen. Kinder unter 18 sind frei, Erwachsene zahlen mit dem Tagesticket Wilhelmshöhe 8 Euro, bis 17. Januar 2027 12 Euro. Im Winter ist nur freitags bis sonntags offen. Barrierefrei ist die Burg nicht. Mehr unter [Löwenburg Kassel](/loewenburg-kassel/).
 
 **Der Herkules** steht ganz oben auf dem Berg und schaut über die ganze Stadt. Hinauf kommst du mit Tram 4 bis Druseltal und Bus 22. Die Treppen neben den Kaskaden haben kein Geländer, festes Schuhwerk und Trittsicherheit sind dort gefragt. Mehr unter [Herkules Kassel](/herkules-kassel/).
 
@@ -100,7 +100,7 @@ Die Karlsaue und der Bergpark kosten keinen Eintritt, die Große Fontäne um 15.
 
 ### Kann man die Löwenburg mit Kindern besichtigen?
 
-Ja, mit Führung zur vollen Stunde, und Kinder unter 18 sind frei. Barrierefrei ist die Burg allerdings nicht.
+Ja, mit Führung zur halben Stunde, und Kinder unter 18 sind frei. Barrierefrei ist die Burg allerdings nicht.
 
 ### Wann sind die Wasserspiele?
 

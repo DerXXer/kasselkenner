@@ -5,7 +5,7 @@ slug: edersee-atlantis
 kurz: Edersee-Atlantis
 bild: edersee-aseler-bruecke.jpg
 stand: 2026-12-16
-blick: Vollstau=244,97 Meter | Aseler Brücke=zu sehen unter 235,10 Metern | Beste Zeit=Spätsommer und Herbst | Eintritt=frei | Ab Kassel=rund 70 Kilometer bis Asel-Süd
+blick: Beste Zeit=Spätsommer ~ und Herbst | Aseler Brücke=unter 235,10 Metern ~ ist sie zu sehen | Vollstau=244,97 Meter | Eintritt=frei | Ab Kassel=rund 70 Kilometer ~ bis Asel-Süd
 weiter: wildpark-edersee, ausflugsziele-nordhessen, diemelsee
 ---
 # Edersee: Wasserstand heute und was von Atlantis zu sehen ist

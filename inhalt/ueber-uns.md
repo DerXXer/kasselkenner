@@ -5,7 +5,7 @@ slug: ueber-uns
 kurz: Über uns
 art: rechtliches
 eigenwerbung: nein
-stand: 2026-12-15
+stand: 2026-12-16
 ---
 # Über Kasselkenner
 
@@ -41,16 +41,16 @@ Du schreibst über Kassel, planst eine Fahrt oder brauchst für deine Mitglieder
 
 | Datum | Seite | Was sich geändert hat |
 |---|---|---|
+| 16.12.2026 | documenta 2027 | Kuratorisches Team vervollständigt |
+| 16.12.2026 | Mit Bus und Bahn zum Bergpark | Die Tram 4 fährt sonntags alle 30 statt alle 15 Minuten |
+| 16.12.2026 | Parken in der Innenstadt | Parkhaus Wilhelmsstraße ist seit dem Brand am 3. Dezember 2026 geschlossen |
+| 16.12.2026 | Parken am Bahnhof | Parkdeck der Bahn: 2,20 statt 2 Euro je Stunde, und es ist überdacht |
+| 16.12.2026 | Löwenburg | Führungen beginnen zur halben statt zur vollen Stunde, die letzte 1,5 Stunden vor Schluss |
 | 15.12.2026 | Termine 2027 | Weihnachtsmarkt, Kulturzelt, Kassel Marathon und Frühjahrs-Ausstellung ergänzt |
 | 15.12.2026 | Unterkunft zur documenta | Fahrzeiten der Tram je Stadtteil ergänzt |
 | 05.12.2026 | Weihnachtsmarkt | Umleitung der Straßenbahnen berichtigt: montags bis freitags gilt sie erst ab 15 Uhr |
 | 04.12.2026 | Kassel bei Regen | Schließtage der Museen über Weihnachten und Neujahr ergänzt |
 | 20.11.2026 | Herkules | Gehzeit ab Bad Wilhelmshöhe berichtigt: knapp zwei Stunden statt 46 Minuten |
-| 20.11.2026 | Bergpark Wilhelmshöhe | Tagesticket berichtigt: bis 17. Januar 2027 kostet es 12 Euro statt 8 Euro |
-| 16.11.2026 | Kassel Altstadt | Einen Link auf eine Seite entfernt, die es nicht mehr gibt |
-| 12.11.2026 | documenta 2027 | Bahnrabatt von 15 Prozent zur documenta ergänzt |
-| 11.11.2026 | Termine 2027 | Termin der beleuchteten Wasserspiele am 14. und 15. Mai 2027 ergänzt |
-| 15.10.2026 | Schloss Wilhelmshöhe | Ein Foto zeigte die Alte Wache, nicht das Café; Bild und Unterschrift berichtigt |
 
 ## Fehler gefunden?
 
