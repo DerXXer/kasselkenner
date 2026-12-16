@@ -13,6 +13,7 @@ from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import pegel  # Wasserstand Edersee (16.12.2026)
 import kalender  # Kalender zum Abonnieren (Linkplan 17.11.2026)
 
 WURZEL = Path(__file__).resolve().parent.parent
@@ -107,6 +108,9 @@ MENUE_GRUPPEN = [
     ("Stadt & Stadtteile", ["kassel-sehenswuerdigkeiten", "kassel-altstadt", "kassel-geheimtipps", "bad-wilhelmshoehe",
                             "kurhessen-therme"]),
     ("Wandern & Natur", ["habichtswald-wandern", "kassel-steig-bus-tram", "kassel-mit-hund"]),
+    ("Ausflüge ins Umland", ["ausflugsziele-nordhessen", "edersee-atlantis", "wildpark-edersee", "tierpark-sababurg", "wildpark-knuell",
+                             "skywalk-willingen", "sommerrodelbahn-willingen", "diemelsee", "twistesee", "schloss-arolsen",
+                             "schloss-wilhelmsthal", "hoher-meissner", "doernberg"]),
     ("Anreise & Parken", ["parken-kassel-innenstadt", "mit-bus-und-bahn-zum-bergpark", "parken-bahnhof-wilhelmshoehe"]),
     ("Übernachten & Wochenende", ["documenta-uebernachten", "kassel-wochenende", "kliniken-angehoerige"]),
 ]
@@ -208,6 +212,10 @@ def markdown(rumpf):
         if not z.strip():
             i += 1
             continue
+        if z.strip() == "?pegel":  # Wasserstand Edersee, täglich neu
+            aus.append(pegel.kasten(pegel.lesen()))
+            i += 1
+            continue
         m = re.match(r"(#{1,3}) (.+)", z)
         if m:
             ebene, text = len(m.group(1)), m.group(2).strip()
@@ -244,6 +252,8 @@ def markdown(rumpf):
             if reihen[0][0].lower() == "monat" and reihen[0][1].lower().startswith("wasserspieltage"):
                 aus.append(monatskalender(reihen))
                 continue
+            if reihen[0][0].lower() == "ruine":
+                reihen = pegel.spalte(reihen, pegel.lesen())
             kopf = "".join(f"<th>{inline(c)}</th>" for c in reihen[0])
             namen = [html.escape(re.sub(r"[*_`]", "", c).strip()) for c in reihen[0]]
             etappen = reihen[0][0].lower() == "etappe"
@@ -1070,6 +1080,8 @@ def main():
             benutzt.add(meta["bild"])
         ziel = AUS / "index.html" if slug == "index" else (AUS / "404.html" if slug == "404" else AUS / slug / "index.html")
         ziel.parent.mkdir(parents=True, exist_ok=True)
+        # Verweis auf eine noch nicht freigegebene Seite wird zu Text statt zu einem toten Link (16.12.2026)
+        h = re.sub(r'<a href="/([a-z0-9-]+)/">(.*?)</a>', lambda m: m.group(0) if m.group(1) in seiten else m.group(2), h)
         text = seite(meta, h, faq, toc, alle)
         if 'class="eigen"' in text:
             text = text.replace("</body>", EIGEN_JS + "\n</body>", 1)

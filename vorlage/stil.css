@@ -284,9 +284,9 @@ tr:nth-child(even) td{background:var(--grund)}
 .bevorzugt-text{font-size:16px;color:var(--leise)}
 
 /* In eigener Sache: Einzeiler im Text (Aaron, 16.11.2026) – Abrisslinie wie ein Ticket, kein Kasten */
-.eigen-zeile{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:24px;align-items:center;overflow:hidden;margin:8px 0 36px;padding:14px 0 16px;border-top:1.5px dashed rgba(91,30,45,.35);border-bottom:1.5px dashed rgba(91,30,45,.35)}
-.eigen-zeile .etikett{grid-column:1/-1;font:700 12px/1.4 Archivo,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--sonne-d);margin:0 0 4px}
-.eigen-zeile p{margin:0;font:400 17px/1.55 Lora,Georgia,serif;color:var(--text)}
+.eigen-zeile{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center;overflow:hidden;margin:8px 0 36px;padding:14px 0 16px;border-top:1.5px dashed rgba(91,30,45,.35);border-bottom:1.5px dashed rgba(91,30,45,.35)}
+.eigen-zeile .etikett{flex:0 0 100%;font:700 12px/1.4 Archivo,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--sonne-d);margin:0 0 4px}
+.eigen-zeile p{flex:1 1 220px;margin:6px 0;font:400 17px/1.55 Lora,Georgia,serif;color:var(--text)}
 .pille{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border:1.5px solid var(--wein);border-radius:999px;background:var(--wein);box-shadow:0 6px 14px -8px rgba(91,30,45,.7);font:700 16px "Instrument Sans",sans-serif;color:#fff;text-decoration:none;white-space:nowrap}
 .pille:after{content:"→"}
 .pille:hover,.pille:focus-visible{background:var(--wein-d);border-color:var(--wein-d);color:#fff}
@@ -383,8 +383,8 @@ tr:nth-child(even) td{background:var(--grund)}
   .held .text{bottom:66px}
   .held .krumen{margin-bottom:6px;font-size:13px}
   .anpinnen{margin-top:-44px}
-  .eigen-zeile{grid-template-columns:minmax(0,1fr)}
-  .eigen-zeile .pille{margin-top:12px;justify-self:start}
+  .eigen-zeile p{flex-basis:100%}
+  .eigen-zeile .pille{margin-top:12px}
   /* Startseite: Bildwechsel flacher, Begrüßung im ersten Bildschirm */
   .buehne{height:45vh;min-height:300px}
   .dia .text{bottom:52px}
