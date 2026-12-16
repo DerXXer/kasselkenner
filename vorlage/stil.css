@@ -557,10 +557,10 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
 .wahl .live{background:#fff;color:var(--wein);font:700 14px/1 "Instrument Sans",sans-serif;padding:7px 10px;border-radius:3px;white-space:nowrap}.wahl .live[hidden]{display:none}.wahl .live.r0{color:#1E6B3A}
 .wahl .idee a:focus-visible{outline:3px solid var(--sonne);outline-offset:-3px}.wahl+.tagesplan{margin-top:0}
 @media (hover:hover){.wahl .idee a:hover img{transform:scale(1.045)}}
-@media (prefers-reduced-motion:no-preference){.wahl-feld:not([hidden]) .idee{animation:wahl-auf .32s cubic-bezier(.2,.7,.2,1)}@keyframes wahl-auf{from{opacity:0;transform:translateY(10px)}}}
+@media (prefers-reduced-motion:no-preference){.wahl.getippt .wahl-feld:not([hidden]) .idee{animation:wahl-auf .32s cubic-bezier(.2,.7,.2,1)}@keyframes wahl-auf{from{opacity:0;transform:translateY(10px)}}}
 @media (prefers-reduced-motion:reduce){.wahl .idee img{transition:none}}
 @media (max-width:760px){.wahl{padding-top:44px}.wahl-knoepfe{gap:8px;margin:18px 0 20px}.wahl-knoepfe button{min-height:46px;padding:0 14px;font-size:16px}
  .wahl-feld ul{grid-template-columns:1fr 1fr;grid-template-rows:min(46vh,350px) 170px 200px;gap:4px}.wahl .idee:first-child{grid-row:auto;grid-column:span 2}
  .wahl .txt{left:14px;right:12px;bottom:14px}.wahl .idee:first-child .txt{left:20px;bottom:18px}.wahl .idee:first-child b{font-size:clamp(42px,12.4vw,64px)}.wahl .idee b{font-size:25px}.wahl .idee:nth-child(n+3) b{font-size:23px}.wahl .idee:nth-child(2) img{object-position:50% 35%}
  .wahl .idee:nth-child(n+3) .dazu{display:none}.wahl .dazu{font-size:16px}.wahl .live{font-size:13px;padding:6px 8px}}
-.wahl .m-weihnachtsmarkt-kassel img{object-position:40% 0}.wahl .m-kassel-steig-markierung-herkules img{object-position:0 50%}.wahl .m-herkules-achse-daemmerung img{object-position:50% 30%}
+.wahl .m-weihnachtsmarkt-kassel img{object-position:40% 0}.wahl .m-kassel-steig-markierung-herkules img{object-position:0 50%}.wahl .m-stadtachse-lichter img{object-position:50% 60%}.wahl .m-riesenrad-daemmerung img{object-position:50% 62%}

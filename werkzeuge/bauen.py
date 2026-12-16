@@ -806,17 +806,18 @@ DEMNAECHST = [("2026-11-23", "2026-12-30", "23. Nov. bis 30. Dez.", "Weihnachtsm
 J = ("0101", "1231")
 WAHL = [
     ("Zu zweit", [
-        ("Über der Stadt stehen", "Vom Herkules bis in die Innenstadt schauen.", "herkules-kassel", None, "herkules-achse-daemmerung.jpg", "1101", "0331"),
-        ("Über der Stadt stehen", "Vom Herkules bis in die Innenstadt schauen.", "herkules-kassel", None, "herkules-abendrot.jpg", "0401", "1031"),
-        ("Zwischen Lichtern bummeln", "Riesenrad, Glühwein, Lagerfeuer.", "weihnachtsmarkt-kassel", "markt", "weihnachtsmarkt-kassel.jpg", "1120", "1230"),
-        ("Am Wasser entlang schlendern", "Durch die Karlsaue, gleich neben der Innenstadt.", "orangerie-karlsaue", None, "karlsaue-wasserachse.jpg", "0401", "1031"),
+        ("Über der Stadt stehen", "Vom Herkules bis in die Innenstadt schauen.", "herkules-kassel", None, "stadtachse-lichter.jpg", "1101", "0331"),
+        ("Über der Stadt stehen", "Vom Herkules bis in die Innenstadt schauen.", "herkules-kassel", None, "kaskaden-morgenlicht.jpg", "0401", "1031"),
+        ("Zwischen Lichtern bummeln", "Riesenrad, Glühwein, Lagerfeuer.", "weihnachtsmarkt-kassel", "markt", "riesenrad-daemmerung.jpg", "1120", "1230"),
+        ("Am Wasser entlang schlendern", "Durch die Karlsaue, gleich neben der Innenstadt.", "orangerie-karlsaue", None, "karlsaue-abend.jpg", *J),
         ("In warmes Wasser sinken", "31 Grad, drinnen und draußen.", "kurhessen-therme", "therme", "kurhessen-therme-aussen.jpg", *J),
         ("Rembrandt treffen", "Alte Meister im Schloss.", "schloss-wilhelmshoehe", "schloss", "schloss-wilhelmshoehe-nacht.jpg", *J),
         ("Unter Palmen stehen", "Mitten im Winter, im Gewächshaus.", "kassel-im-winter", "gewaechs", "gewaechshaus-kamelien.jpg", "1101", "0331")]),
     ("Mit Kindern", [
-        ("Eine Ritterburg erobern", "Türme, Zinnen und ein Burghof, mitten im Wald.", "loewenburg-kassel", "burg", "loewenburg-abendsonne.jpg", *J),
+        ("Eine Ritterburg erobern", "Türme, Zinnen und ein Burghof, mitten im Wald.", "loewenburg-kassel", "burg", "loewenburg-sternenhimmel.jpg", "1101", "0331"),
+        ("Eine Ritterburg erobern", "Türme, Zinnen und ein Burghof, mitten im Wald.", "loewenburg-kassel", "burg", "loewenburg-abendsonne.jpg", "0401", "1031"),
         ("Dem Wasser folgen", "Vom Herkules bergab, alle laufen mit.", "wasserspiele-kassel", "wasser", "kaskaden-besucher.jpg", "0420", "1003"),
-        ("Lichter und Lagerfeuer", "Riesenrad und Märchenwald auf dem Weihnachtsmarkt.", "weihnachtsmarkt-kassel", "markt", "weihnachtsmarkt-kassel.jpg", "1120", "1230"),
+        ("Lichter und Lagerfeuer", "Riesenrad und Märchenwald auf dem Weihnachtsmarkt.", "weihnachtsmarkt-kassel", "markt", "riesenrad-daemmerung.jpg", "1120", "1230"),
         ("Unter Sternen sitzen", "Bis zu 7.000 im Planetarium.", "planetarium-kassel", "planetarium", "orangerie-nacht.jpg", *J),
         ("In Märchen stöbern", "Anfassen und ausprobieren.", "grimmwelt-kassel", "grimm", "kinder-und-hausmaerchen.jpg", *J),
         ("Alles für Familien", "Ziele, Preise und Zeiten.", "kassel-mit-kindern", None, "himmelsstuermer.jpg", *J)]),
@@ -827,9 +828,9 @@ WAHL = [
         ("In Märchen stöbern", "Anfassen und ausprobieren.", "grimmwelt-kassel", "grimm", "kinder-und-hausmaerchen.jpg", *J)]),
     ("Raus ins Grüne", [
         ("Den Kopf frei laufen", "Alte Bäume, stille Wege, Welterbe: der Bergpark Wilhelmshöhe.", "bergpark-wilhelmshoehe", None, "sichelbachbecken-wintersonne.jpg", "1101", "0331"),
-        ("Den Kopf frei laufen", "Alte Bäume, stille Wege, Welterbe: der Bergpark Wilhelmshöhe.", "bergpark-wilhelmshoehe", None, "herkules-abendhimmel-teich.jpg", "0401", "1031"),
-        ("Dem Wasser folgen", "Vom Herkules bergab, alle laufen mit.", "wasserspiele-kassel", "wasser", "kaskaden-besucher.jpg", "0420", "1003"),
-        ("Die ganze Stadt sehen", "Die schönsten Aussichten.", "aussichtspunkte-kassel", None, "herkules-achse-daemmerung.jpg", "1101", "0331"),
+        ("Den Kopf frei laufen", "Alte Bäume, stille Wege, Welterbe: der Bergpark Wilhelmshöhe.", "bergpark-wilhelmshoehe", None, "kaskaden-morgenlicht.jpg", "0401", "1031"),
+        ("Dem Wasser folgen", "Vom Herkules bergab, alle laufen mit.", "wasserspiele-kassel", "wasser", "fontaene-himmel.jpg", "0420", "1003"),
+        ("Die ganze Stadt sehen", "Die schönsten Aussichten.", "aussichtspunkte-kassel", None, "herkules-abendrot.jpg", "1101", "0331"),
         ("Durch den Wald wandern", "Rundwege ab 2 Kilometern.", "habichtswald-wandern", None, "kassel-steig-markierung-herkules.jpg", *J),
         ("Durch die Karlsaue", "Ein weiter Park an der Fulda.", "orangerie-karlsaue", None, "karlsaue-winter-schnee.jpg", "1101", "0331"),
         ("Durch die Karlsaue", "Ein weiter Park an der Fulda.", "orangerie-karlsaue", None, "karlsaue-wasserachse.jpg", "0401", "1031")]),
