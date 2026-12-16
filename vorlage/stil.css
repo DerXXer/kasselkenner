@@ -574,3 +574,28 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
 }
 @media (min-width:900px) and (prefers-reduced-motion:reduce){.momente.lebt{height:auto}.momente .idee img{transition:none;transform:none}}
 @media (max-width:899px){.m-loewenburg-abendsonne img{object-position:24% 50%}.m-weihnachtsmarkt-kassel img{object-position:40% 0}.m-herkules-achse-daemmerung img{object-position:47% 50%}.m-orangerie-nacht img{object-position:66% 50%}.m-schloss-wilhelmshoehe-nacht img{object-position:40% 50%}}
+
+/* Knopf-Variante „Worauf hast du Lust?“ */
+.wahl{padding-top:76px}.wahl h2{margin:0;font:900 clamp(44px,6.4vw,92px)/.94 Archivo,sans-serif;font-stretch:62%;text-transform:uppercase;letter-spacing:-.01em;text-wrap:balance}
+.wahl-knoepfe{display:none;flex-wrap:wrap;gap:10px;margin:26px 0 28px}.wahl.lebt .wahl-knoepfe{display:flex}.wahl.lebt .wahl-feld h3{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.wahl-knoepfe button{min-height:52px;padding:0 22px;border:2px solid var(--wein);border-radius:4px;background:#fff;color:var(--wein);font:700 18px/1 "Instrument Sans",sans-serif;cursor:pointer;transition:background .12s,color .12s,border-color .12s}
+.wahl-knoepfe button:hover{background:var(--zettel)}.wahl-knoepfe button[aria-pressed=true]{background:var(--sonne);border-color:var(--sonne);color:#fff}
+.wahl-feld[hidden]{display:none}.wahl-feld ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;grid-template-columns:2fr 1fr 1fr;grid-template-rows:repeat(2,clamp(190px,calc(50vh - 150px),340px))}
+.wahl .idee{margin:0;min-height:0}.wahl .idee:first-child{grid-row:span 2}.wahl .idee:nth-child(2){grid-column:span 2}
+.wahl .idee a{position:relative;display:block;height:100%;overflow:hidden;color:#fff;text-decoration:none;background:#140A0C}
+.wahl .idee img{width:100%;height:100%;object-fit:cover;display:block;background-size:cover;background-position:center;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.wahl .idee a:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,10,12,0) 32%,rgba(20,10,12,.86) 100%)}
+.wahl .txt{position:absolute;z-index:1;left:22px;right:22px;bottom:20px;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.wahl .idee:first-child .txt{left:max(22px,calc((100vw - 1216px)/2));bottom:30px}
+.wahl .idee b{font:900 clamp(26px,2.5vw,38px)/.96 Archivo,sans-serif;font-stretch:62%;text-transform:uppercase;text-wrap:balance}
+.wahl .idee:first-child b{font-size:clamp(46px,5.2vw,82px)}.wahl .dazu{font-size:17px;line-height:1.35}
+.wahl .live{background:#fff;color:var(--wein);font:700 14px/1 "Instrument Sans",sans-serif;padding:7px 10px;border-radius:3px;white-space:nowrap}.wahl .live[hidden]{display:none}.wahl .live.r0{color:#1E6B3A}
+.wahl .idee a:focus-visible{outline:3px solid var(--sonne);outline-offset:-3px}.wahl+.tagesplan{margin-top:0}
+@media (hover:hover){.wahl .idee a:hover img{transform:scale(1.045)}}
+@media (prefers-reduced-motion:no-preference){.wahl-feld:not([hidden]) .idee{animation:wahl-auf .32s cubic-bezier(.2,.7,.2,1)}@keyframes wahl-auf{from{opacity:0;transform:translateY(10px)}}}
+@media (prefers-reduced-motion:reduce){.wahl .idee img{transition:none}}
+@media (max-width:760px){.wahl{padding-top:44px}.wahl-knoepfe{gap:8px;margin:18px 0 20px}.wahl-knoepfe button{min-height:46px;padding:0 14px;font-size:16px}
+ .wahl-feld ul{grid-template-columns:1fr 1fr;grid-template-rows:min(46vh,350px) 170px 200px;gap:4px}.wahl .idee:first-child{grid-row:auto;grid-column:span 2}
+ .wahl .txt{left:14px;right:12px;bottom:14px}.wahl .idee:first-child .txt{left:20px;bottom:18px}.wahl .idee:first-child b{font-size:clamp(42px,12.4vw,64px)}.wahl .idee b{font-size:25px}.wahl .idee:nth-child(n+3) b{font-size:23px}.wahl .idee:nth-child(2) img{object-position:50% 35%}
+ .wahl .idee:nth-child(n+3) .dazu{display:none}.wahl .dazu{font-size:16px}.wahl .live{font-size:13px;padding:6px 8px}}
+.wahl .m-weihnachtsmarkt-kassel img{object-position:40% 0}.wahl .m-kassel-steig-markierung-herkules img{object-position:0 50%}.wahl .m-herkules-achse-daemmerung img{object-position:50% 30%}

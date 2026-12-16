@@ -9,3 +9,12 @@ l.forEach(function(e,i){var a=e.querySelector('a');a.addEventListener('mousemove
 new IntersectionObserver(function(x,o){if(x[0].isIntersecting){if(q.matches)l.forEach(function(e){e.querySelector('img').loading='eager'});o.disconnect()}},{rootMargin:'1600px'}).observe(m);
 m.classList.add('lebt');schritt();addEventListener('scroll',schritt,{passive:true});addEventListener('resize',function(){vorher=-1;schritt()});
 })();
+/* Knopf-Variante */
+(function(){
+var w=document.querySelector('.wahl');if(!w)return;
+var k=[].slice.call(w.querySelectorAll('.wahl-knoepfe button')),f=[].slice.call(w.querySelectorAll('.wahl-feld'));
+function an(i){k.forEach(function(b,j){b.setAttribute('aria-pressed',i===j)});f.forEach(function(x,j){x.hidden=i!==j})}
+/* nach dem ersten Tippen die übrigen Bilder holen, damit der nächste Wechsel sofort steht */
+function holen(){f.forEach(function(x){[].forEach.call(x.querySelectorAll('img'),function(b){b.loading='eager'})});holen=function(){}}
+k.forEach(function(b,i){b.onclick=function(){an(i);holen()}});w.classList.add('lebt');an(0);
+})();

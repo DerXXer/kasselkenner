@@ -812,6 +812,49 @@ MOMENTE = [
     ("Unter Sternen sitzen", "In der Orangerie geht das Licht aus, und über dir stehen bis zu 7.000 Sterne.", "planetarium-kassel", "planetarium", [("0101", "1231", "orangerie-nacht.jpg")]),
     ("Rembrandt treffen", "Alte Meister im Schloss, draußen vor den Fenstern der Park.", "schloss-wilhelmshoehe", "schloss", [("0101", "1231", "schloss-wilhelmshoehe-nacht.jpg")]),
 ]
+# Knopf-Variante: je Knopf vier Erlebnisse (Titel, Satz, Seite, Ort oder None, Bild, von, bis); das erste wird groß, gezeigt werden die ersten vier der Jahreszeit
+J = ("0101", "1231")
+WAHL = [
+    ("Zu zweit", [
+        ("Über der Stadt stehen", "Vom Herkules bis in die Innenstadt schauen.", "herkules-kassel", None, "herkules-achse-daemmerung.jpg", "1101", "0331"),
+        ("Über der Stadt stehen", "Vom Herkules bis in die Innenstadt schauen.", "herkules-kassel", None, "herkules-abendrot.jpg", "0401", "1031"),
+        ("Zwischen Lichtern bummeln", "Riesenrad, Glühwein, Lagerfeuer.", "weihnachtsmarkt-kassel", "markt", "weihnachtsmarkt-kassel.jpg", "1120", "1230"),
+        ("Am Wasser entlang schlendern", "Durch die Karlsaue, gleich neben der Innenstadt.", "orangerie-karlsaue", None, "karlsaue-wasserachse.jpg", "0401", "1031"),
+        ("In warmes Wasser sinken", "31 Grad, drinnen und draußen.", "kurhessen-therme", "therme", "kurhessen-therme-aussen.jpg", *J),
+        ("Rembrandt treffen", "Alte Meister im Schloss.", "schloss-wilhelmshoehe", "schloss", "schloss-wilhelmshoehe-nacht.jpg", *J),
+        ("Unter Palmen stehen", "Mitten im Winter, im Gewächshaus.", "kassel-im-winter", "gewaechs", "gewaechshaus-kamelien.jpg", "1101", "0331")]),
+    ("Mit Kindern", [
+        ("Eine Ritterburg erobern", "Türme, Zinnen und ein Burghof, mitten im Wald.", "loewenburg-kassel", "burg", "loewenburg-abendsonne.jpg", *J),
+        ("Dem Wasser folgen", "Vom Herkules bergab, alle laufen mit.", "wasserspiele-kassel", "wasser", "kaskaden-besucher.jpg", "0420", "1003"),
+        ("Lichter und Lagerfeuer", "Riesenrad und Märchenwald auf dem Weihnachtsmarkt.", "weihnachtsmarkt-kassel", "markt", "weihnachtsmarkt-kassel.jpg", "1120", "1230"),
+        ("Unter Sternen sitzen", "Bis zu 7.000 im Planetarium.", "planetarium-kassel", "planetarium", "orangerie-nacht.jpg", *J),
+        ("In Märchen stöbern", "Anfassen und ausprobieren.", "grimmwelt-kassel", "grimm", "kinder-und-hausmaerchen.jpg", *J),
+        ("Alles für Familien", "Ziele, Preise und Zeiten.", "kassel-mit-kindern", None, "himmelsstuermer.jpg", *J)]),
+    ("Bei Regen", [
+        ("Unter Sternen sitzen", "In der Orangerie geht das Licht aus, und über dir stehen bis zu 7.000 Sterne.", "planetarium-kassel", "planetarium", "orangerie-nacht.jpg", *J),
+        ("In warmes Wasser sinken", "31 Grad, drinnen und draußen.", "kurhessen-therme", "therme", "kurhessen-therme-aussen.jpg", *J),
+        ("Rembrandt treffen", "Alte Meister im Schloss.", "schloss-wilhelmshoehe", "schloss", "schloss-wilhelmshoehe-nacht.jpg", *J),
+        ("In Märchen stöbern", "Anfassen und ausprobieren.", "grimmwelt-kassel", "grimm", "kinder-und-hausmaerchen.jpg", *J)]),
+    ("Raus ins Grüne", [
+        ("Den Kopf frei laufen", "Alte Bäume, stille Wege, Welterbe: der Bergpark Wilhelmshöhe.", "bergpark-wilhelmshoehe", None, "sichelbachbecken-wintersonne.jpg", "1101", "0331"),
+        ("Den Kopf frei laufen", "Alte Bäume, stille Wege, Welterbe: der Bergpark Wilhelmshöhe.", "bergpark-wilhelmshoehe", None, "herkules-abendhimmel-teich.jpg", "0401", "1031"),
+        ("Dem Wasser folgen", "Vom Herkules bergab, alle laufen mit.", "wasserspiele-kassel", "wasser", "kaskaden-besucher.jpg", "0420", "1003"),
+        ("Die ganze Stadt sehen", "Die schönsten Aussichten.", "aussichtspunkte-kassel", None, "herkules-achse-daemmerung.jpg", "1101", "0331"),
+        ("Durch den Wald wandern", "Rundwege ab 2 Kilometern.", "habichtswald-wandern", None, "kassel-steig-markierung-herkules.jpg", *J),
+        ("Durch die Karlsaue", "Ein weiter Park an der Fulda.", "orangerie-karlsaue", None, "karlsaue-winter-schnee.jpg", "1101", "0331"),
+        ("Durch die Karlsaue", "Ein weiter Park an der Fulda.", "orangerie-karlsaue", None, "karlsaue-wasserachse.jpg", "0401", "1031")]),
+    ("Mit Hund", [
+        ("Zusammen durch den Bergpark", "An der kurzen Leine darf er mit.", "bergpark-wilhelmshoehe", None, "sichelbachbecken-wintersonne.jpg", "1101", "0331"),
+        ("Zusammen durch den Bergpark", "An der kurzen Leine darf er mit.", "bergpark-wilhelmshoehe", None, "herkules-abendhimmel-teich.jpg", "0401", "1031"),
+        ("Wiesen und Wasser", "Die Karlsaue, an der kurzen Leine.", "orangerie-karlsaue", None, "karlsaue-spaziergang-hund.jpg", *J),
+        ("Lange Runden im Wald", "2 bis 18 Kilometer.", "habichtswald-wandern", None, "kassel-steig-markierung-herkules.jpg", *J),
+        ("Wo er mit darf", "In Bus und Tram fährt er kostenlos.", "kassel-mit-hund", None, "fulda-spitzhacke.jpg", *J)]),
+    ("Ganzes Wochenende", [
+        ("Zwei Tage, ein Plan", "Samstag die Innenstadt, Sonntag der Bergpark.", "kassel-wochenende", None, "schloss-wilhelmshoehe-nacht.jpg", *J),
+        ("Das Beste zuerst", "Was du gesehen haben solltest.", "kassel-sehenswuerdigkeiten", None, "loewenburg-abendsonne.jpg", *J),
+        ("Das alte Kassel finden", "Türme, Gassen, Markthalle.", "kassel-altstadt", None, "martinskirche-kassel.jpg", *J),
+        ("Gut schlafen", "Welcher Stadtteil zu dir passt.", "uebernachten-kassel", None, "vorderer-westen-goethestern.jpg", *J)]),
+]
 MOMENTE_MEHR = [("Mit Kindern", "kassel-mit-kindern"), ("Mit Hund", "kassel-mit-hund"), ("Bei Regen", "kassel-bei-regen"), ("In die Therme", "kurhessen-therme"), ("Ein ganzes Wochenende", "kassel-wochenende"), ("Wo übernachten?", "uebernachten-kassel")]
 # Tagesplan: (Überschrift, Satz, [(Zeit, Titel, Satz, Seite, Bild, bis oder None)])
 TAG_WINTER = ("Ein Wintertag in Kassel", "Geht dienstags bis sonntags. Über Weihnachten und den Jahreswechsel gelten andere Zeiten.",
@@ -845,6 +888,23 @@ def vorschau(datei):
     """Winzige Fassung des Fotos als Platzhalter, damit die Bühne beim Laden nicht schwarz ist."""
     r = subprocess.run(["cwebp", "-quiet", "-q", "30", "-resize", "24", "0", str(WURZEL / "bilder" / datei), "-o", "-"], capture_output=True)
     return "data:image/webp;base64," + base64.b64encode(r.stdout).decode() if r.returncode == 0 else ""
+
+
+def knoepfe(alle, md):
+    """„Worauf hast du Lust?“ mit Knöpfen: antippen, vier große Fotos mit passenden Erlebnissen."""
+    def bild(i, gross):
+        t, satz, s, ort, b, *_ = i
+        st = Path(b).stem
+        live = f'<span class="live" data-lust="{ort}" hidden></span>' if ort else ""
+        return (f'<li class="idee m-{st}"><a href="{s}/"><img src="bilder/{st}.webp" srcset="bilder/{st}-600.webp 600w, bilder/{st}.webp 1200w" '
+                f'sizes="{"(max-width:760px) 100vw, 50vw" if gross else "(max-width:760px) 50vw, 25vw"}" alt="{html.escape(BILDNACHWEIS.get(b, {}).get("alt", ""))}" '
+                f'width="1200" height="800" loading="lazy" decoding="async" style="background-image:url({vorschau(b)})"><span class="txt">{live}<b>{html.escape(t)}</b><span class="dazu">{html.escape(satz)}</span></span></a></li>')
+    k, f = [], []
+    for n, (name, ideen) in enumerate(WAHL):
+        da = [i for i in ideen if i[2] in alle and gilt(i[5], i[6], md)][:4]
+        k.append(f'<button type="button" aria-pressed="{"true" if n == 0 else "false"}" aria-controls="wahl-{n}">{name}</button>')
+        f.append(f'<div class="wahl-feld" id="wahl-{n}"><h3>{name}</h3><ul>{"".join(bild(i, j == 0) for j, i in enumerate(da))}</ul></div>')
+    return f'<section class="wahl"><div class="breite"><h2>Worauf hast du Lust?</h2><div class="wahl-knoepfe">{"".join(k)}</div></div>{"".join(f)}</section>'
 
 
 def buehne(alle, md):
@@ -898,7 +958,7 @@ def startseite(meta, h1_text, lede, rest, alle):
 <div class="breite"><div class="start-titel"><h1>{h1_text}</h1><p>{lede}</p></div>
 <div class="heute"><h2>Jetzt in Kassel</h2><p class="heute-tag">Übliche Öffnungszeiten</p><ul>{zeilen}</ul>
 <button class="heute-mehr" type="button" aria-expanded="false">Alle Ziele anzeigen</button></div></div></section>
-{buehne(alle, md)}
+{knoepfe(alle, md) if os.environ.get("LUST") == "knoepfe" else buehne(alle, md)}
 <section class="tagesplan"><div class="breite"><h2>{html.escape(tag_titel)}</h2><p>{html.escape(tag_satz)}</p><ol>{stationen_html}</ol></div></section>
 <section class="breite demnaechst"><div><h2>Das kommt in Kassel</h2><p>Alle Termine 2027 gibt es auch als Kalender fürs Handy.</p><a class="knopf" href="termine-kassel-2027/">Termine 2027 ansehen</a></div><ol>{kommt}</ol></section>
 <section class="breite start-eigen">{eigenwerbung("index", "", quer=True)}</section>
@@ -985,7 +1045,7 @@ def main():
         seiten["bildnachweise"] = ({"titel": "Bildnachweise | Kasselkenner", "beschreibung": "Urheber, Lizenzen und Quellen aller Fotos auf kasselkenner.de. Die Fotos sind zugeschnitten, verkleinert und umgewandelt.",
                                     "slug": "bildnachweise", "art": "rechtliches", "eigenwerbung": "nein", "sitemap": "nein"}, rumpf)
     alle = {s: m for s, (m, _) in seiten.items()}
-    benutzt = {m["bild"] for m in alle.values() if m.get("bild")} | {EIGEN_BILD} | {r[2] for r in START_BILD} | {b[2] for m in MOMENTE for b in m[4]} | {st[4] for tg in (TAG_WINTER, TAG_WASSER) for st in tg[2]} | {w[1] for w in WOHNUNG.values()} | {u[0] for u in UEBERSICHT_FOTO.values()} | \
+    benutzt = {m["bild"] for m in alle.values() if m.get("bild")} | {EIGEN_BILD} | {r[2] for r in START_BILD} | {b[2] for m in MOMENTE for b in m[4]} | {i[4] for w in WAHL for i in w[1]} | {st[4] for tg in (TAG_WINTER, TAG_WASSER) for st in tg[2]} | {w[1] for w in WOHNUNG.values()} | {u[0] for u in UEBERSICHT_FOTO.values()} | \
         {b for _, r in seiten.values() for b in re.findall(r"^!\[[^\]]*\]\(([^)\s]+)\)", r, re.M)}
     bilder_kopieren(benutzt)  # vorab, damit Bildmaße für og:image und JSON-LD bekannt sind
     for slug, (meta, rumpf) in seiten.items():
