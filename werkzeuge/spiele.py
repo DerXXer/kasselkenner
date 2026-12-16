@@ -7,6 +7,7 @@ Bilder: „datei.jpg@35% 50%“ setzt den Ausschnitt, „=Wort“ macht statt ei
 import html
 import math
 import re
+from datetime import date, datetime
 
 B = None  # bauen.py, beim Laden dort gesetzt
 
@@ -47,32 +48,6 @@ def _grund(bild, nr=0, sizes="(max-width:899px) 100vw, 50vw"):
     return f'<div class="s-bild">{B.guide_foto(bild, "../", sizes)}</div>'
 
 
-def _regler(name, von, bis, wert, schritt=1):
-    return (f'<input class="s-regler" type="range" min="{von}" max="{bis}" step="{schritt}" value="{wert}" aria-label="{_a(name)}">')
-
-
-# ---- Vergleich: zwei Fotos, dazwischen eine Kante zum Ziehen ----
-def vergleich(kopf, block):
-    """Titel | Wort links | Wort rechts; eine Zeile: Bild links | Bild rechts | Satz"""
-    a, b, satz = _sp(block[0], 3)
-    links, rechts = kopf[1], kopf[2]
-    g = "(max-width:899px) 150vw, 100vw"
-    return _huelle("vergleich", kopf[0],
-                   f'<div class="v-buehne"><figure class="v-a">{B.guide_foto(a, "../", g)}<figcaption>{_t(links)}</figcaption></figure>'
-                   f'<figure class="v-b">{B.guide_foto(b, "../", g)}<figcaption>{_t(rechts)}</figcaption></figure>'
-                   f'<span class="v-griff" aria-hidden="true"></span>{_regler(f"Zwischen {links} und {rechts} wechseln", 0, 100, 50)}</div><p class="s-satz">{_t(satz)}</p>')
-
-
-# ---- Quiz: Karten, nach rechts = stimmt, nach links = stimmt nicht ----
-def quiz(kopf, block):
-    """Titel; Zeilen: Behauptung | ja oder nein | Auflösung"""
-    karten = "".join(f'<li class="{FARBEN[i % 5]}" data-r="{"1" if z[1].lower().startswith("ja") else "0"}"><p class="q-frage">{_t(z[0])}</p>'
-                     f'<div class="q-loesung"><b>{"Stimmt" if z[1].lower().startswith("ja") else "Stimmt nicht"}</b><p>{_t(z[2])}</p></div></li>' for i, z in enumerate(block))
-    return _huelle("quiz", kopf[0], f'<div class="q-tisch"><ol>{karten}</ol><div class="q-ende" hidden><b></b><p></p><button type="button">Noch einmal</button></div></div>'
-                   '<div class="q-knoepfe" hidden><button type="button" data-w="0">Stimmt nicht</button><button type="button" data-w="1">Stimmt</button></div>'
-                   '<p class="q-stand" aria-live="polite"></p>')
-
-
 # ---- Finder: Kacheln mit Filtern; „sammeln Wort“ als dritte Angabe lässt Werke abhaken ----
 def finder(kopf, block):
     """Titel | Filter, Filter | sammeln Gesehen; Zeilen: [Name](/link/) | Bild oder =Wort | Filter, Filter | Eckdaten | Satz"""
@@ -103,84 +78,6 @@ def preis(kopf, block):
                    hinweis=kopf[1] if len(kopf) > 1 else "")
 
 
-# ---- Tarif: Schalter und Regler, daraus ein Preis ----
-def tarif(kopf, block):
-    """Titel | Hinweis; erste Zeile: (leer) | Stufe | Stufe …; danach: „Wahl A + Wahl B“ | Preis | Preis …"""
-    stufen = block[0][1:]
-    gruppen = []
-    for z in block[1:]:
-        for i, w in enumerate(x.strip() for x in z[0].split("+")):
-            if len(gruppen) <= i:
-                gruppen.append([])
-            if w not in gruppen[i]:
-                gruppen[i].append(w)
-    schalter = "".join(f'<div class="t-schalter" role="group">{"".join(f"<button type=button aria-pressed={chr(34)}{str(j == 0).lower()}{chr(34)}>{_t(w)}</button>" for j, w in enumerate(g))}</div>' for g in gruppen if len(g) > 1)
-    tab = "".join(f'<tr data-k="{_a("+".join(x.strip() for x in z[0].split("+")))}"><td>{_t(z[0].replace(" + ", ", "))}</td>{"".join(f"<td>{_t(p)}</td>" for p in z[1:])}</tr>' for z in block[1:])
-    return _huelle("tarif", kopf[0], f'<div class="t-werk" hidden><div class="t-preis" aria-live="polite"><b></b><span></span></div><div class="t-hand">{schalter}<div class="t-zug">{_regler(kopf[0], 0, len(stufen) - 1, min(1, len(stufen) - 1))}'
-                   f'<div class="s-stufen{" viele" if len(stufen) > 4 else ""}" aria-hidden="true">{"".join(f"<i>{_t(s)}</i>" for s in stufen)}</div></div></div></div>'
-                   f'<div class="tabelle breit s-ohne"><table><thead><tr><th></th>{"".join(f"<th>{_t(s)}</th>" for s in stufen)}</tr></thead><tbody>{tab}</tbody></table></div>', hinweis=kopf[1] if len(kopf) > 1 else "")
-
-
-# ---- Dauer: Parkplätze ordnen sich nach Preis ----
-def dauer(kopf, block):
-    """Titel | Hinweis; erste Zeile: (leer) | Dauer | Dauer …; danach: Platz | Preis, - (geht nicht) oder ? (kein Preis bekannt) … | Satz"""
-    stufen = block[0][1:]
-    n = len(stufen)
-    li = "".join(f'<li data-p="{_a(";".join("" if p == "-" else p if p == "?" else _z(p) for p in z[1:n + 1]))}"><div class="d-balken"><i></i></div><h3>{_t(z[0])}</h3><p>{_t(z[n + 1])}</p><b>{", ".join(f"{_t(s)} {_t(p)} Euro" for s, p in zip(stufen, z[1:n + 1]) if p not in "-?")}</b></li>' for z in block[1:])
-    return _huelle("dauer", kopf[0], f'<div class="d-werk"><div class="s-steuer" hidden><output class="s-wert">{_t(stufen[0])}</output>{_regler(kopf[0], 0, n - 1, 1)}</div><ol data-s="{_a(";".join(stufen))}">{li}</ol></div>', hinweis=kopf[1] if len(kopf) > 1 else "")
-
-
-# ---- Offen: Datum, Monat oder Alter verschieben und sehen, was geht ----
-def offen(kopf, block):
-    """Titel | von | bis | Start | Einheit (Tag, Monat, Jahre); Zeilen: Name | von..bis, von..bis | Satz. Daten als 2027-04-01."""
-    tit, von, bis, start, art = _sp(kopf, 5)
-    art = art or "Tag"
-
-    def zahl(x):
-        if "-" in x:
-            from datetime import date
-            return date.fromisoformat(x).toordinal()
-        return float(x)
-    a, b = zahl(von), zahl(bis)
-    spanne = (b - a) if art != "Monat" else (b - a + 1)
-    li = ""
-    for z in block:
-        ber = [[zahl(t) for t in (r.strip().split("..") * 2)[:2]] for r in z[1].split(",")]
-        balken = ""
-        for p, q in ber:
-            q2 = q + (1 if art == "Monat" else 0)
-            l_, r_ = max(0, (p - a) / spanne), min(1, (q2 - a) / spanne)
-            balken += f'<i style="left:{l_ * 100:.2f}%;width:{max(0.9, (r_ - l_) * 100):.2f}%"></i>'
-        li += (f'<li data-b="{";".join(f"{p:g},{q:g}" for p, q in ber)}"><h3>{_t(z[0])}</h3><div class="o-bahn" aria-hidden="true">{balken}</div><p>{_t(_sp(z, 3)[2])}</p></li>')
-    return _huelle("offen", tit, f'<div class="o-werk"><div class="s-steuer" hidden><output class="s-wert"></output>{_regler(tit, f"{a:g}", f"{b:g}", f"{zahl(start):g}")}<p class="o-zahl" aria-live="polite"></p></div><ul>{li}</ul></div>',
-                   "je-" + art.lower() if art == "Monat" else art.lower(), daten=f' data-art="{art}"')
-
-
-# ---- Woche: Tag und Uhrzeit, was ist offen ----
-TAGE = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
-
-
-def woche(kopf, block):
-    """Titel | Startstunde; Zeilen: Name | Mo-Do 6-24, Fr-Sa 6-25 oder immer | Zahl | Satz. Stunden über 24 laufen in den nächsten Tag."""
-    li = ""
-    for z in block:
-        plan = [[] for _ in TAGE]
-        for teil in z[1].split(","):
-            if teil.strip() == "immer":
-                plan = [[(0, 24)] for _ in TAGE]
-                break
-            tage, zeit = teil.split()
-            d1, _, d2 = tage.partition("-")
-            s1, s2 = (float(x.replace(":15", ".25").replace(":30", ".5")) for x in zeit.split("-"))
-            for d in range(TAGE.index(d1), TAGE.index(d2 or d1) + 1):
-                plan[d].append((s1, min(s2, 24)))
-                if s2 > 24:
-                    plan[(d + 1) % 7].append((0, s2 - 24))
-        li += (f'<li data-w="{"|".join(";".join(f"{p:g},{q:g}" for p, q in t) for t in plan)}" data-n="{z[2]}"><h3>{_t(z[0])}</h3><b class="w-n">{_t(z[2])} Plätze</b><p>{_t(_sp(z, 4)[3])}</p></li>')
-    return _huelle("woche", kopf[0], '<div class="o-werk"><div class="s-steuer" hidden><output class="s-wert"></output><div class="w-tage" role="group" aria-label="Wochentag">' +
-                   "".join(f'<button type="button" aria-pressed="false">{t}</button>' for t in TAGE) + f'</div>{_regler("Uhrzeit", 0, 23.5, kopf[1] if len(kopf) > 1 else 10, 0.5)}<p class="o-zahl" aria-live="polite"></p></div><ul>{li}</ul></div>')
-
-
 # ---- Ring: Etappen rund um die Stadt, links beginnt der Westen ----
 def ring(kopf, block):
     """Titel | Wort in der Mitte; Zeilen: Von | Nach | km | Gehzeit | Hin | Zurück | Satz"""
@@ -198,17 +95,6 @@ def ring(kopf, block):
                f'<dl><div><dt>Hin</dt><dd>{_t(z[4])}</dd></div><div><dt>Zurück</dt><dd>{_t(z[5])}</dd></div></dl>{f"<p>{_t(z[6])}</p>" if _sp(z, 7)[6] else ""}</li>')
     return _huelle("ring", kopf[0], f'<div class="r-werk"><div class="r-rad" hidden><svg viewBox="0 0 100 100" aria-hidden="true">{boegen}</svg><div class="r-mitte"><b></b><span></span></div></div>'
                    f'<div class="r-tafel"><ol>{li}</ol><div class="s-weiter" hidden><button type="button" aria-label="Vorige Etappe">←</button><button type="button" aria-label="Nächste Etappe">→</button></div></div></div>')
-
-
-# ---- Karten zum Aufdecken: Türchen, Buchstaben oder Rätsel ----
-def karten(kopf, block):
-    """Titel | Art (tuer, buchstabe, raetsel); Zeilen: Vorderseite | Bild oder =Wort | Titel | Satz | Link"""
-    li = ""
-    for i, z in enumerate(block):
-        vorn, bild, titel, satz, link = _sp(z, 5)
-        li += (f'<li><button type="button" class="k-vorn {FARBEN[i % 5]}" aria-expanded="false" hidden><b style="--l:{B.laengstes(vorn)};--g:{len(vorn)}">{_t(vorn)}</b></button>'
-               f'<div class="k-hinten">{_grund(bild, i + 1, "(max-width:899px) 100vw, 40vw")}<div class="k-txt"><h3 style="--l:{B.laengstes(titel)}">{_t(titel)}</h3><p>{_t(satz)}</p>{_link(link)}</div></div></li>')
-    return _huelle("karten", kopf[0], f"<ul>{li}</ul>", kopf[1] if len(kopf) > 1 else "raetsel", kopf[2] if len(kopf) > 2 else "")
 
 
 # ---- Panorama: großes Foto zum Ziehen, mit Punkten ----
@@ -243,24 +129,6 @@ def sterne(kopf, block):
     return _huelle("sterne", kopf[0], f'<div class="h-kuppel"><canvas aria-hidden="true"></canvas><button type="button" class="h-licht" aria-pressed="false" hidden>Licht aus</button><p class="h-tipp" hidden>{_t(kopf[1])}</p></div><ul class="h-daten">{li}</ul>')
 
 
-# ---- Höhe: Wasserstand, Klettern, Thermometer; Zeilen von oben nach unten ----
-def hoehe(kopf, block):
-    """Titel | Art (wasser, klettern, warm, gross) | Einheit | Start oder pegel | Hinweis; Zeilen: Wert | Name | Satz. Wasser: sichtbar, sobald der Stand darunter liegt."""
-    tit, art, einheit, start, hinweis = _sp(kopf, 5)
-    if start == "pegel":
-        d = B.pegel.lesen()
-        start = f"{d['wert']:g}" if d else "235"
-    werte = [float(_z(z[0])) for z in block]
-    hi, lo = max(werte), min(werte)
-    li = "".join(f'<li data-v="{w:g}"><b>{_t(z[0])}<small> {_t(einheit)}</small></b><h3>{_t(z[1])}</h3><p>{_t(z[2])}</p></li>' for z, w in zip(block, werte))
-    schritt = .01 if art == "wasser" else (1 if hi - lo > 8 else .1)
-    if art == "wasser":
-        lo -= 2
-        schritt = .1
-    return _huelle("hoehe", tit, f'<div class="e-werk"><div class="e-skala"><div class="e-fuell" aria-hidden="true"></div><ol>{li}</ol></div><div class="s-steuer" hidden><output class="s-wert"></output>{_regler(tit, f"{lo:g}", f"{hi:g}", start.replace(",", "."), schritt)}<div class="e-satz" aria-live="polite"></div></div></div>',
-                   art, hinweis, f' data-e="{_a(einheit)}"')
-
-
 # ---- Linie: Ziel antippen, Weg zeichnet sich ----
 def linie(kopf, block):
     """Titel | Hinweis | Art (ruhig); „= Ziel | Dauer | Satz“ beginnt einen Weg, danach: Linie oder Fuß | Text | Dauer"""
@@ -287,13 +155,6 @@ def ampel(kopf, block):
     knoepfe = "".join(f'<button type="button" aria-pressed="{str(i == 0).lower()}">{_t(z[0])}</button>' for i, z in enumerate(block))
     li = "".join(f'<li class="{art[z[1]]}"><p class="a-wo">{_t(z[0])}</p><h3 style="--g:{len(z[2])}">{_t(z[2])}</h3><p>{_t(_sp(z, 5)[3])}</p>{_link(_sp(z, 5)[4])}</li>' for z in block)
     return _huelle("ampel", kopf[0], f'<div class="a-werk"><ul aria-live="polite">{li}</ul><div class="a-wahl" hidden>{knoepfe}</div></div>')
-
-
-# ---- Gruppe: Personen schieben, Führungen und Kosten sehen ----
-def gruppe(kopf, block):
-    """Titel | Hinweis; Zeilen: Name | Formel-Schlüssel | Satz (Schlüssel: fuehrung, eigene, ticket)"""
-    li = "".join(f'<li data-f="{z[1]}"><h3>{_t(z[0])}</h3><b></b><p>{_t(z[2])}</p></li>' for z in block)
-    return _huelle("gruppe", kopf[0], f'<div class="u-werk"><div class="s-steuer" hidden><output class="s-wert"></output><div class="u-koepfe" aria-hidden="true"></div>{_regler("Personen in deiner Gruppe", 2, 60, 24)}</div><ul aria-live="polite">{li}</ul></div>', hinweis=_sp(kopf, 2)[1])
 
 
 # ---- Test: wenige Fragen, ein Vorschlag ----
@@ -329,49 +190,224 @@ def gang(kopf, block):
     return _huelle("gang", kopf[0], f'<div class="j-lauf"><div class="j-buehne">{B.guide_foto(kopf[1], "../", "(max-width:899px) 170vw, 120vw")}<p class="j-zahl" aria-hidden="true" hidden><b>0</b> {_t(kopf[3])}</p></div><ol>{li}</ol></div>', daten=f' data-z="{_z(kopf[2])}"')
 
 
-# ---- Profil: der Hang, ein Punkt läuft hinunter ----
-def profil(kopf, block):
-    """Titel | Hinweis; Zeilen: Stelle in Prozent | Name | Bild oder =Wort | Satz | Link"""
-    def y(x):
-        return 10 + 78 * (x / 100) ** .8 + 2.2 * math.sin(x / 8)
-    kurve = " ".join(f"{x},{y(x):.1f}" for x in range(0, 101, 2))
-    punkte = "".join(f'<circle cx="{z[0]}" cy="{y(float(z[0])):.1f}" r="1.1"/>' for z in block)
-    li = "".join(f'<li data-x="{z[0]}" data-y="{y(float(z[0])):.1f}">{_grund(z[2], i, "(max-width:899px) 120vw, 60vw")}<div class="i-txt"><h3 style="--l:{B.laengstes(z[1])}">{_t(z[1])}</h3><p>{_t(z[3])}</p>{_link(_sp(z, 5)[4])}</div></li>' for i, z in enumerate(block))
-    return _huelle("profil", kopf[0], f'<div class="i-werk"><ol>{li}</ol><div class="i-hang" hidden><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,100 {kurve} 100,100"/></svg><i class="i-ich" aria-hidden="true"></i>{_regler(kopf[0], 0, len(block) - 1, 0, 1)}</div></div>', hinweis=_sp(kopf, 2)[1])
+# ---- Gemeinsame Bedienung: Plus und Minus, Knopfreihe. Schieberegler gibt es nicht mehr (Aaron, 16.12.2026) ----
+def _zaehler(weniger, mehr, daten=""):
+    return (f'<div class="s-zaehler" hidden{daten}><button type="button" aria-label="{_a(weniger)}">−</button><output class="s-wert" aria-live="polite"></output>'
+            f'<button type="button" aria-label="{_a(mehr)}">+</button></div>')
 
 
-# ---- Umkreis: wie weit fährst du heute ----
-def umkreis(kopf, block):
-    """Titel | Mitte | Start | Einheit | Filter, Filter; Zeilen: [Name](/link/) | Minuten | Richtung in Grad | Filter | Eckdaten | Bild"""
-    tit, mitte, start, einheit, filt = _sp(kopf, 5)
-    mx = max(float(z[1]) for z in block)
-    skala = 43 / mx
-    ringe = "".join(f'<circle class="y-kreis" cx="50" cy="50" r="{m * skala:.1f}"/><text x="50" y="{50 - m * skala + 3.2:.1f}">{m}</text>' for m in range(20, int(mx) + 1, 20))
-    pt, li = "", ""
+def _knoepfe(namen, an=0, name="", klasse=""):
+    return (f'<div class="s-knoepfe{" " + klasse if klasse else ""}" role="group"{f" aria-label={chr(34)}{_a(name)}{chr(34)}" if name else ""} hidden>' +
+            "".join(f'<button type="button" aria-pressed="{str(i == an).lower()}">{_t(x)}</button>' for i, x in enumerate(namen)) + "</div>")
+
+
+# ---- Tarif: Knöpfe, daraus ein Preis ----
+def tarif(kopf, block):
+    """Titel | Hinweis; erste Zeile: (leer) | Stufe | Stufe …; danach: „Wahl A + Wahl B“ | Preis | Preis …"""
+    stufen = block[0][1:]
+    gruppen = []
+    for z in block[1:]:
+        for i, w in enumerate(x.strip() for x in z[0].split("+")):
+            if len(gruppen) <= i:
+                gruppen.append([])
+            if w not in gruppen[i]:
+                gruppen[i].append(w)
+    schalter = "".join(_knoepfe(g, 0, "", "t-schalter") for g in gruppen if len(g) > 1)
+    tab = "".join(f'<tr data-k="{_a("+".join(x.strip() for x in z[0].split("+")))}"><td>{_t(z[0].replace(" + ", ", "))}</td>{"".join(f"<td>{_t(p)}</td>" for p in z[1:])}</tr>' for z in block[1:])
+    return _huelle("tarif", kopf[0], f'<div class="t-werk" hidden><div class="t-hand">{_knoepfe(stufen, min(1, len(stufen) - 1), kopf[0], "t-stufen")}{schalter}</div><div class="t-preis" aria-live="polite"><b></b><span></span></div></div>'
+                   f'<div class="tabelle breit s-ohne"><table><thead><tr><th></th>{"".join(f"<th>{_t(s)}</th>" for s in stufen)}</tr></thead><tbody>{tab}</tbody></table></div>', hinweis=kopf[1] if len(kopf) > 1 else "")
+
+
+# ---- Dauer: Parkplätze ordnen sich nach Preis ----
+def dauer(kopf, block):
+    """Titel | Hinweis; erste Zeile: (leer) | Dauer | Dauer …; danach: Platz | Preis, - (geht nicht) oder ? (kein Preis bekannt) … | Satz"""
+    stufen = block[0][1:]
+    n = len(stufen)
+    li = "".join(f'<li data-p="{_a(";".join("" if p == "-" else p if p == "?" else _z(p) for p in z[1:n + 1]))}"><h3>{_t(z[0])}</h3><p>{_t(z[n + 1])}</p><b>{", ".join(f"{_t(s)} {_t(p)} Euro" for s, p in zip(stufen, z[1:n + 1]) if p not in "-?")}</b></li>' for z in block[1:])
+    return _huelle("dauer", kopf[0], f'<div class="d-werk">{_knoepfe(stufen, 1, kopf[0])}<ol>{li}</ol></div>', hinweis=kopf[1] if len(kopf) > 1 else "")
+
+
+# ---- Offen: Kalender (Tag), zwölf Monate oder Altersstufen antippen und sehen, was geht ----
+MON = "Januar Februar März April Mai Juni Juli August September Oktober November Dezember".split()
+TAGE = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
+FEIERTAGE = {"2027-01-01", "2027-03-26", "2027-03-28", "2027-03-29", "2027-05-01", "2027-05-06", "2027-05-16", "2027-05-17", "2027-05-27", "2027-10-03", "2027-12-25", "2027-12-26"}  # Hessen
+
+
+def offen(kopf, block):
+    """Titel | von | bis | Start | Einheit (Tag, Monat, Jahre); Zeilen: Name | von..bis, von..bis | Satz. Daten als 2027-04-01.
+    Beim Tag grenzt „2027-04-01..2027-05-31 Di-So F“ auf Wochentage ein, F nimmt Feiertage dazu."""
+    tit, von, bis, start, art = _sp(kopf, 5)
+    art = art or "Tag"
+
+    def zahl(x):
+        return date.fromisoformat(x).toordinal() if "-" in x else int(x)
+
+    def tage(r):
+        """Zeitraum in zusammenhängende Stücke zerlegen, wenn nur bestimmte Wochentage gelten"""
+        teile = r.split()
+        p, q = (zahl(t) for t in (teile[0].split("..") * 2)[:2])
+        if len(teile) == 1:
+            return [[p, q]]
+        wt = set()
+        for t in teile[1:]:
+            if t != "F":
+                d1, _, d2 = t.partition("-")
+                wt |= set(range(TAGE.index(d1), TAGE.index(d2 or d1) + 1))
+        st = []
+        for d in range(p, q + 1):
+            if date.fromordinal(d).weekday() in wt or ("F" in teile and date.fromordinal(d).isoformat() in FEIERTAGE):
+                if st and st[-1][1] == d - 1:
+                    st[-1][1] = d
+                else:
+                    st.append([d, d])
+        return st
+
+    def name(x):
+        if art == "Tag":
+            d = date.fromordinal(x)
+            return f"{d.day}. {MON[d.month - 1]}"
+        return MON[x - 1]
+    a, b = zahl(von), zahl(bis)
+    li, grenzen = "", set()
+    for z in block:
+        roh = [[zahl(t) for t in (r.split()[0].split("..") * 2)[:2]] for r in z[1].split(",")]
+        ber = [s for r in z[1].split(",") for s in tage(r.strip())]
+        grenzen |= {p for p, _ in roh}
+        for i in range(len(roh) - 1, 0, -1):  # nahtlose Zeiträume zusammenziehen
+            if roh[i][0] == roh[i - 1][1] + 1:
+                roh[i - 1][1] = roh.pop(i)[1]
+        immer = roh[0][0] <= a and roh[-1][1] >= b and len(roh) == 1
+        if art == "Jahre":
+            wann = "" if immer else f"ab {roh[0][0]} Jahren"
+        elif immer:
+            wann = "jeden Tag" if art == "Tag" and len(ber) == 1 else "" if art == "Tag" else "das ganze Jahr"
+        else:
+            if art == "Monat" and len(roh) == 2 and roh[0][0] == 1 and roh[1][1] == 12:  # über den Jahreswechsel
+                roh = [[roh[1][0], roh[0][1]]]
+            wann = " und ".join(f"{name(p)} bis {name(q)}" if p != q else name(p) for p, q in roh)
+        tage_n = sum(q - p + 1 for p, q in ber)
+        li += (f'<li class="s-zeile" data-b="{";".join(f"{p},{q}" for p, q in ber)}"{" data-m" if tage_n < (b - a + 1) / 2 else ""}><h3>{_t(z[0])}</h3>'
+               f'{f"<small>{wann}</small>" if wann else ""}<p>{_t(_sp(z, 3)[2])}</p></li>')
+    if art == "Tag":
+        hand = (f'<div class="o-kal" hidden data-a="{a}" data-z="{b}" data-s="{zahl(start)}"><div class="o-monat"><button type="button" aria-label="Voriger Monat">←</button><b aria-live="polite"></b>'
+                '<button type="button" aria-label="Nächster Monat">→</button></div><div class="o-tage"></div></div>')
+    elif art == "Monat":
+        hand = _knoepfe(MON, int(start) - 1, tit, "o-zwoelf")
+    else:
+        g = sorted(grenzen)
+        namen = [(f"ab {p} Jahren" if i == len(g) - 1 else f"{p} bis {g[i + 1] - 1}" if g[i + 1] - 1 > p else f"{p}") + ("" if i == len(g) - 1 else " Jahre") for i, p in enumerate(g)]
+        namen = ["unter " + str(g[1]) + " Jahren" if i == 0 and g[0] == 0 else n for i, n in enumerate(namen)]
+        hand = f'<div data-g="{";".join(map(str, g))}">{_knoepfe(namen, max(i for i, p in enumerate(g) if p <= int(start)), tit)}</div>'
+    return _huelle("offen", tit, f'<div class="o-werk">{hand}<div class="o-was"><p class="o-tag" aria-live="polite" hidden></p><ul>{li}</ul></div></div>', art.lower(), daten=f' data-art="{art}"')
+
+
+# ---- Woche: Tag und Uhrzeit, was ist offen ----
+def woche(kopf, block):
+    """Titel | Startstunde; Zeilen: Name | Mo-Do 6-24, Fr-Sa 6-25 oder immer | Zahl | Satz. Stunden über 24 laufen in den nächsten Tag."""
+    li = ""
+    for z in block:
+        plan = [[] for _ in TAGE]
+        for teil in z[1].split(","):
+            if teil.strip() == "immer":
+                plan = [[(0, 24)] for _ in TAGE]
+                break
+            tage, zeit = teil.split()
+            d1, _, d2 = tage.partition("-")
+            s1, s2 = (float(x.replace(":15", ".25").replace(":30", ".5")) for x in zeit.split("-"))
+            for d in range(TAGE.index(d1), TAGE.index(d2 or d1) + 1):
+                plan[d].append((s1, min(s2, 24)))
+                if s2 > 24:
+                    plan[(d + 1) % 7].append((0, s2 - 24))
+        li += (f'<li class="s-zeile" data-w="{"|".join(";".join(f"{p:g},{q:g}" for p, q in t) for t in plan)}" data-n="{z[2]}"><h3>{_t(z[0])}</h3><b class="s-rechts">{_t(z[2])} Plätze</b><p>{_t(_sp(z, 4)[3])}</p></li>')
+    return _huelle("woche", kopf[0], f'<div class="o-werk"><div class="w-hand">{_knoepfe(TAGE, 0, "Wochentag", "w-tage")}{_zaehler("Eine Stunde früher", "Eine Stunde später", f" data-s={chr(34)}{kopf[1] if len(kopf) > 1 else 10}{chr(34)}")}</div>'
+                   f'<div class="o-was"><p class="o-tag" aria-live="polite" hidden></p><ul>{li}</ul></div></div>')
+
+
+# ---- Kacheln: offen liegende Bilder oder Farbflächen, am Handy zum Wischen ----
+def kacheln(kopf, block):
+    """Titel | Hinweis; Zeilen: Zeile darüber | Bild oder =Wort | Titel | Satz | Link"""
+    li = ""
     for i, z in enumerate(block):
-        w, r = math.radians(float(z[2])), float(z[1]) * skala
-        pt += f'<g data-i="{i}"><circle class="y-hit" cx="{50 + r * math.sin(w):.1f}" cy="{50 - r * math.cos(w):.1f}" r="5"/><circle class="y-ort" cx="{50 + r * math.sin(w):.1f}" cy="{50 - r * math.cos(w):.1f}" r="2"/></g>'
-        li += (f'<li data-m="{z[1]}" data-f="{_a(",".join(t.strip() for t in z[3].split(",")))}">{_grund(z[5], i, "(max-width:899px) 76vw, 30vw") if _sp(z, 6)[5] else ""}<div class="y-txt"><h3>{_t(z[0])}</h3><p class="f-eck">{_t(z[1])} {_t(einheit)}</p><p>{_t(z[4])}</p></div></li>')
-    chips = "".join(f'<button type="button" aria-pressed="false">{_t(f.strip())}</button>' for f in filt.split(",") if f.strip())
-    return _huelle("umkreis", tit, f'<div class="y-werk"><div class="y-hand" hidden><svg viewBox="0 0 100 100" aria-hidden="true"><circle class="y-weit" cx="50" cy="50" r="0"/>{ringe}{pt}<circle class="y-mitte" cx="50" cy="50" r="2.4"/></svg>'
-                   f'<div class="s-steuer"><output class="s-wert"></output>{_regler(tit, min(int(float(z[1])) for z in block), int(mx), start, 5)}<div class="y-filter">{chips}</div><p class="o-zahl" aria-live="polite"></p></div></div><ul>{li}</ul></div>', daten=f' data-e="{_a(einheit)}" data-s="{skala:.4f}"')
+        ueber, bild, titel, satz, link = _sp(z, 5)
+        li += (f'<li>{_grund(bild, i, "(max-width:899px) 80vw, 30vw")}<div class="k-txt">{f"<p class=k-ueber>{_t(ueber)}</p>" if ueber else ""}<h3>{_t(titel)}</h3><p>{_t(satz)}</p>{_link(link)}</div></li>')
+    return _huelle("kacheln", kopf[0], f'<ul tabindex="0">{li}</ul>', hinweis=_sp(kopf, 2)[1])
 
 
-# ---- Uhr: Ankunft wählen, was du noch schaffst ----
+# ---- Wasser: was heute frei liegt und wie viel Wasser bei den anderen noch fehlt ----
+ZAHLWORT = "kein ein zwei drei vier fünf sechs sieben acht neun zehn elf zwölf".split()
+
+
+def wasser(kopf, block):
+    """Titel; Zeilen: Höhe | Name | Satz. Sichtbar ist ein Ort, sobald der Pegel darunter liegt."""
+    def m(x):
+        return f"{x:.2f}".replace(".", ",")
+    d = B.pegel.lesen()
+    orte = sorted(((float(_z(z[0])), z[1], _sp(z, 3)[2]) for z in block), key=lambda o: -o[0])
+    if not d:
+        li = "".join(f'<li class="s-zeile"><h3>{_t(n)}</h3><b class="s-rechts">unter {m(h)} m</b><p>{_t(s)}</p></li>' for h, n, s in orte)
+        return _huelle("wasser", kopf[0], f'<div class="e-werk"><ul>{li}</ul></div>', hinweis="So tief muss das Wasser stehen, damit du die Orte siehst.")
+    p = d["wert"]
+    frei = [o for o in orte if o[0] > p]
+    unten = len(orte) - len(frei)
+    li = "".join(f'<li class="s-zeile{"" if h > p else " weg"}"><h3>{_t(n)}</h3><b class="s-rechts{" frei" if h > p else ""}">{"frei" if h > p else f"noch {m(p - h)} m"}</b><p>{_t(s)}</p></li>' for h, n, s in orte)
+    z = datetime.fromisoformat(d["zeit"])
+    k = len(frei)
+    satz = ("Alle Orte liegen unter Wasser." if not k else "Alle Orte liegen frei." if not unten else
+            f'{ZAHLWORT[k].capitalize()} {"Ort liegt" if k == 1 else "Orte liegen"} frei, {"einer ist" if unten == 1 else ZAHLWORT[unten] + " sind"} unter Wasser.')
+    return _huelle("wasser", kopf[0], f'<div class="e-werk"><div class="e-heute"><p>Wasserstand heute</p><b>{m(p)} Meter</b><p>{satz}</p><small>Gemessen am {z.day}. {MON[z.month - 1]} um {z:%H.%M} Uhr</small></div><ul>{li}</ul></div>')
+
+
+# ---- Stufen: Farben oder Schwierigkeitsgrade als Liste mit Balken ----
+def stufen(kopf, block):
+    """Titel | Hinweis | Einheit; Zeilen: Name | Farbe | von | bis | Satz"""
+    mx = max(float(_z(z[3])) for z in block)
+    li = "".join(f'<li><div class="q-balken" style="--c:{z[1]};--v:{float(_z(z[2])) / mx * 100:.0f}%;--b:{(float(_z(z[3])) - float(_z(z[2]))) / mx * 100:.0f}%" aria-hidden="true"><i></i></div><h3>{_t(z[0])}</h3><b class="s-rechts">{_t(z[2])} bis {_t(z[3])} {_t(_sp(kopf, 3)[2])}</b><p>{_t(z[4])}</p></li>' for z in block)
+    return _huelle("stufen", kopf[0], f"<ol>{li}</ol>", hinweis=_sp(kopf, 2)[1])
+
+
+# ---- Gruppe: Personen zählen, Führungen und Kosten sehen ----
+def gruppe(kopf, block):
+    """Titel | Hinweis; Zeilen: Name | Formel-Schlüssel | Satz (Schlüssel: fuehrung, eigene, ticket)"""
+    li = "".join(f'<li data-f="{z[1]}"><h3>{_t(z[0])}</h3><b></b><p>{_t(z[2])}</p></li>' for z in block)
+    return _huelle("gruppe", kopf[0], f'<div class="u-werk"><div class="u-hand">{_zaehler("Eine Person weniger", "Eine Person mehr")}{_knoepfe(["10", "15", "24", "30", "45", "60"], 2, "Personen in deiner Gruppe")}<div class="u-koepfe" aria-hidden="true"></div></div><ul aria-live="polite">{li}</ul></div>', hinweis=_sp(kopf, 2)[1])
+
+
+# ---- Weg: Stationen mit kleinem Foto, dazwischen die Gehzeit ----
+def weg(kopf, block):
+    """Titel | Hinweis; Zeilen: Uhrzeit oder leer | Name | Satz | Bild oder leer | Zeit bis zur nächsten Station | Link"""
+    li = ""
+    for i, z in enumerate(block):
+        zeit, name, satz, bild, danach, link = _sp(z, 6)
+        foto = B.guide_foto(bild, "../", "(max-width:899px) 30vw, 33vw") if bild else f"<b>{i + 1}</b>"
+        li += (f'<li><div class="i-foto">{foto}</div><div class="i-txt">{f"<time>{_t(zeit)}</time>" if zeit else ""}<h3>{_t(name)}</h3><p>{_t(satz)}</p>{_link(link)}</div>'
+               f'{f"<small>{_t(danach)}</small>" if danach else ""}</li>')
+    return _huelle("weg", kopf[0], f'<ol style="--n:{len(block) if len(block) < 6 else 3}">{li}</ol>', hinweis=_sp(kopf, 2)[1])
+
+
+# ---- Umkreis: Fahrzeit antippen, Ziele mit Foto nach Entfernung ----
+def umkreis(kopf, block):
+    """Titel | Grenze, Grenze … | Start; Zeilen: [Name](/link/) | Minuten | Eckdaten | Bild oder =Wort"""
+    gr = [int(x) for x in kopf[1].split(",")]
+    li = "".join(f'<li data-m="{z[1]}"><div class="y-foto">{B.guide_foto(z[3], "../", "(max-width:899px) 30vw, 30vw") if z[3][0] != "=" else f"<b>{_t(z[3][1:])}</b>"}</div><div class="y-txt"><h3>{_t(z[0])}</h3><p>{_t(z[2])}</p></div><b class="y-min">{z[1]}<small>Min.</small></b></li>'
+                 for z in sorted(block, key=lambda z: int(z[1])))
+    return _huelle("umkreis", kopf[0], f'<div class="y-werk" data-g="{";".join(map(str, gr))}">{_knoepfe([f"Bis {g} Min." for g in gr] + ["Alle"], gr.index(int(kopf[2])), kopf[0])}<p class="y-zahl" aria-live="polite" hidden></p><ul>{li}</ul></div>')
+
+
+# ---- Uhr: Ankunft wählen, das Nächste groß, darunter der Rest des Tages ----
 def uhr(kopf, block):
     """Titel | von | bis | Start; Zeilen: 11.30, 14.00 | Name | Satz"""
-    alle = sorted((float(t.strip().split(".")[0]) + float(t.strip().split(".")[1]) / 60, t.strip(), z[1], z[2]) for z in block for t in z[0].split(","))
-    li = "".join(f'<li data-u="{u:g}"><time>{t}</time><div><h3>{_t(n)}</h3><p>{_t(s)}</p></div></li>' for u, t, n, s in alle)
-    return _huelle("uhr", kopf[0], f'<div class="z-werk"><div class="s-steuer" hidden><svg class="z-blatt" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47"/>{"".join(f"<path d={chr(34)}M50 7v6{chr(34)} transform={chr(34)}rotate({g * 30} 50 50){chr(34)}/>" for g in range(12))}<path class="z-std" d="M50 50V27"/><path class="z-min" d="M50 50V14"/></svg>'
-                   f'<output class="s-wert"></output>{_regler("Ankunft", kopf[1], kopf[2], kopf[3], .5)}<p class="o-zahl" aria-live="polite"></p></div><ol>{li}</ol></div>')
+    def std(t):
+        h, _, m = t.partition(".")
+        return int(h) + int(m or 0) / 60
+    alle = sorted((std(t.strip()), t.strip().removesuffix(".00"), z[1], z[2]) for z in block for t in z[0].split(","))
+    li, vor = "", ""
+    for u, t, n, s in alle:
+        li += f'<li class="s-zeile{" gleich" if n == vor else ""}" data-u="{u:g}"><h3>{_t(n)}</h3><b class="s-rechts">{t} Uhr</b><p>{_t(s)}</p></li>'
+        vor = n
+    bis = min(float(kopf[2]), int(alle[-1][0] * 2) / 2)
+    return _huelle("uhr", kopf[0], f'<div class="z-werk"><div class="z-hand">{_zaehler("Eine halbe Stunde früher", "Eine halbe Stunde später", f" data-a={chr(34)}{kopf[1]}{chr(34)} data-z={chr(34)}{bis:g}{chr(34)} data-s={chr(34)}{kopf[3]}{chr(34)}")}'
+                   f'<div class="z-naechst" aria-live="polite" hidden></div></div><ol>{li}</ol></div>')
 
 
-# ---- Regler: wie die Auswahl, nur geschoben statt getippt ----
-def regler(kopf, block):
-    """Titel; Zeilen: Stufe | Bild oder =Wort | Titel | Satz | Link"""
-    li = "".join(f'<li>{_grund(z[1], i, "(max-width:899px) 120vw, 100vw")}<div class="g-rt"><p class="fall">{_t(z[0])}</p><h3 style="--l:{B.laengstes(z[2])}">{_t(z[2])}</h3><p>{_t(z[3])}</p>{_link(_sp(z, 5)[4])}</div></li>' for i, z in enumerate(block))
-    return _huelle("regler", kopf[0], f'<div class="rg-werk"><ul aria-live="polite">{li}</ul><div class="rg-hand" hidden>{_regler(kopf[0], 0, len(block) - 1, 0)}<div class="s-stufen{" viele" if len(block) > 4 else ""}" aria-hidden="true">{"".join(f"<i>{_t(z[0])}</i>" for z in block)}</div></div></div>')
-
-
-ARTEN = {f.__name__: f for f in (vergleich, quiz, finder, preis, tarif, dauer, offen, woche, ring, karten, panorama, plan, sterne, hoehe, linie, ampel,
-                                 gruppe, test, pfad, lampe, gang, profil, umkreis, uhr, regler)}
+ARTEN = {f.__name__: f for f in (finder, preis, tarif, dauer, offen, woche, ring, kacheln, panorama, plan, sterne, wasser, stufen, linie, ampel,
+                                 gruppe, test, pfad, lampe, gang, weg, umkreis, uhr)}

@@ -6,18 +6,18 @@ kurz: Bad Wilhelmshöhe
 bild: kurviertel-villa-kurhausstrasse.jpg
 stand: 2026-12-01
 blick: Lage=Westen von Kassel, am Habichtswald | Bergpark=rund 560 Hektar, Welterbe seit 2013 | Therme=Kurhessen-Therme, täglich 9 bis 22 Uhr | Bahnhof=ICE-Bahnhof Kassel-Wilhelmshöhe | Tram=Linie 1 und 4
-weiter: bergpark-wilhelmshoehe, kurhessen-therme, uebernachten-kassel
+weiter: bergpark-wilhelmshoehe, kliniken-angehoerige, uebernachten-kassel
 ---
 # Bad Wilhelmshöhe: der Kasseler Stadtteil am Bergpark
 
 Bad Wilhelmshöhe ist der Stadtteil im Westen von Kassel, in dem der Bergpark beginnt. Hier liegen das Schloss Wilhelmshöhe, die Kurhessen-Therme und der ICE-Bahnhof, und hinter den Villen steigt der Habichtswald an. Wer Kassel wegen des Bergparks besucht, ist hier mittendrin.
 
-:::pfad Vom Gleis bis zur Ritterburg | weg | Du steigst aus dem ICE und bist schon fast im Park. Scroll dich den Hang hinauf.
-Bahnhof Wilhelmshöhe | Hier hält der ICE, gleich an der Wilhelmshöher Allee. | | Mit der Tram 1 den Hang hinauf
-Kurhessen-Therme | Warmes Solewasser und acht Saunen, täglich von 9 bis 22 Uhr. Die Tram hält direkt davor. | | Ein paar Haltestellen weiter
-Wilhelmshöhe (Park) | Nach rund 6 Minuten Fahrt bist du am unteren Bergpark. Ringsum stehen die alten Villen des Kurviertels. | | 10 Minuten zu Fuß
-Schloss Wilhelmshöhe | Drinnen Rembrandt und Rubens, draußen Wiesen und Wasser. | schloss-wilhelmshoehe.jpg | Bergauf durch den Park
-Löwenburg | Eine Ritterburg im Wald. Und ganz oben über allem wartet noch der Herkules. | loewenburg-vom-herkules.jpg
+:::weg Vom Gleis bis zur Ritterburg | Du steigst aus dem ICE und bist schon fast im Park.
+| Bahnhof Wilhelmshöhe | Hier hält der ICE, gleich an der Wilhelmshöher Allee. | bahnhof-wilhelmshoehe-haltestelle.jpg | Mit der Tram 1 den Hang hinauf
+| Kurhessen-Therme | Warmes Solewasser und acht Saunen, täglich von 9 bis 22 Uhr. Die Tram hält direkt davor. | kurhessen-therme-aussen.jpg | Ein paar Haltestellen weiter | [Zur Kurhessen-Therme](/kurhessen-therme/)
+| Wilhelmshöhe (Park) | Nach rund 6 Minuten Fahrt bist du am unteren Bergpark. Ringsum stehen die alten Villen des Kurviertels. | tram-wilhelmshoehe-park.jpg | 10 Minuten zu Fuß
+| Schloss Wilhelmshöhe | Drinnen Rembrandt und Rubens, draußen Wiesen und Wasser. | schloss-wilhelmshoehe.jpg | Bergauf durch den Park
+| Löwenburg | Eine Ritterburg im Wald. Und ganz oben über allem wartet noch der Herkules. | loewenburg-vom-herkules.jpg
 :::
 
 ## Was macht Bad Wilhelmshöhe aus?

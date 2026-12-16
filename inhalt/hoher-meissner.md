@@ -12,13 +12,13 @@ weiter: doernberg, habichtswald-wandern, ausflugsziele-nordhessen
 
 Der Hohe Meißner ist der Berg, auf dem Frau Holle ihre Betten ausschüttelt. Oben gibt es dunkle Teiche, Felder aus Basaltblöcken und weite Blicke ins Land. Du kannst hier vier Stunden wandern oder einfach nur zum Teich spazieren.
 
-:::karten Die Sagen am Wegesrand | raetsel | Sechs Orte liegen auf der großen Runde. Tipp auf die Fragen.
-Wo wohnt Frau Holle? | =Im Teich | Frau-Holle-Teich | Auf dem Grund, so erzählt die Sage, steht ihr silbernes Schloss. Am Ufer wacht sie als Figur aus Holz.
-Was riecht hier so? | =Puh! | Stinksteinwand | Unter der Wand schwelt noch heute Kohle. Du riechst sie, bevor du sie siehst.
+:::kacheln Die Sagen am Wegesrand | Sechs Orte liegen auf der großen Runde.
+Wo wohnt Frau Holle? | frau-holle-figur.jpg@50% 15% | Frau-Holle-Teich | Auf dem Grund, so erzählt die Sage, steht ihr silbernes Schloss. Am Ufer wacht sie als Figur aus Holz.
+Was riecht hier so? | stinksteinwand.jpg | Stinksteinwand | Unter der Wand schwelt noch heute Kohle. Du riechst sie, bevor du sie siehst.
 Wo läufst du durch ein Meer aus Stein? | =Basalt | Seesteine | Steile Stufen führen mitten durch die Felsblöcke. Geh gegen den Uhrzeigersinn, dann nimmst du sie bergauf.
 Wo schaust du am weitesten? | hoher-meissner-ausblick.jpg | Kalbe | Ein weiter Ausblick, genau richtig für dein Brot aus dem Rucksack.
-Wo war früher ein Tagebau? | =See | Kalbesee | Wo einmal Kohle abgebaut wurde, liegt heute ein See.
-Welche Höhle hat Säulen? | =Höhle | Kitzkammer | Eine Höhle aus lauter Basaltsäulen.
+Wo war früher ein Tagebau? | kalbesee.jpg | Kalbesee | Wo einmal Kohle abgebaut wurde, liegt heute ein See.
+Welche Höhle hat Säulen? | kitzkammer.jpg | Kitzkammer | Eine Höhle aus lauter Basaltsäulen.
 :::
 
 ## Was hat es mit dem Frau-Holle-Teich auf sich?

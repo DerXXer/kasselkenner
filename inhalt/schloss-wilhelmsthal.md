@@ -12,12 +12,9 @@ weiter: schloss-wilhelmshoehe, schloss-arolsen, doernberg
 
 Schloss Wilhelmsthal bei Calden war das Lust- und Jagdschloss der Landgrafen, und ihre Räume sind fast vollständig erhalten. Draußen wartet ein weiter Park mit Grotte und Aussichtsturm. Von unseren Ausflugszielen im Umland liegt es Kassel am nächsten und passt gut in einen Nachmittag.
 
-:::quiz Was stimmt über Schloss Wilhelmsthal?
-Das Schloss steht stolz auf dem höchsten Punkt im Park. | nein | Es ist genau andersherum. Wilhelmsthal steht am tiefsten Punkt, und der Park steigt ringsum an.
-Der Turm auf der Anhöhe ist eine echte alte Ruine. | nein | Der Warttum wurde von Anfang an als Ruine gebaut. Der Blick von dort oben ist aber echt.
-Für den Park zahlst du keinen Eintritt. | ja | Er ist das ganze Jahr offen und kostet nichts.
-Du darfst allein durch die Räume gehen. | nein | Hinein kommst du nur mit Führung. Sie beginnt immer zur halben Stunde.
-Vier Kinder kosten hier genauso viel wie eins. | ja | Unter 18 Jahren ist der Eintritt frei, egal wie viele mitkommen.
+:::uhr Wann kommst du an? | 10 | 15.5 | 11
+10.30, 11.30, 12.30, 13.30, 14.30 | Führung durchs Schloss | Sie dauert rund eine Stunde. Davor passt ein Gang durch den Park.
+15.30 | Letzte Führung | Nur von April bis Oktober. Im Winter ist um 14.30 Uhr Schluss.
 :::
 
 ## Was sieht man bei der Führung im Schloss?

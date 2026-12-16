@@ -12,25 +12,25 @@ weiter: edersee-atlantis, tierpark-sababurg, kassel-sehenswuerdigkeiten
 
 Rund um Kassel liegen Stauseen, Tierparks, Schlösser, Berge und alte Fachwerkstädte, alle an einem Tag zu schaffen. Hier siehst du sie nebeneinander: wie weit es ist, was es kostet und für wen es passt. Wo ein Ziel verlinkt ist, findest du auf einer eigenen Seite alle Einzelheiten.
 
-:::umkreis Wie weit willst du fahren? | Kassel | 50 | Minuten | Kostenlos, Mit Hund, Mit Kindern, Am Wasser, Bei Regen
-[Schloss Wilhelmsthal](/schloss-wilhelmsthal/) | 20 | 324 | Bei Regen, Mit Kindern | 14 Kilometer, 8 Euro, unter 18 frei | schloss-wilhelmsthal.jpg
-Hann. Münden | 25 | 42 | Kostenlos, Am Wasser | 25 Kilometer, Altstadt und Weserstein frei | hann-muenden-rathaus.jpg
-Fritzlar | 30 | 217 | Kostenlos | 30 Kilometer, Stadtbummel frei | fritzlar-dom.jpg
-[Dörnberg und Helfensteine](/doernberg/) | 30 | 298 | Kostenlos, Mit Hund, Mit Kindern | 21 Kilometer, Eintritt frei | doernberg-helfensteine.jpg
-Melsungen | 30 | 170 | Kostenlos, Am Wasser | 36 Kilometer, Altstadt frei | melsungen-markt.jpg
-Bergbaumuseum Borken | 35 | 207 | Mit Kindern, Bei Regen | 43 Kilometer, 4 Euro, unter 13 1,50 Euro |
-Tropenhaus Witzenhausen | 40 | 83 | Kostenlos, Bei Regen | 38 Kilometer, Eintritt frei, 14 bis 16 Uhr |
-[Tierpark Sababurg](/tierpark-sababurg/) | 40 | 7 | Mit Hund, Mit Kindern | 37 Kilometer, 12 Euro, Kinder 7,50 Euro | tierpark-sababurg-burgblick.jpg
-[Twistesee](/twistesee/) | 40 | 292 | Kostenlos, Am Wasser, Mit Kindern | 44 Kilometer, Strandbad frei | twistesee-herbst.jpg
-[Schloss Arolsen](/schloss-arolsen/) | 45 | 280 | Bei Regen, Mit Kindern | 46 Kilometer, nur mit Führung | schloss-arolsen-ehrenhof.jpg
-[Wildpark Knüll](/wildpark-knuell/) | 45 | 187 | Mit Kindern | 48 Kilometer, 8 Euro, Kinder 4 Euro | wildpark-knuell-wolf.jpg
-[Hoher Meißner](/hoher-meissner/) | 50 | 114 | Kostenlos, Mit Hund, Mit Kindern | 40 Kilometer, Eintritt frei | hoher-meissner-ausblick.jpg
-[Wildpark Edersee](/wildpark-edersee/) | 50 | 240 | Mit Kindern | 49 Kilometer, 9 Euro, Kinder 4,50 Euro | wildpark-edersee-uhu.jpg
-Bad Karlshafen | 50 | 355 | Am Wasser, Bei Regen | 47 Kilometer, Hafen frei, Therme ab 20 Euro | bad-karlshafen-hafen.jpg
-[Diemelsee](/diemelsee/) | 65 | 276 | Kostenlos, Mit Hund, Am Wasser, Mit Kindern | 70 Kilometer, nur Parken kostet | diemelsee-luftbild.jpg
-[Edersee-Atlantis](/edersee-atlantis/) | 70 | 250 | Kostenlos, Am Wasser | 70 Kilometer, Eintritt frei | edersee-asel-niedrigwasser.jpg
-[Skywalk Willingen](/skywalk-willingen/) | 75 | 268 | Mit Kindern | 81 Kilometer, 12 Euro, Kinder 9 Euro | skywalk-willingen.jpg
-[Sommerrodelbahn Willingen](/sommerrodelbahn-willingen/) | 80 | 261 | Mit Kindern, Bei Regen | 84 Kilometer, 4,50 Euro je Fahrt, Kinder 3,50 Euro | sommerrodelbahn-willingen.jpg
+:::umkreis Wie weit willst du fahren? | 30, 45, 60 | 45
+[Schloss Wilhelmsthal](/schloss-wilhelmsthal/) | 20 | 14 Kilometer, 8 Euro, unter 18 frei | schloss-wilhelmsthal.jpg
+Hann. Münden | 25 | 25 Kilometer, Altstadt und Weserstein frei | hann-muenden-rathaus.jpg
+Fritzlar | 30 | 30 Kilometer, Stadtbummel frei | fritzlar-dom.jpg
+[Dörnberg und Helfensteine](/doernberg/) | 30 | 21 Kilometer, Eintritt frei | doernberg-helfensteine.jpg
+Melsungen | 30 | 36 Kilometer, Altstadt frei | melsungen-markt.jpg
+Bergbaumuseum Borken | 35 | 43 Kilometer, 4 Euro, unter 13 1,50 Euro | =Kohle
+Tropenhaus Witzenhausen | 40 | 38 Kilometer, Eintritt frei, 14 bis 16 Uhr | =Tropen
+[Tierpark Sababurg](/tierpark-sababurg/) | 40 | 37 Kilometer, 12 Euro, Kinder 7,50 Euro | tierpark-sababurg-burgblick.jpg
+[Twistesee](/twistesee/) | 40 | 44 Kilometer, Strandbad frei | twistesee-herbst.jpg
+[Schloss Arolsen](/schloss-arolsen/) | 45 | 46 Kilometer, nur mit Führung | schloss-arolsen-ehrenhof.jpg
+[Wildpark Knüll](/wildpark-knuell/) | 45 | 48 Kilometer, 8 Euro, Kinder 4 Euro | wildpark-knuell-wolf.jpg
+[Hoher Meißner](/hoher-meissner/) | 50 | 40 Kilometer, Eintritt frei | hoher-meissner-ausblick.jpg
+[Wildpark Edersee](/wildpark-edersee/) | 50 | 49 Kilometer, 9 Euro, Kinder 4,50 Euro | wildpark-edersee-uhu.jpg
+Bad Karlshafen | 50 | 47 Kilometer, Hafen frei, Therme ab 20 Euro | bad-karlshafen-hafen.jpg
+[Diemelsee](/diemelsee/) | 65 | 70 Kilometer, nur Parken kostet | diemelsee-luftbild.jpg
+[Edersee-Atlantis](/edersee-atlantis/) | 70 | 70 Kilometer, Eintritt frei | edersee-asel-niedrigwasser.jpg
+[Skywalk Willingen](/skywalk-willingen/) | 75 | 81 Kilometer, 12 Euro, Kinder 9 Euro | skywalk-willingen.jpg
+[Sommerrodelbahn Willingen](/sommerrodelbahn-willingen/) | 80 | 84 Kilometer, 4,50 Euro je Fahrt, Kinder 3,50 Euro | sommerrodelbahn-willingen.jpg
 :::
 
 ## Alle Ausflugsziele im Vergleich

@@ -20,13 +20,6 @@ Fr bis So + Thermalbad | 19,50 Euro | 22 Euro | 24 Euro | 28 Euro
 Fr bis So + Mit Sauna | 24,50 Euro | 28 Euro | 30 Euro | 34 Euro
 :::
 
-:::hoehe Wie warm hättest du es gern? | warm | Grad | 37
-45 | Römisches Dampfbad | In der Saunawelt, neben acht Saunen.
-37 | Whirlpools | Heißes Wasser ohne Sole.
-31 | Becken drinnen und draußen | Reine Thermalsole, auch auf den Sprudelliegen.
-20 | Saunasee | Über 200 Quadratmeter zum Abkühlen nach der Sauna.
-:::
-
 ## Was erwartet dich in der Kurhessen-Therme?
 
 Die Thermalwelt hat rund 1.200 Quadratmeter Wasserfläche, innen und außen, mit 31 bis 37 Grad warmem Wasser. Außen- und Innenbecken sind mit reiner Thermalsole gefüllt und haben 31 Grad, genauso die Sprudelliegen. Wer es heißer mag, steigt in die Whirlpools mit 37 Grad, die ohne Sole auskommen. Die Außenrutsche ist seit dem 1. November 2026 in der Winterpause. Dienstags um 12 Uhr gibt es im Innenbecken kostenlos Aqua-Fitness.

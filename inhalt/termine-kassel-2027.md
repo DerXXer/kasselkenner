@@ -18,7 +18,7 @@ Die Museumsnacht macht im documenta-Jahr Pause, die nächste ist am 2. September
 Flic Flac | 2027-01-01..2027-01-10 | Das Festival der Artisten im Zirkuszelt.
 Dürer im Schloss | 2027-01-01..2027-01-17 | Die Ausstellung in Wilhelmshöhe läuft nur noch kurz.
 Frühjahrs-Ausstellung | 2027-02-27..2027-03-07 | Auf dem Messegelände.
-Wasserspiele | 2027-05-01..2027-10-03 | Mittwochs, sonntags und an Feiertagen ab 14.30 Uhr, 49 Mal im Jahr.
+Wasserspiele | 2027-05-01..2027-10-03 Mi So F | Mittwochs, sonntags und an Feiertagen ab 14.30 Uhr, 49 Mal im Jahr.
 Beleuchtete Wasserspiele | 2027-05-14..2027-05-15 | Nur an diesen zwei Abenden im Mai.
 documenta 16 | 2027-06-12..2027-09-19 | 100 Tage Kunst in der ganzen Stadt.
 Kulturzelt | 2027-06-18..2027-07-17 | Konzerte direkt am Ufer der Fulda.

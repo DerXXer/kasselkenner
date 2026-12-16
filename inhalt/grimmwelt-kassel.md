@@ -12,13 +12,13 @@ weiter: kassel-mit-kindern, kassel-bei-regen, orangerie-karlsaue
 
 Die Grimmwelt am Weinberg ist das Haus der Brüder Grimm in Kassel: Märchen, Sprache und viele Stationen zum Anfassen und Ausprobieren, und obendrauf eine Dachterrasse mit Blick über die Stadt. Ein guter Plan für Regentage und für Familien mit Kindern im Grundschulalter.
 
-:::karten Tipp einen Buchstaben an | buchstabe | Die 25 Bereiche heißen nach Buchstaben, aber nicht in der Reihenfolge des Alphabets. Du stöberst einfach los.
-Z | =ZETTEL | Z wie ZETTEL | Hier beginnt die Ausstellung, also ganz hinten im Alphabet.
-D | =HECKE | D wie DORNENHECKE | Der sprechende Spiegel, der Froschkönig, Zwerge, das Lebkuchenhaus und das Haus der Großmutter warten auf dich.
-I | =WALD | I wie IMMERGRÜN | Ein virtueller Märchenwald. Mit einem Stempel erweckst du Fantasiewesen zum Leben.
-Ä | =FREVEL | Ä wie ÄRSCHLEIN | Ein Schimpfworttrichter rund um das Deutsche Wörterbuch. Auch Erwachsene grinsen hier.
-W | =KRUMEN | W wie Weltreise | Eine Spur aus Brotkrumen führt Familien durch die Ausstellung.
-F | =PAUSE | F wie FALADA | So heißt das Restaurant im Haus. Hinein kommst du auch ohne Eintrittskarte.
+:::kacheln Sechs Buchstaben, sechs Geschichten | Die 25 Bereiche heißen nach Buchstaben, aber nicht in der Reihenfolge des Alphabets. Du stöberst einfach los.
+| grimmwelt-zettel.jpg | Z wie ZETTEL | Hier beginnt die Ausstellung, also ganz hinten im Alphabet.
+| =HECKE | D wie DORNENHECKE | Der sprechende Spiegel, der Froschkönig, Zwerge, das Lebkuchenhaus und das Haus der Großmutter warten auf dich.
+| =WALD | I wie IMMERGRÜN | Ein virtueller Märchenwald. Mit einem Stempel erweckst du Fantasiewesen zum Leben.
+| =FREVEL | Ä wie ÄRSCHLEIN | Ein Schimpfworttrichter rund um das Deutsche Wörterbuch. Auch Erwachsene grinsen hier.
+| =KRUMEN | W wie Weltreise | Eine Spur aus Brotkrumen führt Familien durch die Ausstellung.
+| =PAUSE | F wie FALADA | So heißt das Restaurant im Haus. Hinein kommst du auch ohne Eintrittskarte.
 :::
 
 ## Was ist die Grimmwelt und was zeigt sie?

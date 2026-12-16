@@ -14,13 +14,13 @@ Im Frühling wacht der Bergpark in Stufen auf: Ostern 2027 fällt auf den 28. M�
 
 :::offen Wann kommst du? | 2027-03-20 | 2027-05-31 | 2027-03-28 | Tag
 Bergpark Wilhelmshöhe | 2027-03-20..2027-05-31 | Immer offen, immer frei. An Ostern ist es am Hang herrlich still.
-Schloss Wilhelmshöhe | 2027-03-20..2027-05-31 | Dienstags bis sonntags und an Feiertagen von 10 bis 17 Uhr.
-Löwenburg | 2027-03-20..2027-05-31 | Bis Ende März freitags bis sonntags, ab April dienstags bis sonntags.
+Schloss Wilhelmshöhe | 2027-03-20..2027-05-31 Di-So F | Dienstags bis sonntags und an Feiertagen von 10 bis 17 Uhr.
+Löwenburg | 2027-03-20..2027-03-31 Fr-So F, 2027-04-01..2027-05-31 Di-So F | Bis Ende März freitags bis sonntags, ab April dienstags bis sonntags.
 Großes Gewächshaus | 2027-03-20..2027-03-31 | Palmen, Kamelien und Orchideen, danach ist Sommerpause.
 Herkules | 2027-04-01..2027-05-31 | Die Plattform am Oktogon öffnet am 1. April.
 Insel Siebenbergen | 2027-04-01..2027-05-31 | Täglich von 10 bis 18 Uhr. Ab Mai blühen die Rhododendren.
 Marmorbad | 2027-04-01..2027-05-31 | Neben der Orangerie in der Karlsaue.
-Wasserspiele | 2027-05-01..2027-05-31 | Mittwochs, sonntags und an Feiertagen ab 14.30 Uhr.
+Wasserspiele | 2027-05-01..2027-05-31 Mi So F | Mittwochs, sonntags und an Feiertagen ab 14.30 Uhr.
 Beleuchtete Wasserspiele | 2027-05-14..2027-05-15 | Nur an diesen beiden Abenden, mit Rahmenprogramm.
 :::
 

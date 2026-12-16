@@ -12,14 +12,6 @@ weiter: tierpark-sababurg, wildpark-edersee, kassel-mit-kindern
 
 Im Wildpark Knüll bei Homberg läufst du nicht an Zäunen entlang, sondern mitten zwischen den Tieren: Drei Wildarten bewegen sich im ganzen Park frei. Dazu kommen Braunbären und Wölfe, die sich ein großes Gehege teilen. Für Familien ist er der günstigste der drei großen Tierparks rund um Kassel.
 
-:::quiz Wie gut kennst du den Wildpark?
-Hirsche laufen hier ohne Zaun herum. | ja | Drei Wildarten bewegen sich im ganzen Park frei. Du gehst mitten zwischen ihnen durch.
-Bären und Wölfe teilen sich ein Gehege. | ja | Es ist groß genug für beide. Im Winter siehst du aber nur die Wölfe, die Bären halten Winterruhe.
-Du darfst den Tieren etwas mitbringen. | nein | Gefüttert wird nur mit dem Futter aus dem Park. Die Tüte kostet 2 Euro am Eingang.
-Ein zahmer Hirsch lässt sich gern streicheln. | nein | Tiere mit Geweih fütterst und streichelst du nie.
-An der Kasse brauchst du Bargeld. | ja | Karten werden nicht angenommen. Der nächste Geldautomat steht in Remsfeld.
-:::
-
 :::preis Was kostet es für euch? | Du zahlst bar.
 Erwachsene | 8 | 2
 Kinder von 3 bis 16 | 4 | 2

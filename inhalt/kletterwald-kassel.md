@@ -13,12 +13,12 @@ weiter: habichtswald-wandern, kassel-mit-kindern, herkules-kassel
 
 Hoch oben im Habichtswald, auf dem Hohen Gras, kletterst du von Baum zu Baum: über wackelige Brücken, Seile und Plattformen, bis zu 15 Meter über dem Waldboden. Der Kletterwald Kassel ist für Familien mit Kindern ab 4 Jahren genauso gemacht wie für Erwachsene, die es schwer mögen. Plane einen halben Tag ein und reserviere vorher, ohne Termin kommst du nicht hinein.
 
-:::hoehe Wie hoch traust du dich? | klettern | Meter | 5 | Schieb dich nach oben. Fünf Farben zeigen dir, wie schwer der Parcours ist.
-15 | Rot | Schwer, 7 bis 15 Meter hoch. Höher geht es hier nicht.
-11 | Blau | Mittelschwer, 5 bis 11 Meter hoch. Im Teamparcours klettert ihr zu zweit.
-10 | Schwarz | Sehr schwer, obwohl es nur 8 bis 10 Meter hoch ist.
-10 | Gelb | Leicht bis mittel, 4 bis 10 Meter hoch.
-9 | Grün | Leicht, 2 bis 9 Meter hoch. Hier fangen die Jüngsten an.
+:::stufen Wie hoch traust du dich? | Fünf Farben zeigen dir, wie schwer der Parcours ist. Grün ist der Anfang. | Meter
+Grün | #2F7A4B | 2 | 9 | Leicht. Hier fangen die Jüngsten an.
+Gelb | #E3B12C | 4 | 10 | Leicht bis mittel.
+Blau | #2B5F8C | 5 | 11 | Mittelschwer. Im Teamparcours klettert ihr zu zweit.
+Rot | #B3261E | 7 | 15 | Schwer. Höher geht es hier nicht.
+Schwarz | #1D1A18 | 8 | 10 | Sehr schwer, obwohl es nicht am höchsten ist.
 :::
 
 :::preis Was kostet es für euch? | Gurt, Helm und Handschuhe sind dabei. Wer nur zuschaut, zahlt nichts.

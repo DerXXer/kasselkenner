@@ -717,8 +717,8 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
 /* Auswahl: antippen, und Bild und Antwort wechseln */
 .g-wahl{margin-top:72px;display:flex;flex-direction:column}.g-wahl ul{order:1;margin-top:20px!important}.g-knoepfe{order:2}.g-wahl>h2{width:100%;max-width:1240px;margin-inline:auto;padding:0 var(--rand)}
 .g-knoepfe{display:none;flex-wrap:wrap;gap:8px;padding:20px var(--rand)}.lebt .g-knoepfe{display:flex}
-.g-knoepfe button{min-height:48px;padding:0 18px;border:2px solid var(--wein);border-radius:999px;background:#fff;color:var(--wein);font:700 17px/1.2 "Instrument Sans",sans-serif;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .15s,color .15s,transform .12s}
-.g-knoepfe button[aria-pressed=true]{background:var(--wein);color:#fff}.g-knoepfe button:active{transform:scale(.96)}.g-knoepfe button:focus-visible{outline:3px solid var(--sonne);outline-offset:3px}
+.g-knoepfe button{min-height:50px;padding:0 18px;border:1.5px solid var(--wein);border-radius:3px;background:#fff;color:var(--wein);font:700 17px/1.2 "Instrument Sans",sans-serif;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .15s,color .15s,transform .12s}
+.g-knoepfe button[aria-pressed=true]{background:var(--sonne);border-color:var(--sonne);color:#fff}.g-knoepfe button:active{transform:scale(.96)}.g-knoepfe button:focus-visible{outline:3px solid var(--sonne);outline-offset:3px}
 .g-wahl ul{list-style:none;margin:0;padding:0;display:grid}
 .g-wahl li{position:relative;margin:0;overflow:hidden;min-height:max(350px,46vh);min-height:max(350px,46svh);display:flex;align-items:flex-end;color:#fff;background:var(--nacht)}
 .g-wahl.lebt li{grid-area:1/1;visibility:hidden;clip-path:inset(0 0 0 100%);z-index:0}.g-wahl.lebt li.war{visibility:visible;clip-path:none;z-index:1}

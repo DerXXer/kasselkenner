@@ -12,7 +12,7 @@ weiter: zissel-kassel, documenta-2027, bergpark-wilhelmshoehe
 
 Die Orangerie ist das lang gestreckte Barockschloss am Rand der Karlsaue, eines weiten Parks an der Fulda direkt neben der Kasseler Innenstadt. Hier verbindest du einen Spaziergang unter alten Bäumen mit einem Abstecher unter den Sternenhimmel im Planetarium oder in das prachtvolle Marmorbad.
 
-:::regler Wann gehst du durch die Karlsaue?
+:::kacheln Wann gehst du durch die Karlsaue?
 Morgens | karlsaue-wasserachse.jpg | Der Park gehört dir | Er ist immer offen und kostet nichts. Von der Orangerie schaust du über die alten Achsen und Kanäle in die Weite.
 Mittags | teleskop-orangerie.jpg | Sterne am helllichten Tag | Im Planetarium leuchten bis zu 7.000 Sterne über dir, donnerstags bis sonntags. | [Zum Planetarium](/planetarium-kassel/)
 Nachmittags | siebenbergen-vorfruehling.jpg | Hinüber auf die Insel | Siebenbergen liegt am Südende des Parks. Von April bis Oktober kommst du für 8 Euro hinein.

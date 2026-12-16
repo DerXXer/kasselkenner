@@ -12,7 +12,7 @@ weiter: mit-bus-und-bahn-zum-bergpark, parken-bergpark-wilhelmshoehe, uebernacht
 
 Am ICE-Bahnhof Kassel-Wilhelmshöhe gibt es acht Parkplätze, vom Kurzzeitplatz vor der Tür bis zum Dauerparkplatz für über zwei Wochen. Welcher sich lohnt, hängt fast nur davon ab, wie lange dein Auto stehen bleibt: Für eine Stunde ist der Unterschied klein, für eine Woche sehr groß.
 
-:::dauer Wie lange bleibt dein Auto stehen? | Schieb den Regler, und der günstigste Platz rutscht nach oben.
+:::dauer Wie lange bleibt dein Auto stehen? | Der günstigste Platz steht oben.
  | 1 Stunde | 1 Tag | 3 Tage | 1 Woche | 16 Tage
 Graf-Bernadotte-Platz | ? | 5 | 10 | 15 | 20 | 102 Plätze, immer offen, rund 5 Minuten zum Bahnhof.
 Atrium | 1 | 20 | ? | ? | ? | 150 Plätze, überdacht, rund 2 Minuten. Nachts und an Feiertagen zu.

@@ -12,11 +12,11 @@ weiter: twistesee, skywalk-willingen, edersee-atlantis
 
 Der Diemelsee liegt schmal und gewunden zwischen bewaldeten Hängen, fast wie ein Fjord. Er ist kleiner und ruhiger als der Edersee, und die drei Strandbäder kosten keinen Eintritt. Für einen Sommertag mit Kindern oder Hund ist er eine gute Wahl.
 
-:::pfad Einmal um den ganzen See | weg | 12,7 Kilometer, etwa 3 Stunden, kaum Steigung. Auch mit Kinderwagen gut zu gehen.
-Heringhausen | Los geht es an der Tourist-Information, dort bekommst du eine Karte geschenkt. Am Strandbad wartet eine große Wasserrutsche. | diemelsee-heringhausen.jpg | Zuerst Richtung Seebrücke
-Seebrücke und Hohes Rad | Hier gibt es Beachvolleyball und einen Hundestrand. | | Immer am Wasser entlang
-Staumauer Helminghausen | Geh über die Krone und dann den Serpentinenweg hinunter. Von unten wirkt die Mauer am größten. Im Café Fährhaus machst du Pause. | diemelsee-staumauer.jpg | Noch rund 4 Kilometer
-Zurück in Heringhausen | Schuhe aus und ins Wasser. Im Hochsommer wird es bis zu 24 Grad warm.
+:::weg Einmal um den ganzen See | 12,7 Kilometer, etwa 3 Stunden, kaum Steigung. Auch mit Kinderwagen gut zu gehen.
+| Heringhausen | Los geht es an der Tourist-Information, dort bekommst du eine Karte geschenkt. Am Strandbad wartet eine große Wasserrutsche. | diemelsee-heringhausen.jpg | Zuerst Richtung Seebrücke
+| Seebrücke und Hohes Rad | Hier gibt es Beachvolleyball und einen Hundestrand. | diemelsee-seebruecke.jpg@85% 60% | Immer am Wasser entlang
+| Staumauer Helminghausen | Geh über die Krone und dann den Serpentinenweg hinunter. Von unten wirkt die Mauer am größten. Im Café Fährhaus machst du Pause. | diemelsee-staumauer.jpg | Noch rund 4 Kilometer
+| Zurück in Heringhausen | Schuhe aus und ins Wasser. Im Hochsommer wird es bis zu 24 Grad warm.
 :::
 
 :::tarif Wie lange parkst du? | Zahl mit Karte oder App, bevor du losfährst. Bargeld geht nicht.

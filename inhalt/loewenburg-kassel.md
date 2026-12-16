@@ -12,12 +12,9 @@ weiter: bergpark-wilhelmshoehe, schloss-wilhelmshoehe, herkules-kassel
 
 Die Löwenburg ist eine Ritterburg im [Bergpark Wilhelmshöhe](/bergpark-wilhelmshoehe/), die von Anfang an als romantische Ruine gebaut wurde. Von außen kannst du sie beim Spaziergang durch den Park bestaunen, hinein geht es nur mit Führung, also plan einen festen Termin ein.
 
-:::quiz Was stimmt über die Löwenburg?
-Die Löwenburg ist eine echte Ruine aus dem Mittelalter. | nein | Sie wurde von Anfang an als Ruine gebaut. Landgraf Wilhelm IX. wollte eine Burg, die schon am ersten Tag alt aussieht.
-Der Landgraf hat nie in seiner Burg gewohnt. | ja | Er ist trotzdem hier geblieben. Sein Grab liegt in einer Gruft unter der Burgkapelle.
-Du kannst einfach hineingehen und dich umsehen. | nein | Hinein geht es nur mit Führung, immer zur vollen Stunde. Reservier deinen Platz vorher online.
-Kinder zahlen nichts. | ja | Unter 18 Jahren ist der Eintritt frei. Nur auf den Bergfried kostet es 2 Euro extra.
-Im Winter ist die Burg zu. | nein | Von November bis März ist sie freitags bis sonntags von 10 bis 16 Uhr offen.
+:::uhr Wann kommst du an? | 9.5 | 16 | 10.5
+10.00, 11.00, 12.00, 13.00, 14.00, 15.00 | Führung durch die Burg | Sie dauert eine Stunde. Reservier deinen Platz vorher online.
+16.00 | Letzte Führung | Nur von April bis Oktober. Im Winter ist um 15 Uhr Schluss.
 :::
 
 ## Wann beginnen die Führungen in der Löwenburg?

@@ -12,7 +12,7 @@ weiter: wildpark-edersee, ausflugsziele-nordhessen, diemelsee
 
 Sinkt der Edersee, taucht eine versunkene Welt auf: eine steinerne Brücke, Grundmauern, alte Gräber. Es sind die Reste von drei Dörfern, die für den Stausee aufgegeben wurden. Ob sich der Weg gerade lohnt, hängt allein vom Wasserstand ab.
 
-:::hoehe Bei welchem Wasserstand ist was zu sehen? | wasser | m | pegel | Der Regler startet beim Wasserstand von heute. Zieh ihn nach links, und das alte Tal taucht auf.
+:::wasser Was liegt heute frei?
 235,10 | Aseler Brücke | Eine 60 Meter lange Steinbrücke mit 4 Bögen. Ist der Weg trocken, gehst du hinüber.
 232,00 | Dorfstelle Berich | Mauerreste auf einer schmalen Felsterrasse.
 231,75 | Friedhof Alt-Bringhausen | Alte Gräber unter Steinplatten und Mauerreste.

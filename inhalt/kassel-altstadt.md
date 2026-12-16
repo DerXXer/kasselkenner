@@ -12,13 +12,13 @@ weiter: kassel-sehenswuerdigkeiten, kassel-bei-regen, kassel-wochenende
 
 Eine geschlossene Fachwerk-Altstadt findest du in Kassel nicht mehr, sie ging 1943 im Bombenkrieg fast vollständig unter. Was an das alte Kassel erinnert, liegt aber nah beieinander: zwei mittelalterliche Türme, die große Kirche, eine wieder aufgebaute Klosterkirche mit den Resten des Klosters daneben und die Gassen um den Altmarkt. Die Wege dazwischen sind kurz, du kannst also an jeder Station so lange bleiben, wie du magst.
 
-:::pfad Zu Fuß durch 700 Jahre Kassel | weg | Rund 25 Minuten reine Gehzeit. Der Weg zeichnet sich mit, während du scrollst.
-Zwehrenturm, 1330 | Ein gotischer Torturm am Ende des Steinwegs, vom Friedrichsplatz nur ein paar Schritte. Schau nach der bemalten Sonnenuhr. | | 6 Minuten zu Fuß
-Druselturm, 1415 | Er verstärkte die Stadtmauer und war später Gefängnis. Hinein kam man nur durch ein rundes Loch. Am farbigen Pflaster siehst du, wo die Mauer stand. | druselturm.jpg | 3 Minuten zu Fuß
-Martinskirche, 1462 | Die größte Kirche der Stadt. Ihre beiden Türme sind 73 Meter hoch, drinnen steht ein 12 Meter hohes Grabmal. | | 5 Minuten zu Fuß
-Altmarkt | Im alten Marstall kaufst du in der Markthalle ein, donnerstags bis samstags. Hier bekommst du auch Ahle Wurscht. | | 3 Minuten zu Fuß
-Renthof und Brüderkirche | Reste eines Klosters mit einem Portal von 1617 und einem alten Brunnen. Heute ist hier ein Hotel mit Bar. | | 7 Minuten zu Fuß
-Unterneustadt, 1994 | Jenseits der Fulda. Der Stadtteil wurde 1943 fast völlig zerstört und nach dem alten Grundriss neu gebaut.
+:::weg Zu Fuß durch 700 Jahre Kassel | Rund 25 Minuten reine Gehzeit.
+1330 | Zwehrenturm | Ein gotischer Torturm am Ende des Steinwegs, vom Friedrichsplatz nur ein paar Schritte. Schau nach der bemalten Sonnenuhr. | zwehrenturm.jpg@50% 25% | 6 Minuten zu Fuß
+1415 | Druselturm | Er verstärkte die Stadtmauer und war später Gefängnis. Hinein kam man nur durch ein rundes Loch. Am farbigen Pflaster siehst du, wo die Mauer stand. | druselturm.jpg | 3 Minuten zu Fuß
+1462 | Martinskirche | Die größte Kirche der Stadt. Ihre beiden Türme sind 73 Meter hoch, drinnen steht ein 12 Meter hohes Grabmal. | martinskirche-seite.jpg@20% 50% | 5 Minuten zu Fuß
+| Altmarkt | Im alten Marstall kaufst du in der Markthalle ein, donnerstags bis samstags. Hier bekommst du auch Ahle Wurscht. | marstall-markthalle.jpg | 3 Minuten zu Fuß
+| Renthof und Brüderkirche | Reste eines Klosters mit einem Portal von 1617 und einem alten Brunnen. Heute ist hier ein Hotel mit Bar. | bruederkirche-kassel.jpg | 7 Minuten zu Fuß
+1994 | Unterneustadt | Jenseits der Fulda. Der Stadtteil wurde 1943 fast völlig zerstört und nach dem alten Grundriss neu gebaut. | karlshospital-fulda.jpg@70% 50%
 :::
 
 ## Warum hat Kassel kaum noch eine Altstadt?

@@ -7,18 +7,18 @@ bild: wasserspiele-kaskaden.jpg
 stand: 2026-12-01
 blick: Saison=1. Mai bis 3. Oktober | Tage=Mi, So und Feiertage | Start=14.30 Uhr am Herkules | Ende=gegen 16 Uhr, Große Fontäne | Eintritt=frei | Strecke=rund 2,3 km bergab
 weiter: beleuchtete-wasserspiele, herkules-kassel, loewenburg-kassel
-sprung: Ablauf=#mit-dem-wasser-den-berg-hinunter | Termine=#wann-gibt-es-wieder-wasserspiele-in-kassel | Anreise=#wie-komme-ich-ohne-auto-zu-den-wasserspielen | Parken=#was-kostet-das-parken-an-wasserspieltagen | Fragen=#haeufige-fragen
+sprung: Ablauf=#mit-dem-wasser-ins-tal | Termine=#wann-gibt-es-wieder-wasserspiele-in-kassel | Anreise=#wie-komme-ich-ohne-auto-zu-den-wasserspielen | Parken=#was-kostet-das-parken-an-wasserspieltagen | Fragen=#haeufige-fragen
 ---
 # Wasserspiele Kassel: wann, wo und wie sie ablaufen
 
 Bei den Wasserspielen rauscht Wasser aus dem Habichtswald ohne eine einzige Pumpe durch den [Bergpark Wilhelmshöhe](/bergpark-wilhelmshoehe/), vom Herkules über mehrere Stationen bis zur Großen Fontäne. Wer das ganze Schauspiel erleben will, wandert mit dem Wasser bergab. Wer es gemütlicher mag, wartet unten am Schloss auf das Finale.
 
-:::profil Mit dem Wasser den Berg hinunter | Zieh den Punkt ins Tal. Du gehst neben dem Wasser her, rund 2,3 Kilometer bis zum Schloss.
-5 | 14.30 Uhr | kaskaden-besucher.jpg@50% 70% | Oben am Herkules geht es los. Das Wasser läuft über die Kaskaden, und du läufst nebenher.
-34 | 15.05 Uhr | steinhoefer-wasserfall.jpg@60% 50% | Am Steinhöfer Wasserfall stürzt es zwischen den Bäumen über die Felsen.
-54 | 15.20 Uhr | teufelsbruecke.jpg@50% 40% | Unter der Teufelsbrücke rauscht es in die Tiefe. Ein guter Platz für dein Foto.
-70 | 15.30 Uhr | aquaedukt-wasserfall.jpg@22% 50% | Das Aquädukt sieht aus, als wäre es abgebrochen. Genau dort fällt das Wasser hinunter.
-93 | 15.45 Uhr | grosse-fontaene.jpg@56% 50% | Das Finale. Die Große Fontäne steigt rund 50 Meter hoch, nur durch das Gefälle.
+:::weg Mit dem Wasser ins Tal | Du gehst neben dem Wasser her, rund 2,3 Kilometer bergab bis zum Schloss.
+14.30 Uhr | Herkules | Das Wasser läuft über die Kaskaden, und du läufst nebenher. | kaskaden-besucher.jpg@50% 70% | 35 Minuten später
+15.05 Uhr | Steinhöfer Wasserfall | Es stürzt zwischen den Bäumen über die Felsen. | steinhoefer-wasserfall.jpg@60% 50% | 15 Minuten später
+15.20 Uhr | Teufelsbrücke | Unter der Brücke rauscht es in die Tiefe. Ein guter Platz für dein Foto. | teufelsbruecke.jpg@50% 40% | 10 Minuten später
+15.30 Uhr | Aquädukt | Es sieht aus, als wäre es abgebrochen. Genau dort fällt das Wasser hinunter. | aquaedukt-wasserfall.jpg@22% 50% | 15 Minuten später
+15.45 Uhr | Große Fontäne | Das Finale. Sie steigt rund 50 Meter hoch, nur durch das Gefälle. | grosse-fontaene.jpg@56% 50%
 :::
 
 :::wahl Wie willst du die Wasserspiele sehen?

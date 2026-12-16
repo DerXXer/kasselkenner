@@ -6,18 +6,18 @@ kurz: Zissel
 bild: drahtbruecke-nacht.jpg
 stand: 2026-12-01
 blick: Termin 2027=30. Juli bis 2. August | Ort=Auedamm und Karlswiese | Programm=steht noch nicht fest | Drachenboot-Cup=31. Juli 2027 | Anreise=Tram bis Friedrichsplatz | Veranstalter=Zissel in Kassel e.V.
-weiter: orangerie-karlsaue, weihnachtsmarkt-kassel, uebernachten-kassel
+weiter: kassel-mit-kindern, weihnachtsmarkt-kassel, uebernachten-kassel
 ---
 # Zissel Kassel: wann ist das Volks- und Wasserfest?
 
 Der Zissel ist Kassels Sommerfest am Fluss, traditionell am ersten Augustwochenende. Beleuchtete Boote auf der Fulda, Jahrmarkt, Weindorf und zum Schluss ein Feuerwerk über dem Wasser: Die ganze Stadt feiert direkt neben der Innenstadt, und du kommst bequem ohne Auto hin.
 
-:::pfad Einmal quer übers Fest | weg | Das Fest zieht sich am Fluss entlang. Scroll dich von der Brücke bis zum Wein.
-Drahtbrücke | Hier beginnt die Zisselmeile am Auedamm, mit Ständen und Musik. | fulda-spitzhacke.jpg | Am Fluss entlang
-Auf der Fulda | Festzug auf dem Wasser, Wasserski-Show und abends beleuchtete Boote. Beim Fackelschwimmen leuchtet der ganze Fluss. | | Weiter am Ufer
-Spitzhacke | Das Kunstwerk der documenta steht mitten im Festgelände. | spitzhacke-fulda.jpg@40% 50% | Hinüber in den Park
-Karlswiese | Nostalgischer Jahrmarkt mit Fahrgeschäften, gleich am Rand der Karlsaue. | | Ein paar Schritte
-Weindorf an der Orangerie | Such dir einen Platz. Zum Abschluss gehört das Feuerwerk.
+:::weg Einmal quer übers Fest | Das Fest zieht sich am Fluss entlang, von der Brücke bis zum Wein.
+| Drahtbrücke | Hier beginnt die Zisselmeile am Auedamm, mit Ständen und Musik. | fulda-spitzhacke.jpg | Am Fluss entlang
+| Auf der Fulda | Festzug auf dem Wasser, Wasserski-Show und abends beleuchtete Boote. Beim Fackelschwimmen leuchtet der ganze Fluss. |  | Weiter am Ufer
+| Spitzhacke | Das Kunstwerk der documenta steht mitten im Festgelände. | spitzhacke-fulda.jpg@40% 50% | Hinüber in den Park
+| Karlswiese | Nostalgischer Jahrmarkt mit Fahrgeschäften, gleich am Rand der Karlsaue. | orangerie-karlsaue.jpg | Ein paar Schritte | [Zur Karlsaue](/orangerie-karlsaue/)
+| Weindorf an der Orangerie | Such dir einen Platz. Zum Abschluss gehört das Feuerwerk. | orangerie-nacht.jpg
 :::
 
 ## Was passiert beim Zissel?
