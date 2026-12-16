@@ -7,7 +7,7 @@ bild: tierpark-sababurg-wisent.jpg
 bildlage: 30%
 stand: 2026-12-16
 blick: Eintritt=12 Euro, Kinder 7,50 Euro | Familie=31 Euro | Geöffnet=täglich, April bis September 8 bis 18 Uhr | Flugschau=März bis November, außer montags | Parken=kostenlos | Hunde=frei, an der Leine
-weiter: kassel-mit-kindern, kletterwald-kassel, kassel-mit-hund
+weiter: ausflugsziele-nordhessen, wildpark-edersee, kassel-mit-hund
 ---
 # Tierpark Sababurg: Wisente, Wölfe und Adler im Reinhardswald
 
