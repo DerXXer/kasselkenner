@@ -35,7 +35,7 @@ Die Zeiten sind Richtwerte aus den Tourenbeschreibungen.
 
 ## Welche Tour passt für Familien mit Kindern?
 
-Die Kleine Hohes-Gras-Runde ist mit 2,05 Kilometern die kürzeste Tour und als leicht eingestuft. Sie liegt am Hohen Gras, mit knapp 615 Metern der höchste Punkt im Naturpark Habichtswald. Rund 50 Höhenmeter gehst du am Waldrand entlang, mit ein paar steileren Stücken und Blick auf eine beweidete Waldwiese. Am Start warten ein Aussichtsturm, eine Waldgaststätte und ein Kletterwald, die Pause ist also gleich mit eingeplant.
+Die Kleine Hohes-Gras-Runde ist mit 2,05 Kilometern die kürzeste Tour und als leicht eingestuft. Sie liegt am Hohen Gras, mit knapp 615 Metern der höchste Punkt im Naturpark Habichtswald. Rund 50 Höhenmeter gehst du am Waldrand entlang, mit ein paar steileren Stücken und Blick auf eine beweidete Waldwiese. Am Start warten ein Aussichtsturm, eine Waldgaststätte und ein [Kletterwald](/kletterwald-kassel/), die Pause ist also gleich mit eingeplant.
 
 Wegzeichen ist eine gelbe 9 im gelben Kreis. Der Weg kreuzt ein Mountainbike-Gebiet mit Strecke und Trailpark, dort heißt es achtsam sein. Mit dem Bus fährst du ab Herkules über Essigberg zum Hohen Gras, von der Haltestelle sind es noch etwa 500 Meter bis zum Start. Nicht jede Fahrt des Bus 22 hält am Hohen Gras, schau also vorher in den Fahrplan.
 

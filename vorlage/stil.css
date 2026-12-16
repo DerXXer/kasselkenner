@@ -540,42 +540,7 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
   .tabelle.breit tr{border:0;border-top:1px solid var(--linie);padding:8px 0 10px;margin:0}
 }
 
-/* Bühne „Worauf hast du Lust?“ (17.12.2026): ein DOM, zwei Aufführungen */
-.momente{background:#140A0C;color:#fff;margin-top:72px;position:relative}
-.momente h2{margin:0;color:#fff;font:700 min(2.7vw,4.6vh,38px)/1.15 Archivo,sans-serif;letter-spacing:-.01em}
-.momente-liste{list-style:none;margin:0;padding:0}.momente .idee{margin:0}.momente .idee img{background-size:cover;background-position:center}
-.momente .idee a{color:#fff;text-decoration:none}
-.momente .idee b{display:block;font:900 60px/.94 Archivo,sans-serif;font-stretch:62%;text-transform:uppercase;letter-spacing:-.005em;text-wrap:balance}
-.momente .live{display:inline-block;margin:0;background:#fff;color:var(--wein);font:700 15px/1 "Instrument Sans",sans-serif;padding:8px 11px;border-radius:3px;white-space:nowrap}.momente .live.r0{color:#1E6B3A}.momente .live[hidden]{display:none}
-.momente-mehr{background:#140A0C;padding:22px 0 26px}.momente-mehr ul{list-style:none;margin-top:0;margin-bottom:0;display:flex;flex-wrap:wrap;gap:6px 28px}
-.momente-mehr a{display:inline-flex;align-items:center;min-height:44px;color:#fff;font-weight:600;font-size:17px;text-decoration:underline;text-decoration-color:rgba(255,255,255,.45);text-underline-offset:5px;text-decoration-thickness:1.5px}
-.momente-mehr a:hover{text-decoration-color:#fff}.momente-mehr+.tagesplan{margin-top:0}
-@media (max-width:899px){
- .momente{margin-top:44px}.momente h2{font:900 clamp(40px,11.6vw,64px)/.95 Archivo,sans-serif;font-stretch:62%;text-transform:uppercase;padding:38px 20px 22px}
- .momente .idee{position:sticky;top:60px;height:74vh;height:74svh;min-height:420px;max-height:720px;overflow:hidden;background:#140A0C}
- .momente .idee img{width:100%;height:100%;object-fit:cover;display:block}
- .momente .idee a{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:120px 20px 26px;background:linear-gradient(180deg,rgba(20,10,12,0) 38%,rgba(20,10,12,.86) 88%)}
- .momente .idee b{font-size:clamp(44px,13.4vw,84px)}.momente .dazu{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-top:12px;font-size:18px;line-height:1.4;max-width:32em}
-}
-@media (min-width:900px){
- .momente.lebt{height:calc(100vh + (var(--n) - 1)*42vh)}
- .momente-feld{position:sticky;top:0;height:100vh;min-height:520px;overflow:hidden;display:flex;flex-direction:column;justify-content:center;padding:84px max(32px,calc((100vw - 1216px)/2)) 24px}
- .momente h2{position:relative;z-index:3;margin-bottom:min(2.4vh,22px)}
- .momente .idee img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.07);transition:opacity .55s ease,transform 5s cubic-bezier(.16,.8,.3,1)}
- .momente .idee.an img{opacity:1;transform:none}
- .momente-feld:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(20,10,12,.86) 0%,rgba(20,10,12,.66) 40%,rgba(20,10,12,0) 76%)}
- .momente .idee a{position:relative;z-index:2;display:block;width:fit-content;max-width:none;padding:min(.7vh,6px) 0}
- .momente .idee b{white-space:nowrap}.momente .dazu>span:first-child{max-width:36em;text-wrap:balance}
- .momente .idee b{font-size:min(5.4vw,8.1vh,78px);color:rgba(255,255,255,.62);transition:color .2s}
- .momente .idee.an b{color:#fff}
- .momente .dazu{display:grid;grid-template-rows:0fr;opacity:0;visibility:hidden;font-size:19px;line-height:1.4;height:0;overflow:hidden;transition:opacity .35s}
- .momente .idee.an .dazu{display:flex;align-items:center;flex-wrap:wrap;gap:6px 16px;height:auto;opacity:1;visibility:visible;padding:8px 0 10px}
- .momente .idee a:focus-visible{outline:3px solid #FFE9A8;outline-offset:4px}
-}
-@media (min-width:900px) and (prefers-reduced-motion:reduce){.momente.lebt{height:auto}.momente .idee img{transition:none;transform:none}}
-@media (max-width:899px){.m-loewenburg-abendsonne img{object-position:24% 50%}.m-weihnachtsmarkt-kassel img{object-position:40% 0}.m-herkules-achse-daemmerung img{object-position:47% 50%}.m-orangerie-nacht img{object-position:66% 50%}.m-schloss-wilhelmshoehe-nacht img{object-position:40% 50%}}
-
-/* Knopf-Variante „Worauf hast du Lust?“ */
+/* „Worauf hast du Lust?“ mit Knöpfen */
 .wahl{padding-top:76px}.wahl h2{margin:0;font:900 clamp(44px,6.4vw,92px)/.94 Archivo,sans-serif;font-stretch:62%;text-transform:uppercase;letter-spacing:-.01em;text-wrap:balance}
 .wahl-knoepfe{display:none;flex-wrap:wrap;gap:10px;margin:26px 0 28px}.wahl.lebt .wahl-knoepfe{display:flex}.wahl.lebt .wahl-feld h3{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .wahl-knoepfe button{min-height:52px;padding:0 22px;border:2px solid var(--wein);border-radius:4px;background:#fff;color:var(--wein);font:700 18px/1 "Instrument Sans",sans-serif;cursor:pointer;transition:background .12s,color .12s,border-color .12s}
@@ -592,13 +557,13 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
 .wahl .live{background:#fff;color:var(--wein);font:700 14px/1 "Instrument Sans",sans-serif;padding:7px 10px;border-radius:3px;white-space:nowrap}.wahl .live[hidden]{display:none}.wahl .live.r0{color:#1E6B3A}
 .wahl .idee a:focus-visible{outline:3px solid var(--sonne);outline-offset:-3px}.wahl+.tagesplan{margin-top:0}
 @media (hover:hover){.wahl .idee a:hover img{transform:scale(1.045)}}
-@media (prefers-reduced-motion:no-preference){.wahl-feld:not([hidden]) .idee{animation:wahl-auf .32s cubic-bezier(.2,.7,.2,1)}@keyframes wahl-auf{from{opacity:0;transform:translateY(10px)}}}
+@media (prefers-reduced-motion:no-preference){.wahl.getippt .wahl-feld:not([hidden]) .idee{animation:wahl-auf .32s cubic-bezier(.2,.7,.2,1)}@keyframes wahl-auf{from{opacity:0;transform:translateY(10px)}}}
 @media (prefers-reduced-motion:reduce){.wahl .idee img{transition:none}}
 @media (max-width:760px){.wahl{padding-top:44px}.wahl-knoepfe{gap:8px;margin:18px 0 20px}.wahl-knoepfe button{min-height:46px;padding:0 14px;font-size:16px}
  .wahl-feld ul{grid-template-columns:1fr 1fr;grid-template-rows:min(46vh,350px) 170px 200px;gap:4px}.wahl .idee:first-child{grid-row:auto;grid-column:span 2}
  .wahl .txt{left:14px;right:12px;bottom:14px}.wahl .idee:first-child .txt{left:20px;bottom:18px}.wahl .idee:first-child b{font-size:clamp(42px,12.4vw,64px)}.wahl .idee b{font-size:25px}.wahl .idee:nth-child(n+3) b{font-size:23px}.wahl .idee:nth-child(2) img{object-position:50% 35%}
  .wahl .idee:nth-child(n+3) .dazu{display:none}.wahl .dazu{font-size:16px}.wahl .live{font-size:13px;padding:6px 8px}}
-.wahl .m-weihnachtsmarkt-kassel img{object-position:40% 0}.wahl .m-kassel-steig-markierung-herkules img{object-position:0 50%}.wahl .m-herkules-achse-daemmerung img{object-position:50% 30%}
+.wahl .m-weihnachtsmarkt-kassel img{object-position:40% 0}.wahl .m-kassel-steig-markierung-herkules img{object-position:0 50%}.wahl .m-herkules-achse-daemmerung img{object-position:50% 30%}.wahl .m-rotkaeppchen img{object-position:50% 12%}.wahl .m-riesenrad-daemmerung img{object-position:50% 62%}
 
 /* ===== Guides als Erlebnis (Entwurf 16.12.2026): Handy zuerst, ab 900 px die Laptop-Fassung ===== */
 .guide{--kopf:61px;--leiste:58px;--rand:20px;--nacht:#140A0C}
@@ -628,12 +593,13 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
 .g-sprung a[aria-current]{color:var(--wein);box-shadow:inset 0 4px 0 var(--sonne)}
 .g-sprung a:focus-visible{outline:3px solid var(--sonne);outline-offset:-3px}
 .guide [id]{scroll-margin-top:calc(var(--kopf) + 20px)}
-/* Einstieg: Fakten auf dem Zettel, dann der Erzählsatz */
+/* Einstieg: Fakten groß auf Weinrot, dann der Erzählsatz (Stil der Startseite, Aaron 16.12.2026: keine Zettel, keine Polaroids) */
 .g-start{position:relative;z-index:2;padding-bottom:12px}
-.g-fakten{margin-top:-36px;padding:24px 22px 18px}
-.g-fakten dl{margin:0}.g-fakten dl div{display:grid;grid-template-columns:minmax(96px,34%) minmax(0,1fr);gap:12px;padding:7px 0;border-top:1px solid rgba(29,26,24,.16)}
-.g-fakten dl div:first-child{border-top:0}
-.g-fakten dt{font:500 15px/1.45 "Instrument Sans",sans-serif;color:#5b4a1c;hyphens:auto}.g-fakten dd{margin:0;font:700 17px/1.35 "Instrument Sans",sans-serif}
+.g-fakten{background:var(--wein);color:#fff;padding:14px 0 20px}
+.g-fakten dl{margin:0 auto;width:100%;max-width:1240px;padding-inline:var(--rand)}
+.g-fakten dl div{padding:14px 0 12px;border-top:1px solid rgba(255,255,255,.22)}.g-fakten dl div:first-child{border-top:0}
+.g-fakten dt{font:600 15px/1.3 "Instrument Sans",sans-serif;color:#EBD5DA}
+.g-fakten dd{margin:4px 0 0;font:900 clamp(25px,7.2vw,32px)/1.02 Archivo,sans-serif;font-stretch:62%;text-transform:uppercase;text-wrap:balance}.g-fakten a{color:inherit}
 .g-einstieg{padding-top:36px}
 .g-einstieg .lede{font:400 clamp(21px,5.7vw,30px)/1.45 Lora,Georgia,serif;margin:0;color:var(--text);text-wrap:pretty}
 .g-einstieg .autor{margin-top:24px}
@@ -643,10 +609,10 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
 .g-lauf{padding-top:18px}.g-lauf>:last-child{margin-bottom:0}.g-lauf>h3:first-child{margin-top:8px}
 .g-foto{margin:22px calc(-1*var(--rand)) 0;overflow:hidden}
 .g-foto img{width:100%;aspect-ratio:4/5;max-height:78vh;object-fit:cover}
-.g-foto figcaption{font:600 23px/1.1 Caveat,cursive;color:var(--wein);padding:10px var(--rand) 0}
+.g-foto figcaption{font:500 15px/1.4 "Instrument Sans",sans-serif;color:var(--leise);padding:10px var(--rand) 0}
 .guide table{font-size:17px}.guide th{background:none;color:var(--leise);font:600 14px/1.3 "Instrument Sans",sans-serif;text-transform:none;letter-spacing:0;padding:0 12px 8px 0;border-bottom:2px solid var(--wein)}
 .guide td,.guide tr:nth-child(even) td{background:none;padding:14px 14px 14px 0;line-height:1.45}.guide tbody td:first-child{font-weight:700;color:var(--wein)}
-.guide .hinweis{margin:32px 4px}
+.guide .hinweis{margin:32px 0;max-width:none;padding:22px 22px 24px;background:var(--grund);color:var(--text);box-shadow:none;transform:none;font:400 18px/1.5 "Instrument Sans",sans-serif}.guide .hinweis:before{display:none}.guide .hinweis .marke{display:block;margin:0 0 8px;font:800 20px/1.2 Archivo,sans-serif;letter-spacing:0;text-transform:none;color:var(--wein)}
 .g-klapp{border-bottom:1px solid var(--linie)}.g-klapp:first-of-type{border-top:1px solid var(--linie)}
 .g-klapp summary,.g-mehr>summary{cursor:pointer;list-style:none;position:relative;padding:17px 40px 17px 0}
 .g-klapp summary::-webkit-details-marker,.g-mehr>summary::-webkit-details-marker,.quellen summary::-webkit-details-marker{display:none}
@@ -754,13 +720,13 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
  .g-sprung div{max-width:1240px;margin:0 auto;padding:0 var(--rand);justify-content:flex-start;gap:34px}
  .g-sprung a{flex:none;padding:0;font-size:16px}.g-sprung a:hover{color:var(--sonne)}.g-sprung a[aria-current]{box-shadow:inset 0 -4px 0 var(--sonne)}
  .guide [id]{scroll-margin-top:calc(var(--kopf) + var(--leiste) + 24px)}
- .g-start{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:72px;align-items:start;padding-top:64px}
- .g-fakten{order:2;margin-top:-14px;padding:30px 30px 24px;transform:rotate(1.2deg)}.g-einstieg{padding-top:0}
+ .g-start{padding-top:72px}.g-einstieg .lede{max-width:30em}
+ .g-fakten{padding:34px 0 36px}.g-fakten dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 40px}.g-fakten dl div{padding:0;border:0}.g-fakten dd{font-size:30px}.g-einstieg{padding-top:0}
  .g-teil{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px;padding-top:104px;align-items:start}
  .g-teil>.g-lauf:first-child{grid-column:2}
  .g-kopf{position:sticky;top:calc(var(--kopf) + var(--leiste) + 32px)}.guide h2{font-size:clamp(34px,3.5vw,48px)}
  .g-lauf{padding-top:4px}
- .g-foto{margin:26px 0 0 min(0px,calc((1240px - 100vw)/2 - var(--rand)))}.g-foto img{aspect-ratio:auto;height:min(52vh,460px)}.g-foto figcaption{padding-inline:max(0px,calc((100vw - 1240px)/2 + var(--rand))) 0;font-size:25px}
+ .g-foto{margin:26px 0 0 min(0px,calc((1240px - 100vw)/2 - var(--rand)))}.g-foto img{aspect-ratio:auto;height:min(52vh,460px)}.g-foto figcaption{padding-inline:max(0px,calc((100vw - 1240px)/2 + var(--rand))) 0}
  .g-klapp:first-of-type{border-top:0}.g-klapp{border:0}.g-klapp summary{pointer-events:none;padding:0 0 10px}.g-klapp summary:after{display:none}.g-klapp+.g-klapp{margin-top:34px}.g-klapp summary h3{font-size:24px}
  .g-stufen{padding-top:88px;padding-bottom:88px}.g-stufen li{min-height:0;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center;padding:min(4.5vh,40px) 0}.g-stufen time{font-size:min(13vw,24vh,190px)}.g-stufen li p{font-size:24px;margin:0}
  .g-eigen{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);align-items:center;margin-top:120px}.g-eigen>img{height:100%;max-height:560px;aspect-ratio:auto;min-height:420px}.g-eigen .k{padding:48px 56px;max-width:600px}
