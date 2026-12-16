@@ -699,7 +699,9 @@ def seite(meta, inhalt_html, faq, toc, alle):
         lang = " lang" if len(re.sub("<.*?>", "", h1_text)) > 34 else ""
         groesse = ' style="font-size:clamp(36px,5.4vw,68px)"' if lang else ""
         if bild:
-            held = f"""<section class="held">{titelbild_tag(bild, tiefe, ' fetchpriority="high"')}
+            lage = re.fullmatch(r"\d{1,3}%", meta.get("bildlage", "").strip())  # waagerechter Ausschnitt am Handy, z. B. 95%
+            stil = f' style="object-position:{lage[0]} 50%"' if lage else ""
+            held = f"""<section class="held">{titelbild_tag(bild, tiefe, ' fetchpriority="high"' + stil)}
 <div class="text"><div class="breite"><div class="krumen"><a href="{tiefe or './'}">Start</a> / {html.escape(meta.get("kurz", ""))}</div><h1 class="gross"{groesse}>{h1_text}</h1></div></div>
 </section>"""
         else:

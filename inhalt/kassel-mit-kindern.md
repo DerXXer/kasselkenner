@@ -58,7 +58,9 @@ Unter 18 Jahren ist der Eintritt frei. Im Landesmuseum am Brüder-Grimm-Platz ge
 
 ## Gibt es in Kassel einen Kletterwald?
 
-Ja, der Kletterwald Kassel liegt am Hohen Gras im Habichtswald. Die Saison 2026 lief vom 4. April bis 1. November, für 2027 hat der Betreiber noch nichts angekündigt. Geöffnet ist in der Saison an Wochenenden, Feiertagen und Brückentagen, in den hessischen Schulferien täglich. Du musst vorher anmelden, ein Besuch dauert 2,5 Stunden inklusive Einweisung. Klettern dürfen Kinder ab 4 Jahren und 1 Meter Größe, für 4- bis 5-Jährige kostet es 19 Euro. Die Zeiten für 2027 stehen später auf der Seite des Kletterwalds.
+Ja, der [Kletterwald Kassel](/kletterwald-kassel/) liegt am Hohen Gras im Habichtswald. Die Saison 2026 lief vom 4. April bis 1. November, für 2027 hat der Betreiber noch nichts angekündigt. Geöffnet ist in der Saison an Wochenenden, Feiertagen und Brückentagen, in den hessischen Schulferien täglich. Du musst vorher anmelden, ein Besuch dauert 2,5 Stunden inklusive Einweisung. Klettern dürfen Kinder ab 4 Jahren und 1 Meter Größe, für 4- bis 5-Jährige kostet es 19 Euro. Die Zeiten für 2027 stehen später auf der Seite des Kletterwalds.
+
+Mit dem Auto lohnt sich auch der [Tierpark Sababurg](/tierpark-sababurg/) im Reinhardswald, rund 40 Minuten ab der Innenstadt.
 
 ## Häufige Fragen
 
