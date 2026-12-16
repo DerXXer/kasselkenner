@@ -3,7 +3,9 @@ titel: Weihnachtsmarkt Kassel 2026: Termine, Zeiten, Anreise
 beschreibung: Märchenweihnachtsmarkt Kassel 2026: vom 23. November bis 30. Dezember, täglich 11 bis 20 Uhr. Standorte, Highlights, Tram, Parken und Anreise.
 slug: weihnachtsmarkt-kassel
 kurz: Weihnachtsmarkt
-bild: weihnachtsmarkt-kassel.jpg
+bild: maerchen-karussell-detail.jpg
+bildlage: 47% 50%
+sprung: Erleben=#die-highlights-auf-dem-weihnachtsmarkt | Plätze=#wo-ist-der-weihnachtsmarkt-in-kassel | Anreise=#wie-komme-ich-mit-tram-und-bus-zum-weihnachtsmarkt | Parken=#wo-parke-ich-am-weihnachtsmarkt | Fragen=#haeufige-fragen
 stand: 2026-12-15
 blick: Termin 2026=23. November bis 30. Dezember | Geöffnet=täglich 11 bis 20 Uhr | Gastronomie=bis 22 Uhr | Geschlossen=24. bis 26. Dezember | Ort=Königsplatz und Friedrichsplatz
 weiter: kassel-sehenswuerdigkeiten, grimmwelt-kassel, bergpark-wilhelmshoehe
@@ -11,6 +13,16 @@ weiter: kassel-sehenswuerdigkeiten, grimmwelt-kassel, bergpark-wilhelmshoehe
 # Weihnachtsmarkt Kassel 2026: wann, wo und wie du hinkommst
 
 Der Märchenweihnachtsmarkt zieht sich über mehrere Plätze der Kasseler Innenstadt und steht jedes Jahr unter einem Märchen der Brüder Grimm. Am schönsten ist er, wenn es dunkel wird: Lichter, Glühwein, ein Lagerfeuer im Märchenwald, und du bummelst von Platz zu Platz. Am einfachsten kommst du mit Tram und Bus hin.
+
+:::momente Die Highlights auf dem Weihnachtsmarkt
+weihnachtsmarkt-kassel.jpg@42% 0 | Von Platz zu Platz bummeln | Fünf Bereiche zwischen Königsplatz und Friedrichsplatz, alle zu Fuß. Am schönsten, wenn die Lichter an sind. | [Was steht wo?](#wo-ist-der-weihnachtsmarkt-in-kassel)
+=17 Uhr | Den Weihnachtsmann fliegen sehen | Er fliegt täglich bis zum 23. Dezember über Opern- und Friedrichsplatz. Für Kinder der Moment des Abends. | [So läuft der Abend](#ein-abend-auf-dem-markt)
+friedrichsplatz-winterabend.jpg@30% 50% | Am Friedrichsplatz ins Riesenrad steigen | Von oben schaust du über den ganzen Markt. Unten im Märchenwald brennt ein Lagerfeuer.
+=70 Meter | Die Märchenrutsche hinuntersausen | Sogar noch etwas länger ist die Rutsche in der Treppenstraße, zwischen den Plätzen.
+flicflac-friedrichsplatz.jpg@45% 50% | Ins Zirkuszelt schlüpfen | Das schwarz-gelbe Zelt von FlicFlac steht am Friedrichsplatz.
+=22 Meter | Unter der Märchenpyramide stehen | So hoch ragt sie am Königsplatz auf.
+=Sieben auf einen Streich! | Beim Puppentheater mitfiebern | Freitags auf dem Opernplatz mit „Das tapfere Schneiderlein“.
+:::
 
 ## Das Märchen 2026
 
@@ -32,17 +44,14 @@ Welcher Stand auf welchem Platz steht, kann sich von Jahr zu Jahr ändern. Frag 
 
 Zwischen den Plätzen gehst du zu Fuß. Die Treppenstraße mit der Märchenrutsche verbindet die Bereiche.
 
-## Was sind die Highlights des Märchenweihnachtsmarkts?
+Verzehrgutscheine zu 4 Euro gibt es in der Tourist Information in der Wilhelmsstraße 23 und online im KasselShop.
 
-- **Fliegender Weihnachtsmann:** täglich vom 23. November bis 23. Dezember. Um 17 Uhr fliegt er über Opern- und Friedrichsplatz, um 18 Uhr seilt er sich vom City Point zum Königsplatz ab. Für Kinder der Moment des Abends.
-- **Märchenpyramide:** 22 Meter hoch, am Königsplatz.
-- **Märchenrutsche:** über 70 Meter lang, in der Treppenstraße.
-- **Puppentheater:** freitags auf dem Opernplatz mit „Das tapfere Schneiderlein“.
-- **Märchenwald:** am Friedrichsplatz, mit Lagerfeuer.
-
-![Märchenkarussell](maerchen-karussell-detail.jpg)
-
-Prüf die Zeiten kurz vor deinem Besuch. Verzehrgutscheine zu 4 Euro gibt es in der Tourist Information in der Wilhelmsstraße 23 und online im KasselShop.
+:::abend Ein Abend auf dem Markt | friedrichsplatz-tram-nacht.jpg@30% 50%
+17 Uhr | Der Weihnachtsmann fliegt über Opernplatz und Friedrichsplatz.
+18 Uhr | Er seilt sich vom City Point zum Königsplatz ab. Beides täglich vom 23. November bis 23. Dezember, schau kurz vor deinem Besuch noch einmal ins Programm.
+20 Uhr | Die Stände schließen. An den Gastronomieständen geht es weiter.
+22 Uhr | Auch die Gastronomie macht zu. Deine Bahn fährt an Markttagen teils eine Umleitung, [hier steht wie](#wie-komme-ich-mit-tram-und-bus-zum-weihnachtsmarkt).
+:::
 
 ## Praktisches: Anreise und Parken
 

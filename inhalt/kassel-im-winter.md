@@ -6,13 +6,28 @@ kurz: Im Winter
 bild: karlsaue-winter-schnee.jpg
 stand: 2026-11-20
 blick: Bergpark=ganzjährig, Eintritt frei | Gewächshaus=1. November bis 31. März | Weihnachtsmarkt=23. November bis 30. Dezember | Therme=täglich 9 bis 22 Uhr | Herkules-Monument=im Winter geschlossen
-weiter: weihnachtsmarkt-kassel, kurhessen-therme, kassel-bei-regen
+weiter: weihnachtsmarkt-kassel, bergpark-wilhelmshoehe, kassel-bei-regen
+sprung: Erleben=#was-du-im-winter-alles-machen-kannst | Bergpark=#was-kannst-du-im-winter-im-bergpark-machen | Therme=#wo-waermst-du-dich-nach-einem-kalten-tag-auf | Geschlossen=#was-ist-in-kassel-im-winter-geschlossen | Fragen=#haeufige-fragen
 ---
 # Kassel im Winter: was offen ist und sich lohnt
 
 Im Winter wird Kassel ruhiger, und genau das hat seinen Reiz. Der Bergpark bleibt offen, im Großen Gewächshaus stehen Kamelien und Orchideen im Warmen, in der Innenstadt leuchtet der Märchenweihnachtsmarkt, und nach einem kalten Spaziergang wärmst du dich in der Thermalsole auf.
 
-## Was kannst du im Winter im Bergpark machen?
+:::momente Was du im Winter alles machen kannst
+teufelsbruecke-eis.jpg@50% 50% | Eis an der Teufelsbrücke suchen | Im Februar 2012 war der Wasserfall im Bergpark komplett gefroren. So sieht das nach langem Frost aus.
+gewaechshaus-kamelien.jpg | Zwischen Kamelien auftauen | Das Große Gewächshaus öffnet nur in der kalten Jahreszeit, bis 31. März. | [Zeiten und Eintritt](#warum-lohnt-sich-das-grosse-gewaechshaus-im-winter)
+kurhessen-therme-aussen.jpg | Im Dampf der Therme sitzen | Außenbecken mit 31 Grad und Thermalsole, täglich von 9 bis 22 Uhr. | [Zur Kurhessen-Therme](/kurhessen-therme/)
+weihnachtsmarkt-kassel.jpg@42% 0 | Durch die Lichter bummeln | Der Märchenweihnachtsmarkt läuft bis 30. Dezember, vom 24. bis 26. Dezember ist Pause. | [Zum Weihnachtsmarkt](/weihnachtsmarkt-kassel/)
+laserscape-ueber-kassel.jpg@50% 36% | Samstags dem Laser folgen | Die Laserscape leuchtet jeden Samstag nach Einbruch der Dunkelheit über der Stadt.
+habichtswald-winter.jpg | Durch den Winterwald laufen | Hinter dem Herkules beginnt der Habichtswald. | [Vier Touren](/habichtswald-wandern/)
+sichelbachbecken-wintersonne.jpg | Wintersonne im Bergpark einfangen | Der Park ist das ganze Jahr offen und kostet keinen Eintritt. | [Was im Park offen ist](#was-kannst-du-im-winter-im-bergpark-machen)
+:::
+
+## Zeiten, Preise und Tipps
+
+![Schloss Wilhelmshöhe bei Nacht](schloss-wilhelmshoehe-nacht.jpg)
+
+### Was kannst du im Winter im Bergpark machen?
 
 Der Bergpark Wilhelmshöhe ist das ganze Jahr geöffnet, die Wege kosten nichts. Im Winter gehören sie vor allem Spaziergängern.
 
@@ -20,33 +35,31 @@ Das Herkules-Monument selbst ist in den Wintermonaten geschlossen, geöffnet ist
 
 Unten im Park bleibt Schloss Wilhelmshöhe dienstags bis sonntags von 10 bis 17 Uhr geöffnet. Die Löwenburg kannst du von November bis März freitags bis sonntags und an Feiertagen von 10 bis 16 Uhr besichtigen, mit Führung zur vollen Stunde. Mehr zum Park unter [Bergpark Wilhelmshöhe](/bergpark-wilhelmshoehe/).
 
-## Warum lohnt sich das Große Gewächshaus im Winter?
-
-![Kamelien im Großen Gewächshaus](gewaechshaus-kamelien.jpg)
+### Warum lohnt sich das Große Gewächshaus im Winter?
 
 Das Große Gewächshaus im Bergpark öffnet nur in der kalten Jahreszeit, vom 1. November bis 31. März. Draußen ist es grau, drinnen siehst du Orchideen, Kamelien, Palmen und Bananen. Kurfürst Wilhelm II. ließ es ab 1822 bauen, als eine der frühesten Konstruktionen aus Glas und Stahl in Europa.
 
 Geöffnet ist dienstags bis sonntags und an Feiertagen von 10 bis 17 Uhr, letzter Einlass um 16.30 Uhr. Der Eintritt läuft über das Tagesticket Wilhelmshöhe: bis 17. Januar 2027 wegen der Ausstellung „DÜRER“ im Schloss 12 Euro, ermäßigt 9 Euro, danach 8 Euro, ermäßigt 5 Euro. Unter 18 Jahren ist er frei. Mit demselben Ticket kommst du am selben Tag auch ins Schloss Wilhelmshöhe und in die Löwenburg.
 
-## Wann ist der Weihnachtsmarkt in Kassel?
+### Wann ist der Weihnachtsmarkt in Kassel?
 
 Der Märchenweihnachtsmarkt läuft 2026 vom 23. November bis 30. Dezember, täglich von 11 bis 20 Uhr, die Gastronomie bis 22 Uhr. Vom 24. bis 26. Dezember ist er geschlossen. Das Märchen des Jahres ist „Das tapfere Schneiderlein“.
 
 Die Stände ziehen sich durch die Innenstadt vom Königsplatz bis zum Friedrichsplatz, dort drehen sich das Riesenrad und der Märchenwald. Bis zum 23. Dezember soll jeden Tag um 17 Uhr der Weihnachtsmann über Opernplatz und Friedrichsplatz fliegen, ein Blick aufs Programm vor Ort schadet nicht. Alles zu Ständen, Tram und Parken steht unter [Weihnachtsmarkt Kassel](/weihnachtsmarkt-kassel/).
 
-## Wo wärmst du dich nach einem kalten Tag auf?
+### Wo wärmst du dich nach einem kalten Tag auf?
 
 In der Kurhessen-Therme in Bad Wilhelmshöhe, direkt am Rand des Bergparks. Das Außenbecken und das Innenbecken haben je 31 Grad mit reiner Thermalsole, die Hot Whirlpools 37 Grad. Im Dampf über dem Außenbecken liegt der Winter plötzlich ganz weit weg.
 
 Zur Saunawelt gehören acht Saunen, ein Römisches Dampfbad und ein Saunasee mit rund 20 Grad. Die Wasserrutsche draußen ist seit dem 1. November 2026 wegen der Wintersaison geschlossen. Über die Feiertage gelten eigene Zeiten: Am 24. Dezember bleibt die Therme zu, am 31. Dezember ist sie von 9 bis 16 Uhr und am 1. Januar von 12 bis 22 Uhr geöffnet. Preise und Tipps stehen unter [Kurhessen Therme](/kurhessen-therme/).
 
-## Was machst du an einem nassen Wintertag?
+### Was machst du an einem nassen Wintertag?
 
 Im Planetarium in der Orangerie schaust du in einen künstlichen Sternenhimmel, Vorführungen gibt es donnerstags bis sonntags und an Feiertagen zwischen 10 und 17 Uhr. Erwachsene zahlen 8 Euro, unter 18 Jahren 2 Euro, Kinder unter drei Jahren dürfen nicht in den Saal. Am 24., 25. und 31. Dezember ist geschlossen.
 
 Hört der Regen kurz auf, lohnt das Dach der Grimmwelt am Weinberg: Es ist das ganze Jahr geöffnet, die Terrasse oben ist öffentlich zugänglich. Weitere Ideen für drinnen findest du unter [Kassel bei Regen](/kassel-bei-regen/).
 
-## Was ist in Kassel im Winter geschlossen?
+### Was ist in Kassel im Winter geschlossen?
 
 | Ort | Wann geöffnet |
 |---|---|

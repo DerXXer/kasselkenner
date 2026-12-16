@@ -11,7 +11,7 @@ from pathlib import Path
 
 WURZEL = Path(__file__).resolve().parent.parent
 NACHWEISE = WURZEL / "bilder" / "nachweise.md"
-UA = {"User-Agent": "kasselkenner.de Bildnachweis (kontakt@kasselkenner.de)"}
+UA = {"User-Agent": "Bildnachweis/1.0 (static site build)"}
 ERLAUBT = re.compile(r"^(cc0|pd|public domain|cc by(-sa)? [\d.]+( [a-z]{2})?)$", re.I)
 
 

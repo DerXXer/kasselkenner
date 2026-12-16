@@ -10,7 +10,7 @@ from pathlib import Path
 
 WURZEL = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(WURZEL / "werkzeuge"))
-from bauen import kopf_lesen  # noqa: E402
+from bauen import block_bilder, kopf_lesen  # noqa: E402
 
 EIGENE_TEXTE = [Path.home() / "Claude/Projects/Vermietung/seo" / n for n in
                 ("texte-lodgify.md", "seiten/bergpark-gaesteguide.md", "seiten/documenta-2027.md",
@@ -55,7 +55,7 @@ def pruefe(datei):
     if meta.get("bild") and not (WURZEL / "bilder" / meta["bild"]).exists():
         fehler.append(f"Bild fehlt: {meta['bild']}")
     nachweise = (WURZEL / "bilder" / "nachweise.md").read_text()
-    for b in re.findall(r"^!\[[^\]]*\]\(([^)\s]+)\)", rumpf, re.M):
+    for b in re.findall(r"^!\[[^\]]*\]\(([^)\s]+)\)", rumpf, re.M) + sorted(block_bilder(rumpf)):
         if not (WURZEL / "bilder" / b).exists():
             fehler.append(f"Bild im Text fehlt: {b}")
         elif f"| {b} |" not in nachweise:
@@ -64,7 +64,7 @@ def pruefe(datei):
     # Titelbild einer Weiterlesen-Karte; über die ganze Website ein Bild auf höchstens zwei Seiten.
     def bilder_von(text):
         m, r = kopf_lesen(text)
-        return ([m["bild"]] if m.get("bild") else []) + re.findall(r"^!\[[^\]]*\]\(([^)\s]+)\)", r, re.M)
+        return ([m["bild"]] if m.get("bild") else []) + re.findall(r"^!\[[^\]]*\]\(([^)\s]+)\)", r, re.M) + sorted(block_bilder(r))
     gezeigt = bilder_von(datei.read_text())
     for ziel in [x.strip() for x in meta.get("weiter", "").split(",") if x.strip()]:
         k = WURZEL / "inhalt" / f"{ziel}.md"
@@ -129,7 +129,7 @@ def pruefe(datei):
             fehler.append(f"interner Begriff im Text: '{w}'")
     # Zahlen gegen Faktenspeicher (ohne Quellenabschnitt und Kopf)
     text = rumpf.split("## Quellen")[0] + "\n" + meta.get("blick", "")
-    text = re.sub(r"\]\([^)]+\)", "]", text)
+    text = re.sub(r"\]\([^)]+\)|(?<=\.jpg)@[^|\n]*", "]", text)
     speicher = zahlen_im_speicher()
     unbekannt = sorted({z for z in re.findall(r"\d+(?:[.,:]\d+)*", text.replace(" ", " "))
                         if z not in speicher and not re.fullmatch(r"20(2[6-9]|3\d)|[1-9]", z)})

@@ -197,11 +197,182 @@ def monatskalender(reihen):
     return f'<div class="kalender-monate" role="group" aria-label="{html.escape(reihen[0][1])}">{"".join(karten)}</div>{legende}'
 
 
+# Guides als Erlebnis (Entwurf 16.12.2026): Handy zuerst. Bausteine „:::momente“ (Wischgeschichte, am Laptop Fotopaneele)
+# und „:::abend“ (Uhrzeiten vor stehendem Nachtfoto). Bildangabe „datei.jpg@35% 50%“ setzt den Ausschnitt,
+# „=17 Uhr“ statt eines Bildes macht eine Plakatkachel.
+BLOCK_BILD = re.compile(r"^(?:([\w.-]+\.jpg)(?:@[^|]*)?\s*\||:::abend [^|]+\|\s*([\w.-]+\.jpg))", re.M)
+GROSS = set()  # Bilder, die randlos stehen und auch in 1920 Pixeln gebraucht werden
+
+
+def block_bilder(rumpf):
+    return {a or b for a, b in BLOCK_BILD.findall(rumpf)}
+
+
+def foto(bild, tiefe, sizes, attr=' loading="lazy" decoding="async"'):
+    datei, _, lage = bild.partition("@")
+    s, (b, h) = Path(datei).stem, BILDMASSE.get(datei, (1200, 800))
+    stil = f' style="object-position:{lage.strip()}"' if lage else ""
+    gross = f", {tiefe}bilder/{s}-1920.webp 1920w" if datei in GROSS else ""
+    return (f'<img src="{tiefe}bilder/{s}.webp" srcset="{tiefe}bilder/{s}-600.webp 600w, {tiefe}bilder/{s}.webp 1200w{gross}" '
+            f'sizes="{sizes}" alt="{html.escape(BILDNACHWEIS.get(datei, {}).get("alt", ""))}" width="{b}" height="{h}"{stil}{attr}>')
+
+
+def laengstes(text):
+    return max(len(w) for w in re.split(r"[\s-]+", re.sub("<.*?>", "", html.unescape(text))) if w)
+
+
+def momente_block(kopf, block):
+    farben, kacheln = ["wein", "gelb", "orange"], []
+    plakate = 0
+    for nr, zelle in enumerate(block):
+        bild, titel, satz, link = (zelle + ["", "", ""])[:4]
+        if bild.startswith("="):
+            wort = bild[1:].strip()
+            art, grund = f"plakat {farben[plakate % 3]}", f'<p class="wort{" kurz" if len(wort) < 13 else ""}" style="--l:{laengstes(wort)};--g:{len(wort)}">{inline(wort)}</p>'
+            plakate += 1
+        else:
+            art, grund = "bild", foto(bild, "../", "(max-width:899px) 120vw, 66vw")
+        kacheln.append(f'<li class="{art}{" an" if nr == 0 else ""}">{grund}<span class="hoch" aria-hidden="true">{inline(titel)}</span>'
+                       f'<div class="txt"><h3 style="--l:{laengstes(titel)}">{inline(titel)}</h3><p>{inline(satz)}</p>{f"<p class=ziel>{inline(link)}</p>" if link else ""}</div></li>')
+    return (f'<section class="g-voll g-momente" aria-labelledby="{anker(kopf[0])}"><div class="g-mkopf"><h2 id="{anker(kopf[0])}" style="--l:{laengstes(kopf[0])}">{inline(kopf[0])}</h2>'
+            f'<div class="g-pfeile"><button type="button" aria-label="Zurück">←</button><button type="button" aria-label="Weiter">→</button></div></div>'
+            f'<div class="g-segmente" aria-hidden="true">{"<i></i>" * len(block)}</div><ul tabindex="0">{"".join(kacheln)}</ul></section>')
+
+
+def abend_block(kopf, block):
+    stufen = "".join(f"<li><time>{inline(z[0])}</time><p>{inline(z[1])}</p></li>" for z in block)
+    return (f'<section class="g-voll g-abend" aria-labelledby="{anker(kopf[0])}"><div class="g-himmel">{foto(kopf[1], "../", "(max-width:899px) 160vw, 100vw")}</div>'
+            f'<div class="g-stufen"><h2 id="{anker(kopf[0])}" style="--l:{laengstes(kopf[0])}">{inline(kopf[0])}</h2><ol>{stufen}</ol></div></section>')
+
+
+SPRUNG = [("Zeiten", r"\bwann\b|öffnungszeit|geöffnet|uhrzeit|termin"), ("Preise", r"preis|koste|eintritt|ticket"),
+          ("Anreise", r"komme? ich|kommst du|anreise|\bbus\b|\btram\b|hinkomm"), ("Parken", r"\bpark(e|en|platz|plätze|haus|häuser|st)\b")]
+
+
+def sprungleiste(meta, rest, fakten):
+    """Leiste mit den Dingen, die am Handy schnell gebraucht werden; Ziele aus den Überschriften oder aus „sprung“ im Kopf."""
+    if meta.get("sprung"):
+        ziele = blick_lesen(meta["sprung"])
+    else:
+        ueber = [(a, html.unescape(re.sub("<.*?>", "", x))) for a, x in re.findall(r'<h[23] id="(.*?)">(.*?)</h[23]>', rest)]
+        ziele, weg = [], set()
+        for name, muster in SPRUNG:
+            z = next((a for a, x in ueber if a not in weg and re.search(muster, x.lower())), None)
+            if z:
+                weg.add(z)
+                ziele.append((name, "#" + z))
+        if 'id="haeufige-fragen"' in rest:
+            ziele.append(("Fragen", "#haeufige-fragen"))
+        if fakten:
+            ziele.insert(0, ("Überblick", "#blick"))
+    if len(ziele) < 2:
+        return ""
+    return ('<nav class="g-sprung" aria-label="Auf dieser Seite"><div>' +
+            "".join(f'<a href="{html.escape(z)}">{html.escape(n)}</a>' for n, z in ziele) + "</div></nav>")
+
+
+def klappen(rumpf):
+    """Ab zwei Zwischenfragen wird ein Abschnitt am Handy zur Liste zum Aufklappen (am Laptop öffnet guides.js alles)."""
+    if len(re.findall(r"(?m)^<h3 ", rumpf)) < 2:
+        return rumpf
+    frei = re.findall(r'(?m)^<aside class="eigen-zeile".*</aside>$', rumpf)
+    for x in frei:
+        rumpf = rumpf.replace(x, "")
+    erst, *teile = re.split(r"(?m)^(?=<h3 )", rumpf)
+    aus = [erst] + frei
+    for x in teile:
+        h3, _, text = x.partition("</h3>")
+        aus.append(f'<details class="g-klapp"><summary>{h3}</h3></summary><div>{text}</div></details>')
+    return "\n".join(aus)
+
+
+def guide_teile(rest):
+    """Zerlegt den Text an den Zwischenüberschriften in Abschnitte: links Überschrift und Foto, rechts der Text."""
+    aus = []
+    for nr, stueck in enumerate(re.split(r'(?m)^(<section class="g-voll.*</section>)$', rest)):
+        if nr % 2:
+            aus.append(stueck)
+            continue
+        for teil in re.split(r"(?m)^(?=<h2 )", stueck):
+            if not teil.strip():
+                continue
+            h2 = re.match(r'<h2 id="(.*?)">.*?</h2>', teil)
+            lauf, ende = teil[h2.end():] if h2 else teil, ""
+            bild = re.search(r'<figure class="g-foto">.*?</figure>', lauf)
+            if bild:
+                lauf = lauf.replace(bild.group(0), "", 1)
+            k = re.search(r'<[a-z]+ class="kalender-abo"', lauf)
+            if k:
+                lauf, ende = lauf[:k.start()], lauf[k.start():]
+            if h2 and h2.group(1) == "haeufige-fragen":
+                fragen = re.findall(r'(?m)^<details class="faq">.*</details>$', lauf)
+                if len(fragen) > 6:
+                    lauf = "\n".join(fragen[:5]) + (f'<details class="g-mehr"><summary>Noch {len(fragen) - 5} Fragen</summary>' +
+                                                    "\n".join(fragen[5:]) + "</details>")
+            else:
+                lauf = klappen(lauf)
+            kopf = f'<div class="g-kopf">{h2.group(0) if h2 else ""}{bild.group(0) if bild else ""}</div>' if h2 or bild else ""
+            aus.append(f'<section class="g-teil{" mit-bild" if bild else ""}">{kopf}<div class="g-lauf">{lauf}{ende}</div></section>')
+    return "\n".join(aus)
+
+
+def guide_seite(meta, h1_text, lede, rest, alle, tiefe, stand):
+    slug, bild = meta["slug"], meta.get("bild")
+    quellen = re.search(r'<details class="quellen".*?</details>', rest, re.S)
+    if quellen:
+        rest = rest.replace(quellen.group(0), "")
+    werbung = meta.get("eigenwerbung", "ja") == "ja"
+    if werbung and slug not in OHNE_ZEILE:
+        rest = zeile_einfuegen(rest, slug, tiefe)
+    vorn, _, hinten = h1_text.partition(": ")
+    h1 = f'<h1 style="--l:{laengstes(vorn)}"><span class="g1">{vorn}{"<span class=nur-lesen>:</span>" if hinten else ""}</span>' + \
+        (f' <span class="g2">{hinten[0].upper() + hinten[1:]}</span>' if hinten else "") + "</h1>"
+    blick = blick_lesen(meta.get("blick"))
+    jetzt = next((o for o, _, s, _ in HEUTE if s == slug and o not in ("natur", "landes", "gewaechs")), None)
+    kern = ""
+    if blick:
+        k, v = blick[0]
+        kern = f'<p class="kern">{inline(v) if k.startswith(("Termin", "Zeitraum")) else html.escape(k) + ": " + inline(v)}</p>'
+    marken = (f'<p data-jetzt="{jetzt}" hidden></p>' if jetzt else "") + \
+        (f'<p class="jetzt" data-noch="{EVENTS[slug][1]}" hidden></p>' if slug in EVENTS else "")
+    lage = f'@{meta["bildlage"]}' if meta.get("bildlage") else ""
+    held = f"""<section class="g-titel{'' if bild else ' ohne-bild'}">{foto(bild + lage, tiefe, '(max-width:760px) 180vw, 100vw', ' fetchpriority="high"') if bild else ''}
+<div class="g-text"><div class="krumen"><a href="{tiefe}">Start</a> / {html.escape(meta.get("kurz", ""))}</div>{h1}<div class="marken">{kern}{marken}</div></div>
+</section>"""
+    fakten = ('<div class="zettel g-fakten" id="blick"><b class="marke">Auf einen Blick</b><dl>' +
+              "".join(f"<div><dt>{html.escape(k)}</dt><dd>{inline(v)}</dd></div>" for k, v in blick) + "</dl></div>") if blick else ""
+    autor = (f'<div class="autor"><img class="kreis" src="{tiefe}aaron-160.webp" alt="" width="42" height="42"><div><a href="{tiefe}ueber-uns/"><strong>Aaron Schiele</strong></a><br>'
+             f'geprüft am <time datetime="{stand}">{date.fromisoformat(stand).strftime("%d.%m.%Y")}</time></div></div>')
+    kacheln = ""
+    for s in [x.strip() for x in meta.get("weiter", "").split(",")]:
+        m = alle.get(s)
+        if m and m.get("bild"):
+            kacheln += (f'<li><a href="{tiefe}{s}/">{foto(m["bild"], tiefe, "(max-width:899px) 110vw, 50vw")}'
+                        f'<b style="--l:{laengstes(m.get("kurz") or m["titel"])}">{html.escape(m.get("kurz") or m["titel"].split(":")[0])}</b></a></li>')
+    weiter = f'<section class="g-weiter"><h2>Weiterlesen</h2><ul>{kacheln}</ul></section>' if kacheln else ""
+    return f"""{held}
+{sprungleiste(meta, rest, fakten)}
+<main id="inhalt">
+<section class="g-start">{fakten}<div class="g-einstieg">{f'<p class="lede">{lede}</p>' if lede else ''}{autor}</div></section>
+{guide_teile(rest)}
+{guide_werbung(slug, tiefe) if werbung else ''}
+{weiter}
+{f'<div class="g-quellen">{quellen.group(0)}</div>' if quellen else ''}
+</main>"""
+
+
+def guide_werbung(slug, tiefe):
+    _, titel, satz, tipp, _, _, seite_, bild, unterschrift = empfehlung(slug)
+    href, rel = eigen_link(slug, tiefe, "kasten")
+    return (f'<aside class="g-eigen" aria-label="In eigener Sache">{foto(bild, tiefe, "(max-width:899px) 110vw, 60vw")}<div class="k"><p class="etikett">In eigener Sache</p>'
+            f'<h2>{titel}</h2><p>{satz}</p><p>{tipp}</p><a class="pille" href="{href}"{rel}>{"Wohnung ansehen" if seite_ else "Wohnungen ansehen"}</a></div></aside>')
+
+
 def markdown(rumpf):
     """Gibt (html, faq-liste, inhaltsverzeichnis) zurück."""
     aus, faq, toc = [], [], []
     zeilen = rumpf.splitlines()
-    i, in_faq, bilder_im_text = 0, False, 0
+    i, in_faq = 0, False
     while i < len(zeilen):
         z = zeilen[i]
         if not z.strip():
@@ -229,6 +400,19 @@ def markdown(rumpf):
             else:
                 aus.append(f'<h{ebene} id="{anker(text)}">{inline(text)}</h{ebene}>')
             i += 1
+            continue
+        m = re.match(r":::(momente|abend) (.+)", z)
+        if m:
+            block = []
+            i += 1
+            while i < len(zeilen) and zeilen[i].strip() != ":::":
+                if zeilen[i].strip():
+                    block.append([c.strip() for c in zeilen[i].split("|")])
+                i += 1
+            i += 1
+            kopfzeile = [c.strip() for c in m.group(2).split("|")]
+            toc.append((anker(kopfzeile[0]), kopfzeile[0]))
+            aus.append((momente_block if m.group(1) == "momente" else abend_block)(kopfzeile, block))
             continue
         if z.startswith("|"):
             reihen = []
@@ -259,22 +443,9 @@ def markdown(rumpf):
             aus.append(f"<{tag}>" + "".join(f"<li>{inline(p)}</li>" for p in punkte) + f"</{tag}>")
             continue
         m = re.match(r"!\[([^\]]*)\]\(([^)\s]+)\)\s*$", z)
-        if m:  # Polaroid im Text, abwechselnd rechts und links (Aaron, 15.10.2026)
+        if m:  # Foto zum Abschnitt: am Handy randlos, am Laptop neben dem Text
             unterschrift, datei = m.group(1), m.group(2)
-            stem, alt = Path(datei).stem, BILDNACHWEIS.get(datei, {}).get("alt", "")
-            # Wie viel Text folgt bis zur nächsten Sperre (## , Tabelle, Hinweis)? Danach richtet sich die Größe,
-            # damit neben dem Bild kein leerer Platz bleibt (Aaron, 15.10.2026)
-            folgt, j = 0, i + 1
-            while j < len(zeilen) and not re.match(r"(## |\||> |!\[)", zeilen[j]):
-                folgt += len(re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", zeilen[j])); j += 1
-            if folgt < 260:
-                seite_ = "mitte"
-            else:
-                seite_ = ("rechts" if bilder_im_text % 2 == 0 else "links") + (" klein" if folgt < 480 else "")
-                bilder_im_text += 1
-            aus.append(f'<figure class="polaroid im-text {seite_}"><img src="../bilder/{stem}-600.webp" '
-                       f'srcset="../bilder/{stem}-600.webp 600w, ../bilder/{stem}.webp 1200w" sizes="(max-width:760px) 80vw, 420px" '
-                       f'alt="{html.escape(alt)}" width="1200" height="900" loading="lazy"><figcaption>{html.escape(unterschrift)}</figcaption></figure>')
+            aus.append(f'<figure class="g-foto">{foto(datei, "../", "(max-width:899px) 110vw, 480px")}<figcaption>{html.escape(unterschrift)}</figcaption></figure>')
             i += 1
             continue
         if z.startswith("> "):
@@ -611,7 +782,7 @@ def quellen_block(rumpf):
     stand = f'<span class="q-stand">abgerufen am {max(daten, key=lambda d: d.split(".")[::-1])}</span>' if daten else ""
     zeilen = "".join(f'<li><b>{html.escape(w)}</b> ' + " · ".join(f'<a href="{html.escape(u)}" rel="noopener">{html.escape(x)}</a>' for x, u in l) + "</li>"
                      for w, l in gruppen.items())
-    kasten = f'<section class="quellen" id="quellen"><h2 class="q-titel">Quellen {stand}</h2><ul>{zeilen}</ul></section>'
+    kasten = f'<details class="quellen" id="quellen"><summary>Quellen {stand}</summary><ul>{zeilen}</ul></details>'
     return rumpf[:m.start()] + rumpf[m.end():], kasten
 
 def seite(meta, inhalt_html, faq, toc, alle):
@@ -696,49 +867,7 @@ def seite(meta, inhalt_html, faq, toc, alle):
         koerper = f"""<section class="held ohne-bild schlicht"><div class="text"><div class="breite"><h1 class="gross" style="font-size:clamp(38px,6vw,64px)">{h1_text}</h1></div></div></section>
 <main id="inhalt" class="breite" style="max-width:820px;padding-top:36px">{'<p>' + lede + '</p>' if lede else ''}{rest}</main>"""
     else:
-        lang = " lang" if len(re.sub("<.*?>", "", h1_text)) > 34 else ""
-        groesse = ' style="font-size:clamp(36px,5.4vw,68px)"' if lang else ""
-        if bild:
-            held = f"""<section class="held">{titelbild_tag(bild, tiefe, ' fetchpriority="high"')}
-<div class="text"><div class="breite"><div class="krumen"><a href="{tiefe or './'}">Start</a> / {html.escape(meta.get("kurz", ""))}</div><h1 class="gross"{groesse}>{h1_text}</h1></div></div>
-</section>"""
-        else:
-            held = f'<section class="held ohne-bild"><div class="text"><div class="breite"><h1 class="gross"{groesse}>{h1_text}</h1></div></div></section>'
-        blick = blick_lesen(meta.get("blick"))
-        jetzt = next((o for o, _, s, _ in HEUTE if s == slug and o not in ("natur", "landes", "gewaechs")), None)
-        blick_html = ('<div class="blick"><b class="marke">Auf einen Blick</b>' + (f'<p data-jetzt="{jetzt}" hidden></p>' if jetzt else "") + '<dl>' +
-                      "".join(f"<dt>{html.escape(k)}</dt><dd>{inline(v)}</dd>" for k, v in blick) + "</dl></div>") if blick else ""
-        # Gelber Zettel = Zusammenfassung ohne Zahlen, weiße Karte = harte Fakten (Aaron, 09.10.2026)
-        # Im Quelltext stehen die harten Fakten vor dem Zettel (KIs und Suchmaschinen lesen sie zuerst),
-        # angezeigt wird per CSS-Reihenfolge weiter der Zettel links bzw. oben (Aaron, 09.10.2026)
-        anpinnen = f"""<section class="anpinnen"><div class="breite">
-{blick_html}<div class="zettel"><b class="marke">Kurz gesagt</b><p>{lede}</p></div>
-</div></section>""" if lede else ""
-        autor = f"""<div class="autor"><img class="kreis" src="{tiefe}aaron-160.webp" alt="Aaron Schiele" width="42" height="42"><div><a href="{tiefe}ueber-uns/"><strong>Aaron Schiele</strong></a><br>geprüft am <time datetime="{stand}">{date.fromisoformat(stand).strftime("%d.%m.%Y")}</time></div></div>"""
-        werbung_an = meta.get("eigenwerbung", "ja") == "ja"
-        if werbung_an and slug not in OHNE_ZEILE:
-            rest = zeile_einfuegen(rest, slug, tiefe)
-        offen = ""  # Kennzeichnung über die Karte „In eigener Sache“ (Aaron, 09.10.2026: nicht auf jeder Seite)
-        verzeichnis = ""
-        if len(toc) >= 4:
-            verzeichnis = '<nav class="toc" aria-label="Auf dieser Seite"><p class="dach">Auf dieser Seite</p><ol>' + \
-                "".join(f'<li><a href="#{a}">{html.escape(t)}</a></li>' for a, t in toc) + "</ol></nav>"
-        weiter = ""
-        if meta.get("weiter"):
-            k = karten([x.strip() for x in meta["weiter"].split(",")], alle, tiefe)
-            if k:
-                weiter = f'<section class="weiter"><h2>Weiterlesen</h2>{k}</section>'
-        koerper = f"""{held}
-{anpinnen}
-<div class="breite raster">
-<main id="inhalt">
-{autor}
-{offen}
-{rest}
-{weiter}
-</main>
-<div class="seite">{verzeichnis}{eigenwerbung(slug, tiefe) if werbung_an else ""}</div>
-</div>"""
+        koerper = guide_seite(meta, h1_text, lede, rest, alle, tiefe, stand)
     ld = "\n".join(f'<script type="application/ld+json">{json.dumps(s, ensure_ascii=False)}</script>' for s in schema)
     teil_bild = bild or EIGEN_BILD
     b, h_ = BILDMASSE.get(teil_bild, (1200, 675))
@@ -770,7 +899,7 @@ def seite(meta, inhalt_html, faq, toc, alle):
 <link rel="stylesheet" href="{tiefe}stil.css?v={STIL_VERSION}">
 {ld}
 </head>
-<body>
+<body{' class="guide"' if art_seite == "artikel" and slug != "index" else ""}>
 {kopf}
 {koerper}
 {fuss}
@@ -994,7 +1123,7 @@ def bilder_kopieren(benutzt):
             continue
         # WebP in zwei Breiten: 1200 für große Bildschirme, 600 für Handy und Polaroids (SEO-Prüfung 09.10.2026)
         # Zielgröße statt fester Qualität: 1200er höchstens ca. 110 KB, 600er ca. 40 KB
-        gross = ((1920, "-1920", 240),) if q.name in {b[2] for m in MOMENTE for b in m[4]} else ()
+        gross = ((1920, "-1920", 240),) if q.name in {b[2] for m in MOMENTE for b in m[4]} | GROSS else ()
         for breite, endung, ziel_kb in ((1200, "", 110), (600, "-600", 40)) + gross:
             webp = ziel / (Path(name).stem + endung + ".webp")
             if not webp.exists() or webp.stat().st_mtime < q.stat().st_mtime:
@@ -1047,6 +1176,11 @@ def main():
     alle = {s: m for s, (m, _) in seiten.items()}
     benutzt = {m["bild"] for m in alle.values() if m.get("bild")} | {EIGEN_BILD} | {r[2] for r in START_BILD} | {b[2] for m in MOMENTE for b in m[4]} | {i[4] for w in WAHL for i in w[1]} | {st[4] for tg in (TAG_WINTER, TAG_WASSER) for st in tg[2]} | {w[1] for w in WOHNUNG.values()} | {u[0] for u in UEBERSICHT_FOTO.values()} | \
         {b for _, r in seiten.values() for b in re.findall(r"^!\[[^\]]*\]\(([^)\s]+)\)", r, re.M)}
+    for m_, r_ in seiten.values():
+        GROSS.update(block_bilder(r_))
+        if m_.get("bild") and m_.get("art", "artikel") == "artikel":
+            GROSS.add(m_["bild"])
+    benutzt |= GROSS
     bilder_kopieren(benutzt)  # vorab, damit Bildmaße für og:image und JSON-LD bekannt sind
     for slug, (meta, rumpf) in seiten.items():
         rumpf = zaehler_zeilen(rumpf)
@@ -1071,6 +1205,8 @@ def main():
             text = text.replace("</body>", MENUE_JS + "\n</body>", 1)
         if "data-jetzt=" in text:
             text = text.replace("</body>", f"<script>window.KK_WASSER={wasser_js()};{(WURZEL / 'vorlage' / 'heute.js').read_text()}</script>\n</body>", 1)
+        if 'class="guide"' in text:
+            text = text.replace("</body>", f"<script>{(WURZEL / 'vorlage' / 'guides.js').read_text()}</script>\n</body>", 1)
         if 'class="strecke"' in text:
             text = text.replace("</body>", STRECKE_JS + "\n</body>", 1)
         if ZAEHLER and slug != "404":

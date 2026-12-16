@@ -3,7 +3,9 @@ titel: documenta 2027 Kassel: Tickets 29 Euro, Termine, Anreise
 beschreibung: documenta 16 in Kassel: 12. Juni bis 19. September 2027, täglich 10 bis 20 Uhr. Ticketpreise, Bus und Bahn, Welcome Center und Anreise im Überblick.
 slug: documenta-2027
 kurz: documenta 2027
-bild: fridericianum-friedrichsplatz.jpg
+bild: fridericianum-sommernacht.jpg
+bildlage: 50% 50%
+sprung: Erleben=#was-du-von-der-documenta-schon-heute-siehst | Tickets=#was-kosten-tickets-fuer-die-documenta-2027 | Anreise=#wie-komme-ich-mit-dem-ice-zur-documenta | Parken=#wo-parke-ich-zur-documenta | Fragen=#haeufige-fragen
 stand: 2026-12-01
 blick: Zeitraum=12. Juni bis 19. September 2027 | Geöffnet=täglich 10 bis 20 Uhr | Tagesticket=29 Euro, ermäßigt 19 Euro | Kinder=bis zwölf Jahre frei | Start=Welcome Center Friedrichsplatz | Anreise=ICE bis Kassel-Wilhelmshöhe
 weiter: documenta-uebernachten, termine-kassel-2027, uebernachten-kassel
@@ -11,6 +13,15 @@ weiter: documenta-uebernachten, termine-kassel-2027, uebernachten-kassel
 # documenta 2027 in Kassel: was du jetzt schon wissen kannst
 
 Alle fünf Jahre wird Kassel für einen Sommer zur Bühne der Gegenwartskunst: Die documenta 16, kurz D16, verteilt sich über die ganze Stadt, und zwischen den Ausstellungsorten bist du mit Tram, Rad oder zu Fuß unterwegs. Der Vorverkauf läuft schon. Wer mehrere Tage bleiben oder von weiter her anreisen will, sucht sich jetzt am besten das passende Ticket und die [Unterkunft zur documenta](/documenta-uebernachten/) aus.
+
+:::momente Was du von der documenta schon heute siehst
+himmelsstuermer-wolken.jpg@62% 50% | Dem Himmelsstürmer nachschauen | Er läuft seit der documenta 9 im Jahr 1992 in den Himmel, auf dem Vorplatz des Kulturbahnhofs.
+laserscape-ueber-kassel.jpg@50% 36% | Den Laser am Nachthimmel finden | Kunst von der documenta 6. Die Laserscape leuchtet jeden Samstag nach Einbruch der Dunkelheit.
+=7000 Eichen | Unter den Bäumen von Beuys laufen | Du erkennst sie an den Basaltstelen daneben. Der erste und der letzte Baum stehen vor dem Fridericianum.
+spitzhacke-fulda.jpg@40% 50% | An der Spitzhacke am Wasser sitzen | Die riesige Hacke steht am Ufer der Fulda, ein guter Platz für eine Pause.
+karlsaue-wasserachse.jpg | Durch die Karlsaue streifen | 2022 war der Park selbst Ausstellungsort. | [Zur Karlsaue](/orangerie-karlsaue/)
+=100 Tage | Und dann kommt die D16 | Vom 12. Juni bis 19. September 2027, jeden Tag von 10 bis 20 Uhr. | [Tickets und Preise](#was-kosten-tickets-fuer-die-documenta-2027)
+:::
 
 ## Was ist die documenta?
 
@@ -22,7 +33,7 @@ Ein Titel oder Motto ist bisher nicht bekannt. Künstlerische Leiterin der D16 i
 
 ## Wo findet die documenta 2027 statt?
 
-![Neue Galerie](neue-galerie-kassel.jpg)
+![Friedrichsplatz bei Nacht](friedrichsplatz-tram-nacht.jpg)
 
 Die D16 wird an mehreren Orten über das Stadtgebiet verteilt sein. Die Liste der Orte steht noch aus. Ein Leitsystem und ein kostenloser Lageplan sind geplant, und die Rundgänge starten am Welcome Center am Friedrichsplatz. Was es in der Stadt sonst zu sehen gibt, steht unter [Kassel Sehenswürdigkeiten](/kassel-sehenswuerdigkeiten/).
 
@@ -33,8 +44,6 @@ Zum Vergleich 2022: Damals waren unter anderem das Fridericianum, die documenta 
 Zur documenta 14 kamen 2017 891.500 Besucher nach Kassel, zur documenta fifteen 2022 waren es rund 738.000 Besuche. Unterkünfte sind im documenta-Sommer entsprechend gefragt, mehr dazu unter [Unterkunft zur documenta](/documenta-uebernachten/).
 
 ## Praktisches: Tickets, Bus und Bahn, Anreise
-
-![Hauptbahnhof](hauptbahnhof-kassel-halle.jpg)
 
 Geöffnet ist an allen 100 Tagen, bei Veranstaltungen weichen die Zeiten teils ab.
 
