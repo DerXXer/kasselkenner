@@ -109,12 +109,13 @@ MENUE_GRUPPEN = [
     ("Stadt & Stadtteile", ["kassel-sehenswuerdigkeiten", "kassel-altstadt", "kassel-geheimtipps", "bad-wilhelmshoehe",
                             "kurhessen-therme"]),
     ("Wandern & Natur", ["habichtswald-wandern", "kassel-steig-bus-tram", "kassel-mit-hund"]),
-    ("Ausflüge ins Umland", ["ausflugsziele-nordhessen", "edersee-atlantis", "wildpark-edersee", "tierpark-sababurg", "wildpark-knuell",
-                             "skywalk-willingen", "sommerrodelbahn-willingen", "diemelsee", "twistesee", "schloss-arolsen",
-                             "schloss-wilhelmsthal", "hoher-meissner", "doernberg"]),
+    ("Tagesausflüge ab Kassel", ["ausflugsziele-nordhessen", "schloss-wilhelmsthal", "doernberg", "tierpark-sababurg", "hoher-meissner",
+                                 "edersee-atlantis"]),
     ("Anreise & Parken", ["parken-kassel-innenstadt", "mit-bus-und-bahn-zum-bergpark", "parken-bahnhof-wilhelmshoehe"]),
     ("Übernachten & Wochenende", ["documenta-uebernachten", "kassel-wochenende", "kliniken-angehoerige"]),
 ]
+# Weiter weg: online und in der Übersicht „Ausflugsziele“, aber nicht auf der Startseite und im Menü – Kassel bleibt die Hauptsache
+NUR_UEBERSICHT = {"wildpark-edersee", "wildpark-knuell", "skywalk-willingen", "sommerrodelbahn-willingen", "diemelsee", "twistesee", "schloss-arolsen"}
 # „Gerade aktuell“: (von MMTT, bis MMTT, Jahr oder None, Seite, Dachzeile, Satz) – erster Treffer zum Bautag gilt
 AKTUELL = [
     ("0721", "0805", None, "zissel-kassel", "Gerade aktuell", "Sommerfest an der Fulda: Boote, Musik und lange Abende am Wasser."),
@@ -362,6 +363,15 @@ def guide_teile(rest):
     return "\n".join(aus)
 
 
+def ab_kassel(meta):
+    """„Von Kassel aus“ auf den Ausflugsseiten: Zeit, Abfahrt, was dazu passt und wann sich der Weg nicht lohnt (Feld abkassel)."""
+    zeilen = blick_lesen(meta.get("abkassel"))
+    if not zeilen:
+        return ""
+    return ('<section class="g-teil g-ab"><div class="g-kopf"><h2 id="von-kassel-aus">Von Kassel aus</h2></div><div class="g-lauf"><dl>' +
+            "".join(f"<div><dt>{html.escape(k)}</dt><dd>{inline(v)}</dd></div>" for k, v in zeilen) + "</dl></div></section>")
+
+
 def guide_seite(meta, h1_text, lede, rest, alle, tiefe, stand):
     slug, bild = meta["slug"], meta.get("bild")
     quellen = re.search(r'<details class="quellen".*?</details>', rest, re.S)
@@ -409,6 +419,7 @@ def guide_seite(meta, h1_text, lede, rest, alle, tiefe, stand):
 <main id="inhalt">
 {fakten}
 <section class="g-start"><div class="g-einstieg">{f'<p class="lede">{lede}</p>' if lede else ''}{autor}</div></section>
+{ab_kassel(meta)}
 {teile}
 {weiter}
 {f'<div class="g-quellen">{quellen.group(0)}</div>' if quellen else ''}
@@ -583,6 +594,10 @@ EMPFEHLUNG = {  # Titel, Satz, Tipp, Wohnung (Kurzname oder "" = Übersicht), Ze
                "Du wohnst im selben Stadtteil wie die Kliniken am Bergpark, kochst in der eigenen Küche und parkst kostenlos an der Straße. Der Check-in ist kontaktlos.",
                "Wenn es länger dauert, kannst du auch länger bleiben.", "",
                "Du wohnst im selben Stadtteil wie die Kliniken und kochst in der eigenen Küche."),
+    "ausflug": ("Tagsüber raus, abends zurück am Bergpark",
+                "Nach der Heimfahrt stellst du das Auto kostenlos an der Straße ab und kochst in deiner eigenen Küche. Am nächsten Morgen lässt du es stehen und gehst in den Bergpark.",
+                "Vom Apartment für zwei bis zur Wohnung mit Garten für sechs.", "",
+                "Tagsüber raus ins Grüne, abends in deine Wohnung am Bergpark."),
     "start": ("Dein Zuhause am Bergpark",
               "Tagsüber bist du in Kassel unterwegs, abends im Grünen. Ob zu zweit im Apartment oder zu sechst mit Garten, du hast eine Wohnung ganz für dich.",
               "Dein Auto parkst du kostenlos an der Straße, die Linie 4 hält ganz in der Nähe.", "",
@@ -625,10 +640,23 @@ for _thema, _seiten in {
         "winter": ["weihnachtsmarkt-kassel", "winterzauber-kassel", "kassel-im-winter"],
         "hund": ["kassel-mit-hund"],
         "klinik": ["kliniken-angehoerige"],
+        "ausflug": ["ausflugsziele-nordhessen", "schloss-wilhelmsthal", "doernberg", "tierpark-sababurg", "hoher-meissner", *sorted(NUR_UEBERSICHT), "edersee-atlantis"],
         "start": ["fruehlingsfest-kassel"]}.items():
     EMPFEHLUNG_THEMA.update({s: _thema for s in _seiten})
 # Einzeiler je Seite, mit Bezug zum Artikel (Aaron, 17.11.2026); sonst gilt die Zeile des Themas
 ZEILE_SEITE = {
+    "ausflugsziele-nordhessen": "Jeden Tag ein anderes Ziel und jeden Abend dasselbe Bett. Such dir deine Wohnung am Bergpark aus.",
+    "schloss-wilhelmsthal": "Heute Wilhelmsthal, morgen Schloss Wilhelmshöhe. Schlaf dazwischen am Bergpark.",
+    "doernberg": "Nach dem Sonnenuntergang an den Felsen fährst du nur eine halbe Stunde zurück, in deine Wohnung am Bergpark.",
+    "hoher-meissner": "Nach 13 Kilometern kochst du in deiner eigenen Küche und legst die Füße hoch, ganz nah am Bergpark.",
+    "edersee-atlantis": "Morgens zum Edersee, abends in die eigene Küche. Du schläfst nah am Bergpark und parkst kostenlos an der Straße.",
+    "wildpark-edersee": "Erst die Wölfe, dann die Wipfel, dann die eigene Küche. Abends seid ihr zurück am Bergpark.",
+    "wildpark-knuell": "Heute Bären und Wölfe, morgen Herkules. Dazwischen schlaft ihr in eurer Wohnung am Bergpark.",
+    "skywalk-willingen": "Nach der Brücke wieder festen Boden unter den Füßen? Abends bist du zurück in deiner Wohnung am Bergpark.",
+    "sommerrodelbahn-willingen": "Müde gerodelt? Abends kocht ihr in der eigenen Küche und schlaft nah am Bergpark.",
+    "diemelsee": "Nasse Handtücher aufhängen, Nudeln kochen, Füße hoch. Abends bist du zurück in deiner Wohnung am Bergpark.",
+    "twistesee": "Sand aus den Schuhen, Nudeln auf den Herd. Abends seid ihr zurück in eurer Wohnung am Bergpark.",
+    "schloss-arolsen": "Heute das gelbe Schloss, morgen das Schloss im Bergpark. Dazwischen schläfst du in deiner eigenen Wohnung nah am Park.",
     "wasserspiele-kassel": "Die Fontäne ist gesprungen, und du spazierst einfach heim. Vom Schloss bis in die Wohnung Löwenburg sind es 14 Minuten.",
     "beleuchtete-wasserspiele": "Das Wasser ist still, der Park ist dunkel, und bis in dein Bett sind es vom Schloss nur 14 Minuten zu Fuß.",
     "steinhoefer-wasserfall": "Am Ende des Wasserwegs stehst du am Schloss. Bis auf dein Sofa sind es von dort noch 14 Minuten zu Fuß.",
@@ -1050,7 +1078,7 @@ DEMNAECHST = [("2026-11-23", "2026-12-30", "23. Nov. bis 30. Dez.", "Weihnachtsm
 TERMIN_BILD = {"Weihnachtsmarkt": "weihnachtsmarkt-karussell.jpg", "Frühjahrs-Ausstellung": "siebenbergen-vorfruehling.jpg", "Kulturzelt an der Fulda": "drahtbruecke-nacht.jpg", "Kassel Marathon": "auestadion-marathon.jpg", "Wasserspiele im Bergpark": "grosse-fontaene.jpg", "Beleuchtete Wasserspiele": "wasserspiele-beleuchtet.jpg",
                "documenta 16": "himmelsstuermer.jpg", "Zissel": "fulda-spitzhacke.jpg", "Winterzauber": "orangerie-nacht.jpg"}
 GRUPPEN_BILD = {"Bergpark & Wasserspiele": "kaskaden-morgenlicht.jpg", "Feste & Jahreszeiten": "orangerie-nacht.jpg", "Mit Kindern & bei Regen": "haensel-und-gretel.jpg",
-                "Stadt & Stadtteile": "vorderer-westen-goethestern.jpg", "Wandern & Natur": "hohes-gras-baumkronen.jpg", "Ausflüge ins Umland": "tierpark-sababurg-wisent.jpg",
+                "Stadt & Stadtteile": "vorderer-westen-goethestern.jpg", "Wandern & Natur": "hohes-gras-baumkronen.jpg", "Tagesausflüge ab Kassel": "tierpark-sababurg-wisent.jpg",
                 "Anreise & Parken": "tram-wilhelmshoehe-park.jpg", "Übernachten & Wochenende": "wohnung-herkules.jpg", "Weitere Themen": "tierpark-sababurg-burgblick.jpg"}
 # „Worauf hast du Lust?“: je Knopf vier Erlebnisse (Titel, Satz, Seite, Ort oder None, Bild, von, bis); das erste wird groß, gezeigt werden die ersten vier der Jahreszeit
 J = ("0101", "1231")
@@ -1199,9 +1227,9 @@ def startseite(meta, h1_text, lede, rest, alle):
                 "Übernachten & Wochenende": ["uebernachten-kassel"], "Feste & Jahreszeiten": ["documenta-2027", "documenta-kunstwerke-kassel", "documenta-gruppe"]}.get(t, [])
         gruppen.append((t, [s for s in kopf + l if s in artikel]))
         drin |= set(gruppen[-1][1])
-    rest_s = [s for s in artikel if s not in drin]
+    rest_s = [s for s in artikel if s not in drin | NUR_UEBERSICHT]
     if rest_s:
-        gruppen.append(("Ausflüge ins Umland" if rest_s == ["tierpark-sababurg"] else "Weitere Themen", rest_s))
+        gruppen.append(("Weitere Themen", rest_s))
     register = "".join(f'<details{" class=lang" if len(l) > 9 else ""}><summary>{foto(GRUPPEN_BILD.get(t, "blick-vom-herkules.jpg"), "(max-width:760px) 100vw, 25vw", alt=False)}<h3>{html.escape(t)}</h3></summary><ul>{"".join(f"<li><a href=\"{s}/\">{html.escape(alle[s].get("kurz", s))}</a></li>" for s in l)}</ul></details>' for t, l in gruppen if l)
     wasser = wasser_js()
     skript = (WURZEL / "vorlage" / "heute.js").read_text() + (WURZEL / "vorlage" / "lust.js").read_text()
