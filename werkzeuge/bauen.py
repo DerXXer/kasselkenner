@@ -1223,7 +1223,7 @@ def startseite(meta, h1_text, lede, rest, alle):
     heute = date.today()
     md = heute.strftime("%m%d")
     bild = zur_zeit(START_BILD, md)[2]
-    zeilen = "".join(f'<li data-ort="{o}"{" data-saison" if sa else ""}><a href="{s}/"><span class="name">{html.escape(n)}</span><span class="wann">{HEUTE_FEST[o]}</span></a></li>'
+    zeilen = "".join(f'<li data-ort="{o}"{" data-saison" if sa else ""}><a href="{s}/"><span class="name">{html.escape(n).replace("kundemuseum", "kunde&shy;museum")}</span><span class="wann">{HEUTE_FEST[o]}</span></a></li>'
                      for o, n, s, sa in HEUTE if s in alle)
     tag_titel, tag_satz, stationen = TAG_WINTER if md >= "1101" or md <= "0331" else TAG_WASSER
     stationen_html = "".join(f"""<li class="t-{Path(b).stem}"{f' data-bis="{bis}"' if bis else ""}><a href="{s}/">{foto(b, "(max-width:760px) 100vw, 60vw")}<span class="txt"><span class="zeit">{z}</span><b>{html.escape(t)}</b><span class="dazu">{html.escape(satz)}</span></span></a></li>"""
