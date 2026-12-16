@@ -7,6 +7,7 @@ bild: skywalk-willingen-bruecke.jpg
 bildlage: 75% 50%
 stand: 2026-12-16
 blick: Länge=665 Meter | Höhe=bis 100 Meter über dem Tal | Eintritt=12 Euro, Kinder 9 Euro | Geöffnet=täglich ab 9 Uhr, bis 20 Uhr, im Winter bis 17 Uhr | Hunde=nicht erlaubt
+abkassel: So viel Zeit=Ein ganzer Tag | Losfahren=Um 8.30 Uhr, aber erst nach einem Blick aufs Wetter. Bei starkem Wind ist die Brücke gesperrt. | Passt dazu=Der Ettelsberg und die [Sommerrodelbahn](/sommerrodelbahn-willingen/), alles liegt in einem Ort. | Lieber nicht, wenn=du nur die Brücke sehen willst. Für rund zwei Stunden dort sitzt du zweieinhalb Stunden im Auto.
 weiter: sommerrodelbahn-willingen, diemelsee, ausflugsziele-nordhessen
 ---
 # Skywalk Willingen: über die Hängebrücke an der Skisprungschanze
