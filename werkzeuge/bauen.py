@@ -887,7 +887,7 @@ def knoepfe(alle, md):
     def bild(i, gross):
         t, satz, s, ort, b, *_ = i
         st = Path(b).stem
-        live = f'<span class="live" data-lust="{ort}" hidden></span>' if ort else '<span class="live">Unsere Wohnung</span>' if b.startswith("wohnung-") else ""
+        live = f'<span class="live" data-lust="{ort}" hidden></span>' if ort else ""
         return (f'<li class="idee m-{st}"><a href="{s}/"><img src="bilder/{st}.webp" srcset="bilder/{st}-600.webp 600w, bilder/{st}.webp 1200w" '
                 f'sizes="{"(max-width:760px) 100vw, 50vw" if gross else "(max-width:760px) 50vw, 25vw"}" alt="{html.escape(BILDNACHWEIS.get(b, {}).get("alt", ""))}" '
                 f'width="1200" height="800" loading="lazy" decoding="async" style="background-image:url({vorschau(b)})"><span class="txt">{live}<b>{html.escape(t)}</b><span class="dazu">{html.escape(satz)}</span></span></a></li>')
