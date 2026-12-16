@@ -59,8 +59,9 @@ def main():
             sys.exit("Abbruch, nichts veröffentlicht: " + "; ".join(m[:5]))
         git("add", "-A", "docs", wo=kopie)
         neu = git("diff", "--cached", "--name-only", wo=kopie).splitlines()
-        if not neu:
-            print("Nichts zu tun: die Seite passt schon zum heutigen Tag."); return
+        if not set(neu) - {"docs/llms.txt"}:   # dort steht nur das Baudatum, dafür keine Veröffentlichung
+            git("push", "--dry-run", "-q", "origin", "HEAD:main", wo=kopie)   # Zugang jede Nacht prüfen, nicht erst, wenn es darauf ankommt
+            print("Nichts zu tun: die Seite passt schon zum heutigen Tag. Zugang zum Veröffentlichen geprüft."); return
         print(f"{len(neu)} Dateien geändert: {', '.join(neu[:6])}")
         if PROBE:
             print(git("diff", "--cached", "--stat", wo=kopie).splitlines()[-1]); return
