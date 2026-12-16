@@ -470,8 +470,8 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
 .heute li{margin:0;border-top:1px solid var(--linie)}
 .heute li[hidden]{display:none}
 .heute li a{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:44px;padding:5px 0;text-decoration:none;color:inherit;line-height:1.25}
-.heute .name{font-weight:700;font-size:16px}
-.heute .wann{white-space:nowrap;font-size:15px;color:var(--leise);text-align:right;font-variant-numeric:tabular-nums}
+.heute .name{font-weight:700;font-size:16px;min-width:0;hyphens:manual;overflow-wrap:break-word}
+.heute .wann{flex:none;white-space:nowrap;font-size:15px;color:var(--leise);text-align:right;font-variant-numeric:tabular-nums}
 .heute .r0 .wann{color:#1E6B3A;font-weight:700}
 .heute .r3 .name{font-weight:500;color:var(--leise)}
 .heute li a:hover .name{color:var(--sonne-d);text-decoration:underline}
@@ -533,7 +533,7 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
 .wahl .idee:first-child .txt{left:max(22px,calc((100vw - 1216px)/2));bottom:30px}
 .wahl .idee b{font:900 clamp(26px,2.5vw,38px)/.96 Archivo,sans-serif;font-stretch:62%;text-transform:uppercase;text-wrap:balance}
 .wahl .idee:first-child b{font-size:clamp(46px,5.2vw,82px)}.wahl .dazu{font-size:17px;line-height:1.35}
-.wahl .live{background:#fff;color:var(--wein);font:700 14px/1 "Instrument Sans",sans-serif;padding:7px 10px;border-radius:3px;white-space:nowrap}.wahl .live[hidden]{display:none}.wahl .live.r0{color:#1E6B3A}
+.wahl .live{background:#fff;color:var(--wein);font:700 14px/1.15 "Instrument Sans",sans-serif;padding:6px 10px;border-radius:3px;max-width:100%}.wahl .live[hidden]{display:none}.wahl .live.r0{color:#1E6B3A}
 .wahl .idee a:focus-visible{outline:3px solid var(--sonne);outline-offset:-3px}
 @media (hover:hover){.wahl .idee a:hover img{transform:scale(1.045)}}
 @media (prefers-reduced-motion:no-preference){.wahl.getippt .wahl-feld:not([hidden]) .idee{animation:wahl-auf .32s cubic-bezier(.2,.7,.2,1)}@keyframes wahl-auf{from{opacity:0;transform:translateY(10px)}}}
