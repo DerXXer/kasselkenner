@@ -8,6 +8,7 @@ kleines Markdown: # bis ###, Absätze, - Listen, 1. Listen, | Tabellen |,
 '### Frage' + Antwort wird zusätzlich als FAQPage ausgegeben.
 """
 import base64, html, json, re, shutil, subprocess, sys
+import functools
 from datetime import date
 from pathlib import Path
 
@@ -573,7 +574,7 @@ def kopf_und_fuss(slug, tiefe, alle):
 def titelbild_tag(bild, tiefe, attr=""):
     n = BILDNACHWEIS.get(bild, {})
     s = Path(bild).stem
-    return (f'<img src="{tiefe}bilder/{s}.webp" srcset="{tiefe}bilder/{s}-600.webp 600w, {tiefe}bilder/{s}.webp 1200w" sizes="100vw" '
+    return (f'<img src="{tiefe}bilder/{s}.webp" srcset="{tiefe}bilder/{s}-600.webp 600w, {tiefe}bilder/{s}.webp 1200w{breit(bild) if not tiefe else ""}" sizes="100vw" '
             f'alt="{html.escape(n.get("alt", ""))}" width="1200" height="675"{attr}>')
 
 
@@ -804,7 +805,7 @@ DEMNAECHST = [("2026-11-23", "2026-12-30", "23. Nov. bis 30. Dez.", "Weihnachtsm
               ("2027-09-24", "2027-09-26", "24. bis 26. Sept.", "Kassel Marathon", "termine-kassel-2027"),
               ("2027-11-04", "2027-11-13", "ab 4. Nov.", "Winterzauber", "winterzauber-kassel"),
               ("2027-11-22", "2027-12-30", "ab 22. Nov.", "Weihnachtsmarkt", "weihnachtsmarkt-kassel")]
-TERMIN_BILD = {"Weihnachtsmarkt": "weihnachtsmarkt-lichtermeer.jpg", "Wasserspiele im Bergpark": "grosse-fontaene.jpg", "Beleuchtete Wasserspiele": "wasserspiele-beleuchtet.jpg",
+TERMIN_BILD = {"Weihnachtsmarkt": "weihnachtsmarkt-karussell.jpg", "Frühjahrs-Ausstellung": "siebenbergen-vorfruehling.jpg", "Kulturzelt an der Fulda": "drahtbruecke-nacht.jpg", "Kassel Marathon": "auestadion-marathon.jpg", "Wasserspiele im Bergpark": "grosse-fontaene.jpg", "Beleuchtete Wasserspiele": "wasserspiele-beleuchtet.jpg",
                "documenta 16": "himmelsstuermer.jpg", "Zissel": "fulda-spitzhacke.jpg", "Winterzauber": "orangerie-nacht.jpg"}
 GRUPPEN_BILD = {"Bergpark & Wasserspiele": "kaskaden-morgenlicht.jpg", "Feste & Jahreszeiten": "orangerie-nacht.jpg", "Mit Kindern & bei Regen": "haensel-und-gretel.jpg",
                 "Stadt & Stadtteile": "vorderer-westen-goethestern.jpg", "Wandern & Natur": "hohes-gras-baumkronen.jpg", "Ausflüge ins Umland": "tierpark-sababurg-wisent.jpg",
@@ -856,7 +857,7 @@ WAHL = [
 # Tagesplan: (Überschrift, Satz, [(Zeit, Titel, Satz, Seite, Bild, bis oder None)])
 TAG_WINTER = ("Ein Wintertag in Kassel", "Geht dienstags bis sonntags. Über Weihnachten und den Jahreswechsel gelten andere Zeiten.",
               [("10 Uhr", "Raus in den Winterpark", "Eine Runde durch den Bergpark, dann zu Rembrandt ins Schloss.", "schloss-wilhelmshoehe", "sichelbachbecken-wintersonne.jpg", None),
-               ("13 Uhr", "Kamelien im Gewächshaus", "Auch Orchideen und Palmen stehen hier im Warmen. Das Tagesticket vom Schloss gilt mit.", "kassel-im-winter", "gewaechshaus-kamelien.jpg", None),
+               ("13 Uhr", "Kamelien im Gewächshaus", "Orchideen und Palmen im Warmen. Das Tagesticket vom Schloss gilt mit.", "kassel-im-winter", "gewaechshaus-kamelien.jpg", None),
                ("14.30 Uhr", "Ab ins warme Wasser", "Die Kurhessen-Therme liegt am Rand des Parks.", "kurhessen-therme", "kurhessen-therme-aussen.jpg", None),
                ("18 Uhr", "Lichter in der Innenstadt", "Auf dem Königsplatz seilt sich der Weihnachtsmann vom City Point ab.", "weihnachtsmarkt-kassel", "weihnachtsmarkt-kassel.jpg", "2026-12-23")])
 TAG_WASSER = ("Ein Wasserspieltag im Bergpark", "Mittwochs, sonntags und feiertags vom 1. Mai bis 3. Oktober.",
@@ -893,14 +894,14 @@ def knoepfe(alle, md):
         t, satz, s, ort, b, *_ = i
         st = Path(b).stem
         live = f'<span class="live" data-lust="{ort}" hidden></span>' if ort else ""
-        return (f'<li class="idee m-{st}"><a href="{s}/"><img src="bilder/{st}.webp" srcset="bilder/{st}-600.webp 600w, bilder/{st}.webp 1200w" '
-                f'sizes="{"(max-width:760px) 100vw, 50vw" if gross else "(max-width:760px) 50vw, 25vw"}" alt="{html.escape(BILDNACHWEIS.get(b, {}).get("alt", ""))}" '
+        return (f'<li class="idee m-{st}"><a href="{s}/"><img src="bilder/{st}.webp" srcset="bilder/{st}-600.webp 600w, bilder/{st}.webp 1200w{breit(b)}" '
+                f'sizes="{("(max-width:760px) 100vw, 62vw", "(max-width:760px) 100vw, 50vw", "(max-width:760px) 50vw, 32vw")[min(gross, 2)]}" alt="{html.escape(BILDNACHWEIS.get(b, {}).get("alt", ""))}" '
                 f'width="1200" height="800" loading="lazy" decoding="async" style="background-image:url({vorschau(b)})"><span class="txt">{live}<b>{html.escape(t)}</b><span class="dazu">{html.escape(satz)}</span></span></a></li>')
     k, f = [], []
     for n, (name, ideen) in enumerate(WAHL):
         da = [i for i in ideen if i[2] in alle and gilt(i[5], i[6], md)][:4]
         k.append(f'<button type="button" aria-pressed="{"true" if n == 0 else "false"}" aria-controls="wahl-{n}">{name}</button>')
-        f.append(f'<div class="wahl-feld" id="wahl-{n}"><h3>{name}</h3><ul>{"".join(bild(i, j == 0) for j, i in enumerate(da))}</ul></div>')
+        f.append(f'<div class="wahl-feld" id="wahl-{n}"><h3>{name}</h3><ul>{"".join(bild(i, j) for j, i in enumerate(da))}</ul></div>')
     return f'<section class="wahl"><div class="breite"><h2>Worauf hast du Lust?</h2><div class="wahl-knoepfe">{"".join(k)}</div></div>{"".join(f)}</section>'
 
 
@@ -909,10 +910,19 @@ def polaroid_link(s, alle, titel=None):
     return f"""<li><a href="{s}/"><figure class="polaroid"><img src="bilder/{Path(m["bild"]).stem}-600.webp" alt="{html.escape(BILDNACHWEIS.get(m["bild"], {}).get("alt", ""))}" width="600" height="450" loading="lazy"><figcaption>{html.escape(titel or m.get("kurz", s))}</figcaption></figure></a></li>"""
 
 
+@functools.lru_cache(None)
+def breit(b, tiefe=""):
+    """Zusätzliche 1800er Fassung für Fotos, die auf der Startseite groß stehen (nur wenn das Original das hergibt)."""
+    if b not in {r[2] for r in START_BILD} | {i[4] for w in WAHL for i in w[1]} | {x[4] for g in (TAG_WINTER, TAG_WASSER) for x in g[2]} | set(TERMIN_BILD.values()):
+        return ""
+    r = subprocess.run(["sips", "-g", "pixelWidth", str(BILDER / b)], capture_output=True, text=True).stdout
+    return f", {tiefe}bilder/{Path(b).stem}-1800.webp 1800w" if int((re.findall(r"pixelWidth: (\d+)", r) or ["0"])[0]) >= 1700 else ""
+
+
 def foto(b, sizes, alt=True):
     """Foto in zwei Größen; alt=False für reine Zierbilder neben gleichlautendem Text."""
     st = Path(b).stem
-    return (f'<img src="bilder/{st}-600.webp" srcset="bilder/{st}-600.webp 600w, bilder/{st}.webp 1200w" sizes="{sizes}" '
+    return (f'<img src="bilder/{st}-600.webp" srcset="bilder/{st}-600.webp 600w, bilder/{st}.webp 1200w{breit(b)}" sizes="{sizes}" '
             f'alt="{html.escape(BILDNACHWEIS.get(b, {}).get("alt", "")) if alt else ""}" width="1200" height="800" loading="lazy" decoding="async">')
 
 
@@ -932,7 +942,7 @@ def startseite(meta, h1_text, lede, rest, alle):
     zeilen = "".join(f'<li data-ort="{o}"{" data-saison" if sa else ""}><a href="{s}/"><span class="name">{html.escape(n)}</span><span class="wann">{HEUTE_FEST[o]}</span></a></li>'
                      for o, n, s, sa in HEUTE if s in alle)
     tag_titel, tag_satz, stationen = TAG_WINTER if md >= "1101" or md <= "0331" else TAG_WASSER
-    stationen_html = "".join(f"""<li class="t-{Path(b).stem}"{f' data-bis="{bis}"' if bis else ""}><a href="{s}/">{foto(b, "(max-width:760px) 100vw, 60vw")}<span class="txt"><span class="zeit">{z}</span><b>{html.escape(t)}</b><span class="dazu">{html.escape(satz)}</span></span></a></li>"""
+    stationen_html = "".join(f"""<li class="t-{Path(b).stem}"{f' data-bis="{bis}"' if bis else ""}><a href="{s}/">{foto(b, "(max-width:760px) 100vw, 46vw")}<span class="txt"><span class="zeit">{z}</span><b>{html.escape(t)}</b><span class="dazu">{html.escape(satz)}</span></span></a></li>"""
                              for z, t, satz, s, b, bis in stationen if s in alle and (bis is None or bis >= heute.isoformat()))
     termine = [x for x in DEMNAECHST if x[4] in alle and x[1] >= heute.isoformat()]
     kommt = "".join(f'<li data-von="{von}" data-bis="{bis}"{f""" data-foto="{Path(TERMIN_BILD[t]).stem}" """ if t in TERMIN_BILD else ""}><a href="{s}/"><span class="datum">{html.escape(d)}</span><b>{html.escape(t)}</b><span class="noch"></span></a></li>'
@@ -958,9 +968,9 @@ def startseite(meta, h1_text, lede, rest, alle):
 <div class="heute"><h2>Jetzt in Kassel</h2><p class="heute-tag">Übliche Öffnungszeiten</p><ul>{zeilen}</ul>
 <button class="heute-mehr" type="button" aria-expanded="false">Alle Ziele anzeigen</button></div></div></section>
 {knoepfe(alle, md)}
-<section class="tagesplan"><div class="breite"><h2>{html.escape(tag_titel)}</h2><p>{html.escape(tag_satz)}</p></div><ol>{stationen_html}</ol></section>
-<section class="demnaechst"><div class="liste"><h2>Das kommt in Kassel</h2><ol>{kommt}</ol><p><a class="knopf" href="termine-kassel-2027/">Termine 2027 ansehen</a><span>Auch als Kalender fürs Handy.</span></p></div><div class="fotos">{termin_fotos}</div></section>
-{eigen_gross()}
+<section class="tagesplan"><div class="breite"><h2>{html.escape(tag_titel)}</h2><p>{html.escape(tag_satz)}</p><ol>{stationen_html}</ol></div></section>
+<section class="demnaechst"><div class="breite"><div class="liste"><h2>Das kommt in Kassel</h2><ol>{kommt}</ol><p><a class="knopf" href="termine-kassel-2027/">Termine 2027 ansehen</a><span>Auch als Kalender fürs Handy.</span></p></div><div class="fotos">{termin_fotos}</div></div></section>
+<section class="breite zuhause-platz">{eigen_gross()}</section>
 <section class="breite register"><h2>Alle Ratgeber</h2><div>{register}</div></section>
 </main>
 <script>window.KK_WASSER={wasser};{skript}</script>"""
@@ -993,7 +1003,7 @@ def bilder_kopieren(benutzt):
             continue
         # WebP in zwei Breiten: 1200 für große Bildschirme, 600 für Handy und Polaroids (SEO-Prüfung 09.10.2026)
         # Zielgröße statt fester Qualität: 1200er höchstens ca. 110 KB, 600er ca. 40 KB
-        for breite, endung, ziel_kb in ((1200, "", 110), (600, "-600", 40)):
+        for breite, endung, ziel_kb in ((1200, "", 110), (600, "-600", 40)) + (((1800, "-1800", 230),) if breit(name) else ()):
             webp = ziel / (Path(name).stem + endung + ".webp")
             if not webp.exists() or webp.stat().st_mtime < q.stat().st_mtime:
                 subprocess.run(["cwebp", "-quiet", "-size", str(ziel_kb * 1000), "-pass", "6", "-m", "6", "-resize", str(breite), "0",
@@ -1043,7 +1053,7 @@ def main():
         seiten["bildnachweise"] = ({"titel": "Bildnachweise | Kasselkenner", "beschreibung": "Urheber, Lizenzen und Quellen aller Fotos auf kasselkenner.de. Die Fotos sind zugeschnitten, verkleinert und umgewandelt.",
                                     "slug": "bildnachweise", "art": "rechtliches", "eigenwerbung": "nein", "sitemap": "nein"}, rumpf)
     alle = {s: m for s, (m, _) in seiten.items()}
-    benutzt = {m["bild"] for m in alle.values() if m.get("bild")} | {EIGEN_BILD} | {r[2] for r in START_BILD} | {i[4] for w in WAHL for i in w[1]} | {st[4] for tg in (TAG_WINTER, TAG_WASSER) for st in tg[2]} | {w[1] for w in WOHNUNG.values()} | {u[0] for u in UEBERSICHT_FOTO.values()} | \
+    benutzt = {m["bild"] for m in alle.values() if m.get("bild")} | {EIGEN_BILD} | {r[2] for r in START_BILD} | {i[4] for w in WAHL for i in w[1]} | set(TERMIN_BILD.values()) | set(GRUPPEN_BILD.values()) | {st[4] for tg in (TAG_WINTER, TAG_WASSER) for st in tg[2]} | {w[1] for w in WOHNUNG.values()} | {u[0] for u in UEBERSICHT_FOTO.values()} | \
         {b for _, r in seiten.values() for b in re.findall(r"^!\[[^\]]*\]\(([^)\s]+)\)", r, re.M)}
     bilder_kopieren(benutzt)  # vorab, damit Bildmaße für og:image und JSON-LD bekannt sind
     for slug, (meta, rumpf) in seiten.items():
