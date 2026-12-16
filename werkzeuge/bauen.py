@@ -804,6 +804,11 @@ DEMNAECHST = [("2026-11-23", "2026-12-30", "23. Nov. bis 30. Dez.", "Weihnachtsm
               ("2027-09-24", "2027-09-26", "24. bis 26. Sept.", "Kassel Marathon", "termine-kassel-2027"),
               ("2027-11-04", "2027-11-13", "ab 4. Nov.", "Winterzauber", "winterzauber-kassel"),
               ("2027-11-22", "2027-12-30", "ab 22. Nov.", "Weihnachtsmarkt", "weihnachtsmarkt-kassel")]
+TERMIN_BILD = {"Weihnachtsmarkt": "weihnachtsmarkt-lichtermeer.jpg", "Wasserspiele im Bergpark": "grosse-fontaene.jpg", "Beleuchtete Wasserspiele": "wasserspiele-beleuchtet.jpg",
+               "documenta 16": "himmelsstuermer.jpg", "Zissel": "fulda-spitzhacke.jpg", "Winterzauber": "orangerie-nacht.jpg"}
+GRUPPEN_BILD = {"Bergpark & Wasserspiele": "kaskaden-morgenlicht.jpg", "Feste & Jahreszeiten": "orangerie-nacht.jpg", "Mit Kindern & bei Regen": "haensel-und-gretel.jpg",
+                "Stadt & Stadtteile": "vorderer-westen-goethestern.jpg", "Wandern & Natur": "hohes-gras-baumkronen.jpg", "Ausflüge ins Umland": "tierpark-sababurg-wisent.jpg",
+                "Anreise & Parken": "tram-wilhelmshoehe-park.jpg", "Übernachten & Wochenende": "wohnung-herkules.jpg", "Weitere Themen": "tierpark-sababurg-burgblick.jpg"}
 # „Worauf hast du Lust?“: je Knopf vier Erlebnisse (Titel, Satz, Seite, Ort oder None, Bild, von, bis); das erste wird groß, gezeigt werden die ersten vier der Jahreszeit
 J = ("0101", "1231")
 WAHL = [
@@ -850,7 +855,7 @@ WAHL = [
 ]
 # Tagesplan: (Überschrift, Satz, [(Zeit, Titel, Satz, Seite, Bild, bis oder None)])
 TAG_WINTER = ("Ein Wintertag in Kassel", "Geht dienstags bis sonntags. Über Weihnachten und den Jahreswechsel gelten andere Zeiten.",
-              [("10 Uhr", "Rembrandt im Schloss", "Drinnen hängen die alten Meister, draußen liegt der Bergpark.", "schloss-wilhelmshoehe", "schloss-wilhelmshoehe.jpg", None),
+              [("10 Uhr", "Raus in den Winterpark", "Eine Runde durch den Bergpark, dann zu Rembrandt ins Schloss.", "schloss-wilhelmshoehe", "sichelbachbecken-wintersonne.jpg", None),
                ("13 Uhr", "Kamelien im Gewächshaus", "Auch Orchideen und Palmen stehen hier im Warmen. Das Tagesticket vom Schloss gilt mit.", "kassel-im-winter", "gewaechshaus-kamelien.jpg", None),
                ("14.30 Uhr", "Ab ins warme Wasser", "Die Kurhessen-Therme liegt am Rand des Parks.", "kurhessen-therme", "kurhessen-therme-aussen.jpg", None),
                ("18 Uhr", "Lichter in der Innenstadt", "Auf dem Königsplatz seilt sich der Weihnachtsmann vom City Point ab.", "weihnachtsmarkt-kassel", "weihnachtsmarkt-kassel.jpg", "2026-12-23")])
@@ -904,6 +909,22 @@ def polaroid_link(s, alle, titel=None):
     return f"""<li><a href="{s}/"><figure class="polaroid"><img src="bilder/{Path(m["bild"]).stem}-600.webp" alt="{html.escape(BILDNACHWEIS.get(m["bild"], {}).get("alt", ""))}" width="600" height="450" loading="lazy"><figcaption>{html.escape(titel or m.get("kurz", s))}</figcaption></figure></a></li>"""
 
 
+def foto(b, sizes, alt=True):
+    """Foto in zwei Größen; alt=False für reine Zierbilder neben gleichlautendem Text."""
+    st = Path(b).stem
+    return (f'<img src="bilder/{st}-600.webp" srcset="bilder/{st}-600.webp 600w, bilder/{st}.webp 1200w" sizes="{sizes}" '
+            f'alt="{html.escape(BILDNACHWEIS.get(b, {}).get("alt", "")) if alt else ""}" width="1200" height="800" loading="lazy" decoding="async">')
+
+
+def eigen_gross():
+    """Eigenwerbung auf der Startseite: großes Zimmerfoto, gekennzeichnet."""
+    _, titel, satz, tipp, _, _, seite_, bild, unterschrift = empfehlung("index")
+    href, rel = eigen_link("index", "", "kasten")
+    return f"""<aside class="zuhause" aria-label="In eigener Sache"><figure>{foto(bild, "(max-width:760px) 100vw, 58vw")}<figcaption>{unterschrift}</figcaption></figure>
+<div class="k"><p class="dach">In eigener Sache</p><h2>{titel}</h2><p>{satz}</p><p>{tipp}</p>
+<a class="knopf" href="{href}"{rel}>{"Wohnung ansehen" if seite_ else "Wohnungen ansehen"}</a></div></aside>"""
+
+
 def startseite(meta, h1_text, lede, rest, alle):
     heute = date.today()
     md = heute.strftime("%m%d")
@@ -911,21 +932,24 @@ def startseite(meta, h1_text, lede, rest, alle):
     zeilen = "".join(f'<li data-ort="{o}"{" data-saison" if sa else ""}><a href="{s}/"><span class="name">{html.escape(n)}</span><span class="wann">{HEUTE_FEST[o]}</span></a></li>'
                      for o, n, s, sa in HEUTE if s in alle)
     tag_titel, tag_satz, stationen = TAG_WINTER if md >= "1101" or md <= "0331" else TAG_WASSER
-    stationen_html = "".join(f"""<li{f' data-bis="{bis}"' if bis else ""}><a href="{s}/"><img src="bilder/{Path(b).stem}-600.webp" alt="{html.escape(BILDNACHWEIS.get(b, {}).get("alt", ""))}" width="600" height="450" loading="lazy"><span class="zeit">{z}</span><h3>{html.escape(t)}</h3></a><p>{html.escape(satz)}</p></li>"""
+    stationen_html = "".join(f"""<li class="t-{Path(b).stem}"{f' data-bis="{bis}"' if bis else ""}><a href="{s}/">{foto(b, "(max-width:760px) 100vw, 60vw")}<span class="txt"><span class="zeit">{z}</span><b>{html.escape(t)}</b><span class="dazu">{html.escape(satz)}</span></span></a></li>"""
                              for z, t, satz, s, b, bis in stationen if s in alle and (bis is None or bis >= heute.isoformat()))
-    kommt = "".join(f'<li data-von="{von}" data-bis="{bis}"><a href="{s}/"><span class="datum">{html.escape(d)}</span><b>{html.escape(t)}</b><span class="noch"></span></a></li>'
-                    for von, bis, d, t, s in DEMNAECHST if s in alle and bis >= heute.isoformat())
+    termine = [x for x in DEMNAECHST if x[4] in alle and x[1] >= heute.isoformat()]
+    kommt = "".join(f'<li data-von="{von}" data-bis="{bis}"{f""" data-foto="{Path(TERMIN_BILD[t]).stem}" """ if t in TERMIN_BILD else ""}><a href="{s}/"><span class="datum">{html.escape(d)}</span><b>{html.escape(t)}</b><span class="noch"></span></a></li>'
+                    for von, bis, d, t, s in termine)
+    termin_fotos = "".join(foto(b, "(max-width:760px) 100vw, 42vw", alt=False).replace("<img ", f'<img data-foto="{Path(b).stem}"{" class=an" if i == 0 else ""} ')
+                           for i, b in enumerate(dict.fromkeys(TERMIN_BILD[x[3]] for x in termine[:8] if x[3] in TERMIN_BILD)))
     artikel = [s for s, m in alle.items() if m.get("art", "artikel") == "artikel" and s != "index"]
     gruppen, drin = [], set()
     for t, l in MENUE_GRUPPEN:
         kopf = {"Bergpark & Wasserspiele": ["bergpark-wilhelmshoehe", "wasserspiele-kassel"], "Anreise & Parken": ["parken-bergpark-wilhelmshoehe"],
-                "Übernachten & Wochenende": ["uebernachten-kassel"], "Feste & Jahreszeiten": ["documenta-2027", "documenta-gruppe"]}.get(t, [])
+                "Übernachten & Wochenende": ["uebernachten-kassel"], "Feste & Jahreszeiten": ["documenta-2027", "documenta-kunstwerke-kassel", "documenta-gruppe"]}.get(t, [])
         gruppen.append((t, [s for s in kopf + l if s in artikel]))
         drin |= set(gruppen[-1][1])
     rest_s = [s for s in artikel if s not in drin]
     if rest_s:
-        gruppen.append(("Weitere Themen", rest_s))
-    register = "".join(f'<div><h3>{html.escape(t)}</h3><ul>{"".join(f"<li><a href=\"{s}/\">{html.escape(alle[s].get("kurz", s))}</a></li>" for s in l)}</ul></div>' for t, l in gruppen)
+        gruppen.append(("Ausflüge ins Umland" if rest_s == ["tierpark-sababurg"] else "Weitere Themen", rest_s))
+    register = "".join(f'<details{" class=lang" if len(l) > 9 else ""}><summary>{foto(GRUPPEN_BILD.get(t, "blick-vom-herkules.jpg"), "(max-width:760px) 100vw, 25vw", alt=False)}<h3>{html.escape(t)}</h3></summary><ul>{"".join(f"<li><a href=\"{s}/\">{html.escape(alle[s].get("kurz", s))}</a></li>" for s in l)}</ul></details>' for t, l in gruppen if l)
     wasser = wasser_js()
     skript = (WURZEL / "vorlage" / "heute.js").read_text() + (WURZEL / "vorlage" / "lust.js").read_text()
     return f"""<main id="inhalt">
@@ -934,9 +958,9 @@ def startseite(meta, h1_text, lede, rest, alle):
 <div class="heute"><h2>Jetzt in Kassel</h2><p class="heute-tag">Übliche Öffnungszeiten</p><ul>{zeilen}</ul>
 <button class="heute-mehr" type="button" aria-expanded="false">Alle Ziele anzeigen</button></div></div></section>
 {knoepfe(alle, md)}
-<section class="tagesplan"><div class="breite"><h2>{html.escape(tag_titel)}</h2><p>{html.escape(tag_satz)}</p><ol>{stationen_html}</ol></div></section>
-<section class="breite demnaechst"><div><h2>Das kommt in Kassel</h2><p>Alle Termine 2027 gibt es auch als Kalender fürs Handy.</p><a class="knopf" href="termine-kassel-2027/">Termine 2027 ansehen</a></div><ol>{kommt}</ol></section>
-<section class="breite start-eigen">{eigenwerbung("index", "", quer=True)}</section>
+<section class="tagesplan"><div class="breite"><h2>{html.escape(tag_titel)}</h2><p>{html.escape(tag_satz)}</p></div><ol>{stationen_html}</ol></section>
+<section class="demnaechst"><div class="liste"><h2>Das kommt in Kassel</h2><ol>{kommt}</ol><p><a class="knopf" href="termine-kassel-2027/">Termine 2027 ansehen</a><span>Auch als Kalender fürs Handy.</span></p></div><div class="fotos">{termin_fotos}</div></section>
+{eigen_gross()}
 <section class="breite register"><h2>Alle Ratgeber</h2><div>{register}</div></section>
 </main>
 <script>window.KK_WASSER={wasser};{skript}</script>"""
