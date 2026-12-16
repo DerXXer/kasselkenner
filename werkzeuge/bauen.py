@@ -7,7 +7,7 @@ kleines Markdown: # bis ###, Absätze, - Listen, 1. Listen, | Tabellen |,
 **fett**, [Text](Link), > Hinweis. Ein Abschnitt '## Häufige Fragen' mit
 '### Frage' + Antwort wird zusätzlich als FAQPage ausgegeben.
 """
-import html, json, re, shutil, subprocess, sys
+import base64, html, json, re, shutil, subprocess, sys
 from datetime import date
 from pathlib import Path
 
@@ -705,7 +705,8 @@ def seite(meta, inhalt_html, faq, toc, alle):
         else:
             held = f'<section class="held ohne-bild"><div class="text"><div class="breite"><h1 class="gross"{groesse}>{h1_text}</h1></div></div></section>'
         blick = blick_lesen(meta.get("blick"))
-        blick_html = ('<div class="blick"><b class="marke">Auf einen Blick</b><dl>' +
+        jetzt = next((o for o, _, s, _ in HEUTE if s == slug and o not in ("natur", "landes", "gewaechs")), None)
+        blick_html = ('<div class="blick"><b class="marke">Auf einen Blick</b>' + (f'<p data-jetzt="{jetzt}" hidden></p>' if jetzt else "") + '<dl>' +
                       "".join(f"<dt>{html.escape(k)}</dt><dd>{inline(v)}</dd>" for k, v in blick) + "</dl></div>") if blick else ""
         # Gelber Zettel = Zusammenfassung ohne Zahlen, weiße Karte = harte Fakten (Aaron, 09.10.2026)
         # Im Quelltext stehen die harten Fakten vor dem Zettel (KIs und Suchmaschinen lesen sie zuerst),
@@ -778,48 +779,164 @@ def seite(meta, inhalt_html, faq, toc, alle):
 """
 
 
+# Startseite „Heute in Kassel“ (Entwurf 16.12.2026): Orte mit Zeitregel in vorlage/heute.js; saison = nur zeigen, wenn es bald läuft
+HEUTE = [("markt", "Weihnachtsmarkt", "weihnachtsmarkt-kassel", True), ("wasser", "Wasserspiele", "wasserspiele-kassel", True),
+         ("therme", "Kurhessen-Therme", "kurhessen-therme", False), ("schloss", "Schloss Wilhelmshöhe", "schloss-wilhelmshoehe", False),
+         ("grimm", "Grimmwelt", "grimmwelt-kassel", False), ("herkules", "Herkules, Aussichtsplattform", "herkules-kassel", True),
+         ("burg", "Löwenburg", "loewenburg-kassel", False), ("planetarium", "Planetarium", "planetarium-kassel", False),
+         ("natur", "Naturkundemuseum", "kassel-bei-regen", False), ("landes", "Hessisches Landesmuseum", "kassel-bei-regen", False),
+         ("gewaechs", "Großes Gewächshaus", "kassel-im-winter", True)]
+HEUTE_FEST = {"markt": "11 bis 20 Uhr", "wasser": "ab 14.30 Uhr", "therme": "täglich 9 bis 22 Uhr", "schloss": "Di bis So 10 bis 17 Uhr",
+              "grimm": "Di bis So 10 bis 18 Uhr", "herkules": "Di bis So 10 bis 17 Uhr", "burg": "im Winter Fr bis So", "planetarium": "Do bis So 10 bis 17 Uhr",
+              "natur": "Di bis So ab 10 Uhr", "landes": "Di bis So 10 bis 17 Uhr", "gewaechs": "Di bis So 10 bis 17 Uhr"}
+# Titelbild je Jahreszeit: (von MMTT, bis MMTT, Bild), erster Treffer zum Bautag
+START_BILD = [("1120", "1230", "maerchen-karussell-detail.jpg"), ("1231", "0331", "karlsaue-winter-schnee.jpg"),
+              ("0401", "1003", "wasserspiele-kaskaden.jpg"), ("1004", "1119", "blick-vom-herkules.jpg")]
+DEMNAECHST = [("2026-11-23", "2026-12-30", "23. Nov. bis 30. Dez.", "Weihnachtsmarkt", "weihnachtsmarkt-kassel"),
+              ("2027-02-27", "2027-03-07", "27. Feb. bis 7. März", "Frühjahrs-Ausstellung", "termine-kassel-2027"),
+              ("2027-05-01", "2027-10-03", "1. Mai bis 3. Okt.", "Wasserspiele im Bergpark", "wasserspiele-kassel"),
+              ("2027-05-14", "2027-05-15", "14. und 15. Mai", "Beleuchtete Wasserspiele", "beleuchtete-wasserspiele"),
+              ("2027-06-12", "2027-09-19", "12. Juni bis 19. Sept.", "documenta 16", "documenta-2027"),
+              ("2027-06-18", "2027-07-17", "18. Juni bis 17. Juli", "Kulturzelt an der Fulda", "termine-kassel-2027"),
+              ("2027-07-30", "2027-08-02", "30. Juli bis 2. Aug.", "Zissel", "zissel-kassel"),
+              ("2027-09-24", "2027-09-26", "24. bis 26. Sept.", "Kassel Marathon", "termine-kassel-2027"),
+              ("2027-11-04", "2027-11-13", "ab 4. Nov.", "Winterzauber", "winterzauber-kassel"),
+              ("2027-11-22", "2027-12-30", "ab 22. Nov.", "Weihnachtsmarkt", "weihnachtsmarkt-kassel")]
+# „Worauf hast du Lust?“: je Knopf vier Erlebnisse (Titel, Satz, Seite, Ort oder None, Bild, von, bis); das erste wird groß, gezeigt werden die ersten vier der Jahreszeit
+J = ("0101", "1231")
+WAHL = [
+    ("Zu zweit", [
+        ("Über der Stadt stehen", "Vom Herkules bis in die Innenstadt schauen.", "herkules-kassel", None, "herkules-achse-daemmerung.jpg", "1101", "0331"),
+        ("Über der Stadt stehen", "Vom Herkules bis in die Innenstadt schauen.", "herkules-kassel", None, "herkules-abendrot.jpg", "0401", "1031"),
+        ("Zwischen Lichtern bummeln", "Riesenrad, Glühwein, Lagerfeuer.", "weihnachtsmarkt-kassel", "markt", "weihnachtsmarkt-kassel.jpg", "1120", "1230"),
+        ("Am Wasser entlang schlendern", "Durch die Karlsaue, gleich neben der Innenstadt.", "orangerie-karlsaue", None, "karlsaue-wasserachse.jpg", "0401", "1031"),
+        ("In warmes Wasser sinken", "31 Grad, drinnen und draußen.", "kurhessen-therme", "therme", "kurhessen-therme-aussen.jpg", *J),
+        ("Rembrandt treffen", "Alte Meister im Schloss.", "schloss-wilhelmshoehe", "schloss", "schloss-wilhelmshoehe-nacht.jpg", *J),
+        ("Unter Palmen stehen", "Mitten im Winter, im Gewächshaus.", "kassel-im-winter", "gewaechs", "gewaechshaus-kamelien.jpg", "1101", "0331")]),
+    ("Mit Kindern", [
+        ("Eine Ritterburg erobern", "Türme, Zinnen und ein Burghof, mitten im Wald.", "loewenburg-kassel", "burg", "loewenburg-abendsonne.jpg", *J),
+        ("Dem Wasser folgen", "Vom Herkules bergab, alle laufen mit.", "wasserspiele-kassel", "wasser", "kaskaden-besucher.jpg", "0420", "1003"),
+        ("Lichter und Lagerfeuer", "Riesenrad und Märchenwald auf dem Weihnachtsmarkt.", "weihnachtsmarkt-kassel", "markt", "weihnachtsmarkt-kassel.jpg", "1120", "1230"),
+        ("Unter Sternen sitzen", "Bis zu 7.000 im Planetarium.", "planetarium-kassel", "planetarium", "orangerie-nacht.jpg", *J),
+        ("In Märchen stöbern", "Anfassen und ausprobieren.", "grimmwelt-kassel", "grimm", "kinder-und-hausmaerchen.jpg", *J),
+        ("Alles für Familien", "Ziele, Preise und Zeiten.", "kassel-mit-kindern", None, "himmelsstuermer.jpg", *J)]),
+    ("Bei Regen", [
+        ("Unter Sternen sitzen", "In der Orangerie geht das Licht aus, und über dir stehen bis zu 7.000 Sterne.", "planetarium-kassel", "planetarium", "orangerie-nacht.jpg", *J),
+        ("In warmes Wasser sinken", "31 Grad, drinnen und draußen.", "kurhessen-therme", "therme", "kurhessen-therme-aussen.jpg", *J),
+        ("Rembrandt treffen", "Alte Meister im Schloss.", "schloss-wilhelmshoehe", "schloss", "schloss-wilhelmshoehe-nacht.jpg", *J),
+        ("In Märchen stöbern", "Anfassen und ausprobieren.", "grimmwelt-kassel", "grimm", "kinder-und-hausmaerchen.jpg", *J)]),
+    ("Raus ins Grüne", [
+        ("Den Kopf frei laufen", "Alte Bäume, stille Wege, Welterbe: der Bergpark Wilhelmshöhe.", "bergpark-wilhelmshoehe", None, "sichelbachbecken-wintersonne.jpg", "1101", "0331"),
+        ("Den Kopf frei laufen", "Alte Bäume, stille Wege, Welterbe: der Bergpark Wilhelmshöhe.", "bergpark-wilhelmshoehe", None, "herkules-abendhimmel-teich.jpg", "0401", "1031"),
+        ("Dem Wasser folgen", "Vom Herkules bergab, alle laufen mit.", "wasserspiele-kassel", "wasser", "kaskaden-besucher.jpg", "0420", "1003"),
+        ("Die ganze Stadt sehen", "Die schönsten Aussichten.", "aussichtspunkte-kassel", None, "herkules-achse-daemmerung.jpg", "1101", "0331"),
+        ("Durch den Wald wandern", "Rundwege ab 2 Kilometern.", "habichtswald-wandern", None, "kassel-steig-markierung-herkules.jpg", *J),
+        ("Durch die Karlsaue", "Ein weiter Park an der Fulda.", "orangerie-karlsaue", None, "karlsaue-winter-schnee.jpg", "1101", "0331"),
+        ("Durch die Karlsaue", "Ein weiter Park an der Fulda.", "orangerie-karlsaue", None, "karlsaue-wasserachse.jpg", "0401", "1031")]),
+    ("Mit Hund", [
+        ("Zusammen durch den Bergpark", "An der kurzen Leine darf er mit.", "bergpark-wilhelmshoehe", None, "sichelbachbecken-wintersonne.jpg", "1101", "0331"),
+        ("Zusammen durch den Bergpark", "An der kurzen Leine darf er mit.", "bergpark-wilhelmshoehe", None, "herkules-abendhimmel-teich.jpg", "0401", "1031"),
+        ("Wiesen und Wasser", "Die Karlsaue, an der kurzen Leine.", "orangerie-karlsaue", None, "karlsaue-spaziergang-hund.jpg", *J),
+        ("Lange Runden im Wald", "2 bis 18 Kilometer.", "habichtswald-wandern", None, "kassel-steig-markierung-herkules.jpg", *J),
+        ("Wo er mit darf", "In Bus und Tram fährt er kostenlos.", "kassel-mit-hund", None, "fulda-spitzhacke.jpg", *J)]),
+    ("Ganzes Wochenende", [
+        ("Zwei Tage, ein Plan", "Samstag die Innenstadt, Sonntag der Bergpark.", "kassel-wochenende", None, "schloss-wilhelmshoehe-nacht.jpg", *J),
+        ("Das Beste zuerst", "Was du gesehen haben solltest.", "kassel-sehenswuerdigkeiten", None, "loewenburg-abendsonne.jpg", *J),
+        ("Das alte Kassel finden", "Türme, Gassen, Markthalle.", "kassel-altstadt", None, "martinskirche-kassel.jpg", *J),
+        ("Gut schlafen", "Welcher Stadtteil zu dir passt.", "uebernachten-kassel", None, "vorderer-westen-goethestern.jpg", *J)]),
+]
+# Tagesplan: (Überschrift, Satz, [(Zeit, Titel, Satz, Seite, Bild, bis oder None)])
+TAG_WINTER = ("Ein Wintertag in Kassel", "Geht dienstags bis sonntags. Über Weihnachten und den Jahreswechsel gelten andere Zeiten.",
+              [("10 Uhr", "Rembrandt im Schloss", "Drinnen hängen die alten Meister, draußen liegt der Bergpark.", "schloss-wilhelmshoehe", "schloss-wilhelmshoehe.jpg", None),
+               ("13 Uhr", "Kamelien im Gewächshaus", "Auch Orchideen und Palmen stehen hier im Warmen. Das Tagesticket vom Schloss gilt mit.", "kassel-im-winter", "gewaechshaus-kamelien.jpg", None),
+               ("14.30 Uhr", "Ab ins warme Wasser", "Die Kurhessen-Therme liegt am Rand des Parks.", "kurhessen-therme", "kurhessen-therme-aussen.jpg", None),
+               ("18 Uhr", "Lichter in der Innenstadt", "Auf dem Königsplatz seilt sich der Weihnachtsmann vom City Point ab.", "weihnachtsmarkt-kassel", "weihnachtsmarkt-kassel.jpg", "2026-12-23")])
+TAG_WASSER = ("Ein Wasserspieltag im Bergpark", "Mittwochs, sonntags und feiertags vom 1. Mai bis 3. Oktober.",
+              [("10 Uhr", "Schloss Wilhelmshöhe", "Alte Meister, bevor der Park voll wird.", "schloss-wilhelmshoehe", "schloss-wilhelmshoehe.jpg", None),
+               ("14.30 Uhr", "Start am Herkules", "Das Wasser läuft los, du wanderst mit ihm bergab.", "wasserspiele-kassel", "wasserspiele-kaskaden.jpg", None),
+               ("15.20 Uhr", "Teufelsbrücke", "Die dritte Station nach Kaskaden und Steinhöfer Wasserfall.", "wasserspiele-kassel", "teufelsbruecke.jpg", None),
+               ("15.45 Uhr", "Große Fontäne", "Das Finale. Wer nah dran steht, wird nass.", "wasserspiele-kassel", "grosse-fontaene.jpg", None)])
+
+
+def wasser_js():
+    return json.dumps([f"2027-{m:02d}-{t:02d}" for m, tage in kalender.WASSERSPIELTAGE.items() for t in tage])
+
+
+def zur_zeit(reihe, md):
+    for r in reihe:
+        if (r[0] <= md <= r[1]) if r[0] <= r[1] else (md >= r[0] or md <= r[1]):
+            return r
+    return reihe[0]
+
+
+def gilt(von, bis, md):
+    return von <= md <= bis if von <= bis else md >= von or md <= bis
+
+
+def vorschau(datei):
+    """Winzige Fassung des Fotos als Platzhalter, damit die Bühne beim Laden nicht schwarz ist."""
+    r = subprocess.run(["cwebp", "-quiet", "-q", "30", "-resize", "24", "0", str(WURZEL / "bilder" / datei), "-o", "-"], capture_output=True)
+    return "data:image/webp;base64," + base64.b64encode(r.stdout).decode() if r.returncode == 0 else ""
+
+
+def knoepfe(alle, md):
+    """„Worauf hast du Lust?“ mit Knöpfen: antippen, vier große Fotos mit passenden Erlebnissen."""
+    def bild(i, gross):
+        t, satz, s, ort, b, *_ = i
+        st = Path(b).stem
+        live = f'<span class="live" data-lust="{ort}" hidden></span>' if ort else ""
+        return (f'<li class="idee m-{st}"><a href="{s}/"><img src="bilder/{st}.webp" srcset="bilder/{st}-600.webp 600w, bilder/{st}.webp 1200w" '
+                f'sizes="{"(max-width:760px) 100vw, 50vw" if gross else "(max-width:760px) 50vw, 25vw"}" alt="{html.escape(BILDNACHWEIS.get(b, {}).get("alt", ""))}" '
+                f'width="1200" height="800" loading="lazy" decoding="async" style="background-image:url({vorschau(b)})"><span class="txt">{live}<b>{html.escape(t)}</b><span class="dazu">{html.escape(satz)}</span></span></a></li>')
+    k, f = [], []
+    for n, (name, ideen) in enumerate(WAHL):
+        da = [i for i in ideen if i[2] in alle and gilt(i[5], i[6], md)][:4]
+        k.append(f'<button type="button" aria-pressed="{"true" if n == 0 else "false"}" aria-controls="wahl-{n}">{name}</button>')
+        f.append(f'<div class="wahl-feld" id="wahl-{n}"><h3>{name}</h3><ul>{"".join(bild(i, j == 0) for j, i in enumerate(da))}</ul></div>')
+    return f'<section class="wahl"><div class="breite"><h2>Worauf hast du Lust?</h2><div class="wahl-knoepfe">{"".join(k)}</div></div>{"".join(f)}</section>'
+
+
+def polaroid_link(s, alle, titel=None):
+    m = alle[s]
+    return f"""<li><a href="{s}/"><figure class="polaroid"><img src="bilder/{Path(m["bild"]).stem}-600.webp" alt="{html.escape(BILDNACHWEIS.get(m["bild"], {}).get("alt", ""))}" width="600" height="450" loading="lazy"><figcaption>{html.escape(titel or m.get("kurz", s))}</figcaption></figure></a></li>"""
+
+
 def startseite(meta, h1_text, lede, rest, alle):
-    dias, reiter = [], []
-    for nr, (s, dach, frage, knopf) in enumerate([d for d in START_DIAS if d[0] in alle and alle[d[0]].get("bild")]):
-        m = alle[s]
-        titel = html.escape(frage)
-        dias.append(f"""<div class="dia{' an' if nr == 0 else ''}">{titelbild_tag(m["bild"], "", ' fetchpriority="high"' if nr == 0 else ' loading="lazy"')}
-<div class="text"><div class="breite"><div class="dach">{html.escape(dach)}</div><p class="gross">{titel}</p><a class="knopf" href="{s}/">{html.escape(knopf)}</a></div></div></div>""")
-        reiter.append(f'<button type="button"{" class=\"an\"" if nr == 0 else ""} aria-label="{html.escape(m.get("kurz", s))}"><img src="bilder/{Path(m["bild"]).stem}-600.webp" alt="{html.escape(BILDNACHWEIS.get(m["bild"], {}).get("alt", ""))}" width="240" height="180" loading="lazy"><span class="cap">{html.escape(m.get("kurz", s))}</span><span class="balken"><i></i></span></button>')
-    buehne = f"""<section class="buehne" aria-label="Aktuelle Themen">{"".join(dias)}
-<div class="reiter"><div class="breite">{"".join(reiter)}</div></div></section>""" if dias else ""
-    stapel = f"""<div class="stapel"><figure class="polaroid">{titelbild_tag(EIGEN_BILD, "", ' decoding="async"')}<figcaption>Blick vom Herkules</figcaption></figure>
-<div class="zettel notiz"><b class="marke">Mein Lieblingsmoment</b><p>Wenn um 15.45 Uhr die Große Fontäne hochgeht und alle, die sich zu nah ans Wasser gestellt haben, plötzlich nass werden.</p><span class="unterschrift">Aaron</span></div></div>"""
-    alle_artikel = [s for s, m in alle.items() if m.get("art", "artikel") == "artikel" and s != "index"]
-    vorhaben = []
-    for titel, satz, haupt, mehr in VORHABEN:
-        m = alle.get(haupt)
-        if not m or not m.get("bild"):
-            continue
-        links = "".join(f'<li><a href="{s}/">{html.escape(alle[s].get("kurz", s))}</a></li>' for s in mehr if s in alle)
-        vorhaben.append(f"""<div class="vorhaben"><a href="{haupt}/"><figure class="polaroid"><img src="bilder/{Path(m["bild"]).stem}-600.webp" alt="{html.escape(BILDNACHWEIS.get(m["bild"], {}).get("alt", ""))}" width="1200" height="900" loading="lazy"><figcaption>{html.escape(titel)}</figcaption></figure></a>
-<p>{html.escape(satz)}</p><ul>{links}</ul></div>""")
-    vorhaben_html = f"""<section class="breite" style="padding-top:24px"><div class="mitte"><h2>Was hast du vor?</h2></div><div class="vorhaben-raster">{"".join(vorhaben)}</div></section>""" if vorhaben else ""
     heute = date.today()
     md = heute.strftime("%m%d")
-    aktuell_html = ""
-    for von, bis, jahr, s, dach, satz in AKTUELL:
-        drin = (von <= md <= bis) if von <= bis else (md >= von or md <= bis)
-        if drin and (jahr is None or jahr == heute.year) and s in alle and alle[s].get("bild"):
-            m = alle[s]
-            aktuell_html = f"""<section class="breite aktuell"><figure class="polaroid">{titelbild_tag(m["bild"], "", ' loading="lazy"')}<figcaption>{html.escape(m.get("kurz", ""))}</figcaption></figure>
-<div class="zettel"><b class="marke">{html.escape(dach)}</b><p class="gross-zettel">{html.escape(m["titel"].split(":")[0])}</p><p>{html.escape(satz)}</p><a class="mehr" href="{s}/">Alles dazu lesen</a></div></section>"""
-            break
-    skript = """<script>(function(){var d=[].slice.call(document.querySelectorAll('.dia')),b=[].slice.call(document.querySelectorAll('.reiter button')),i=0,t;if(d.length<2)return;function z(n){d[i].classList.remove('an');b[i].classList.remove('an');i=n;d[i].classList.add('an');b.forEach(function(x,k){x.classList.toggle('vorbei',k<i)});void b[i].offsetWidth;b[i].classList.add('an');clearTimeout(t);t=setTimeout(function(){z((i+1)%d.length)},matchMedia('(max-width:760px)').matches?4500:7000)}b.forEach(function(x,k){x.onclick=function(){z(k)}});var s=document.querySelector('.buehne'),x0=null;s.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});s.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>40)z((i+(dx<0?1:d.length-1))%d.length)},{passive:true});z(0)})();</script>"""
-    return f"""{buehne}
-<main id="inhalt">
-<section class="breite start-intro"><div><h1>{h1_text}</h1><p class="lede">{lede}</p></div>{stapel}</section>
-{vorhaben_html}
+    bild = zur_zeit(START_BILD, md)[2]
+    zeilen = "".join(f'<li data-ort="{o}"{" data-saison" if sa else ""}><a href="{s}/"><span class="name">{html.escape(n)}</span><span class="wann">{HEUTE_FEST[o]}</span></a></li>'
+                     for o, n, s, sa in HEUTE if s in alle)
+    tag_titel, tag_satz, stationen = TAG_WINTER if md >= "1101" or md <= "0331" else TAG_WASSER
+    stationen_html = "".join(f"""<li{f' data-bis="{bis}"' if bis else ""}><a href="{s}/"><img src="bilder/{Path(b).stem}-600.webp" alt="{html.escape(BILDNACHWEIS.get(b, {}).get("alt", ""))}" width="600" height="450" loading="lazy"><span class="zeit">{z}</span><h3>{html.escape(t)}</h3></a><p>{html.escape(satz)}</p></li>"""
+                             for z, t, satz, s, b, bis in stationen if s in alle and (bis is None or bis >= heute.isoformat()))
+    kommt = "".join(f'<li data-von="{von}" data-bis="{bis}"><a href="{s}/"><span class="datum">{html.escape(d)}</span><b>{html.escape(t)}</b><span class="noch"></span></a></li>'
+                    for von, bis, d, t, s in DEMNAECHST if s in alle and bis >= heute.isoformat())
+    artikel = [s for s, m in alle.items() if m.get("art", "artikel") == "artikel" and s != "index"]
+    gruppen, drin = [], set()
+    for t, l in MENUE_GRUPPEN:
+        kopf = {"Bergpark & Wasserspiele": ["bergpark-wilhelmshoehe", "wasserspiele-kassel"], "Anreise & Parken": ["parken-bergpark-wilhelmshoehe"],
+                "Übernachten & Wochenende": ["uebernachten-kassel"], "Feste & Jahreszeiten": ["documenta-2027", "documenta-gruppe"]}.get(t, [])
+        gruppen.append((t, [s for s in kopf + l if s in artikel]))
+        drin |= set(gruppen[-1][1])
+    rest_s = [s for s in artikel if s not in drin]
+    if rest_s:
+        gruppen.append(("Weitere Themen", rest_s))
+    register = "".join(f'<div><h3>{html.escape(t)}</h3><ul>{"".join(f"<li><a href=\"{s}/\">{html.escape(alle[s].get("kurz", s))}</a></li>" for s in l)}</ul></div>' for t, l in gruppen)
+    wasser = wasser_js()
+    skript = (WURZEL / "vorlage" / "heute.js").read_text() + (WURZEL / "vorlage" / "lust.js").read_text()
+    return f"""<main id="inhalt">
+<section class="start-kopf">{titelbild_tag(bild, "", ' fetchpriority="high"')}
+<div class="breite"><div class="start-titel"><h1>{h1_text}</h1><p>{lede}</p></div>
+<div class="heute"><h2>Jetzt in Kassel</h2><p class="heute-tag">Übliche Öffnungszeiten</p><ul>{zeilen}</ul>
+<button class="heute-mehr" type="button" aria-expanded="false">Alle Ziele anzeigen</button></div></div></section>
+{knoepfe(alle, md)}
+<section class="tagesplan"><div class="breite"><h2>{html.escape(tag_titel)}</h2><p>{html.escape(tag_satz)}</p><ol>{stationen_html}</ol></div></section>
+<section class="breite demnaechst"><div><h2>Das kommt in Kassel</h2><p>Alle Termine 2027 gibt es auch als Kalender fürs Handy.</p><a class="knopf" href="termine-kassel-2027/">Termine 2027 ansehen</a></div><ol>{kommt}</ol></section>
 <section class="breite start-eigen">{eigenwerbung("index", "", quer=True)}</section>
-{aktuell_html}
-<section class="breite" style="padding-top:72px"><div class="mitte"><h2>Alle Ratgeber</h2></div>{karten(alle_artikel, alle, "")}</section>
+<section class="breite register"><h2>Alle Ratgeber</h2><div>{register}</div></section>
 </main>
-{skript}"""
+<script>window.KK_WASSER={wasser};{skript}</script>"""
 
 
 BILDNACHWEIS = {}
@@ -899,7 +1016,7 @@ def main():
         seiten["bildnachweise"] = ({"titel": "Bildnachweise | Kasselkenner", "beschreibung": "Urheber, Lizenzen und Quellen aller Fotos auf kasselkenner.de. Die Fotos sind zugeschnitten, verkleinert und umgewandelt.",
                                     "slug": "bildnachweise", "art": "rechtliches", "eigenwerbung": "nein", "sitemap": "nein"}, rumpf)
     alle = {s: m for s, (m, _) in seiten.items()}
-    benutzt = {m["bild"] for m in alle.values() if m.get("bild")} | {EIGEN_BILD} | {w[1] for w in WOHNUNG.values()} | {u[0] for u in UEBERSICHT_FOTO.values()} | \
+    benutzt = {m["bild"] for m in alle.values() if m.get("bild")} | {EIGEN_BILD} | {r[2] for r in START_BILD} | {i[4] for w in WAHL for i in w[1]} | {st[4] for tg in (TAG_WINTER, TAG_WASSER) for st in tg[2]} | {w[1] for w in WOHNUNG.values()} | {u[0] for u in UEBERSICHT_FOTO.values()} | \
         {b for _, r in seiten.values() for b in re.findall(r"^!\[[^\]]*\]\(([^)\s]+)\)", r, re.M)}
     bilder_kopieren(benutzt)  # vorab, damit Bildmaße für og:image und JSON-LD bekannt sind
     for slug, (meta, rumpf) in seiten.items():
@@ -923,6 +1040,8 @@ def main():
             text = text.replace("</body>", FORTSCHRITT_JS + "\n</body>", 1)
         if 'class="menue"' in text:
             text = text.replace("</body>", MENUE_JS + "\n</body>", 1)
+        if "data-jetzt=" in text:
+            text = text.replace("</body>", f"<script>window.KK_WASSER={wasser_js()};{(WURZEL / 'vorlage' / 'heute.js').read_text()}</script>\n</body>", 1)
         if 'class="strecke"' in text:
             text = text.replace("</body>", STRECKE_JS + "\n</body>", 1)
         if ZAEHLER and slug != "404":
