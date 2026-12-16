@@ -53,6 +53,8 @@ Eine Ausnahme kennen viele nicht: Im Anrufsammeltaxi darf ein Hund nur in der Tr
 | Ausstellungsgebäude der documenta | nein, nur Assistenzhunde |
 | Kurhessen-Therme | nein |
 
+Im Umland darf dein Hund mit in den [Tierpark Sababurg](/tierpark-sababurg/), auf den [Dörnberg](/doernberg/) und an zwei Hundestrände am [Diemelsee](/diemelsee/).
+
 Die Weinbergterrassen sind täglich von 8 bis 19.30 Uhr, im Winter geschlossen. Der [Winterzauber](/winterzauber-kassel/) läuft 2027 vom 4. bis 7. und vom 11. bis 13. November. Für die [documenta 2027](/documenta-2027/) plan ein, dass der Hund in den Ausstellungshäusern nicht dabei sein kann.
 
 ## Häufige Fragen

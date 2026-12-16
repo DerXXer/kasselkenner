@@ -73,7 +73,7 @@ Wie sich das gut auf zwei Tage verteilt, steht unter [Kassel am Wochenende](/kas
 
 ### Welche Ausflugsziele gibt es in Kassel?
 
-Die großen Ausflugsziele sind der [Bergpark Wilhelmshöhe](/bergpark-wilhelmshoehe/) mit [Herkules](/herkules-kassel/), [Löwenburg](/loewenburg-kassel/) und [Schloss](/schloss-wilhelmshoehe/), die Karlsaue mit der [Orangerie](/orangerie-karlsaue/) und die [Grimmwelt](/grimmwelt-kassel/). Wer raus ins Grüne will, wandert im [Habichtswald](/habichtswald-wandern/) gleich hinter dem Herkules oder auf dem [Kassel-Steig](/kassel-steig-bus-tram/) einmal rund um die Stadt, und an Regentagen wartet die [Kurhessen-Therme](/kurhessen-therme/). Mit Kindern helfen die Tipps unter [Kassel mit Kindern](/kassel-mit-kindern/).
+Die großen Ausflugsziele sind der [Bergpark Wilhelmshöhe](/bergpark-wilhelmshoehe/) mit [Herkules](/herkules-kassel/), [Löwenburg](/loewenburg-kassel/) und [Schloss](/schloss-wilhelmshoehe/), die Karlsaue mit der [Orangerie](/orangerie-karlsaue/) und die [Grimmwelt](/grimmwelt-kassel/). Wer raus ins Grüne will, wandert im [Habichtswald](/habichtswald-wandern/) gleich hinter dem Herkules oder auf dem [Kassel-Steig](/kassel-steig-bus-tram/) einmal rund um die Stadt, und an Regentagen wartet die [Kurhessen-Therme](/kurhessen-therme/). Mit Kindern helfen die Tipps unter [Kassel mit Kindern](/kassel-mit-kindern/). Für einen Tag im Umland lohnen sich der [Edersee](/edersee-atlantis/), der [Dörnberg](/doernberg/) und zehn weitere Ziele, alle unter [Ausflugsziele in Nordhessen](/ausflugsziele-nordhessen/).
 
 ### Was ist das Besondere an Kassel?
 
