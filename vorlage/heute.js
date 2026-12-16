@@ -37,6 +37,7 @@ function lage(k,d,min){var z=ZEIT[k](d);if(z==='frag')return {r:2,t:'heute Sonde
  var n=naechster(k,d);return {r:3,t:n?'wieder '+n:'derzeit zu'}}
 function jetzt(){var p={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Berlin',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=+x.value});return {d:T(p.year,p.month,p.day),min:p.hour*60+p.minute}}
 function malen(n){
+ [].forEach.call(document.querySelectorAll('[data-lust]'),function(e){var l=lage(e.getAttribute('data-lust'),n.d,n.min);e.className='live r'+l.r;e.textContent=l.r===0?'Jetzt '+l.t:l.t.charAt(0).toUpperCase()+l.t.slice(1);e.hidden=false;e.closest('.idee').setAttribute('data-rang',l.r)});
  [].forEach.call(document.querySelectorAll('[data-jetzt]'),function(e){var o=e.getAttribute('data-jetzt'),l=lage(o,n.d,n.min),zu=o==='wasser'?'Gerade Pause':o==='herkules'?'Plattform gerade zu':'Gerade zu';e.className='jetzt r'+l.r;e.textContent=l.r===0?'Jetzt '+l.t:l.r===3?(l.t==='derzeit zu'?zu:zu+', '+l.t):l.t.charAt(0).toUpperCase()+l.t.slice(1);e.hidden=false});
  var tafel=document.querySelector('.heute');if(!tafel)return;
  tafel.querySelector('.heute-tag').textContent=WTL[wt(n.d)]+', '+n.d.getUTCDate()+'. '+MO[n.d.getUTCMonth()];
