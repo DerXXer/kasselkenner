@@ -383,7 +383,7 @@ def guide_seite(meta, h1_text, lede, rest, alle, tiefe, stand):
     held = f"""<section class="g-titel{'' if bild else ' ohne-bild'}">{guide_foto(bild + lage, tiefe, '(max-width:760px) 180vw, 100vw', ' fetchpriority="high"') if bild else ''}
 <div class="g-text"><div class="krumen"><a href="{tiefe}">Start</a> / {html.escape(meta.get("kurz", ""))}</div>{h1}<div class="marken">{kern}{marken}</div></div>
 </section>"""
-    fakten = (f'<section class="g-fakten n{len(blick)}" id="blick" aria-label="Auf einen Blick"><dl>' +
+    fakten = (f'<section class="g-fakten{ton(slug)}" id="blick" aria-label="Auf einen Blick"><dl>' +
               "".join(f"<div><dt>{html.escape(k)}</dt><dd>{inline(v)}</dd></div>" for k, v in blick) + "</dl></section>") if blick else ""
     autor = (f'<div class="autor"><img class="kreis" src="{tiefe}aaron-160.webp" alt="" width="42" height="42"><div><a href="{tiefe}ueber-uns/"><strong>Aaron Schiele</strong></a><br>'
              f'geprüft am <time datetime="{stand}">{date.fromisoformat(stand).strftime("%d.%m.%Y")}</time></div></div>')
@@ -401,18 +401,30 @@ def guide_seite(meta, h1_text, lede, rest, alle, tiefe, stand):
     return f"""{held}
 {sprungleiste(meta, rest, fakten)}
 <main id="inhalt">
-{fakten}
-<section class="g-start"><div class="g-einstieg">{f'<p class="lede">{lede}</p>' if lede else ''}{autor}</div></section>
+<div class="g-auftakt">{fakten}
+<section class="g-start"><div class="g-einstieg">{f'<p class="lede">{lede}</p>' if lede else ''}{autor}</div></section></div>
 {teile}
 {weiter}
 {f'<div class="g-quellen">{quellen.group(0)}</div>' if quellen else ''}
 </main>"""
 
 
+# Farbe von Faktenfeld und Kasten nach dem Thema, sonst Weinrot (Aaron, 16.12.2026)
+TON = {s: f" {f}" for f, seiten_ in {
+    "nacht": "kassel-im-winter weihnachtsmarkt-kassel winterzauber-kassel planetarium-kassel beleuchtete-wasserspiele wasserspiele-kassel "
+             "steinhoefer-wasserfall kurhessen-therme zissel-kassel kassel-bei-regen",
+    "wald": "bergpark-wilhelmshoehe herkules-kassel habichtswald-wandern kassel-im-fruehling kassel-mit-hund kassel-steig-bus-tram "
+            "kletterwald-kassel tierpark-sababurg aussichtspunkte-kassel orangerie-karlsaue bad-wilhelmshoehe parken-bergpark-wilhelmshoehe"}.items() for s in seiten_.split()}
+
+
+def ton(slug):
+    return TON.get(slug, "")
+
+
 def guide_werbung(slug, tiefe):
     _, titel, satz, tipp, _, _, seite_, bild, unterschrift = empfehlung(slug)
     href, rel = eigen_link(slug, tiefe, "kasten")
-    return (f'<aside class="g-eigen" aria-label="In eigener Sache">{guide_foto(KASTEN_FOTO.get(slug, bild), tiefe, "(max-width:899px) 110vw, 60vw")}<div class="k"><p class="etikett">In eigener Sache, Wohnen am Bergpark</p>'
+    return (f'<aside class="g-eigen{ton(slug)}" aria-label="In eigener Sache">{guide_foto(KASTEN_FOTO.get(slug, bild), tiefe, "(max-width:899px) 110vw, 60vw")}<div class="k"><p class="etikett">In eigener Sache, Wohnen am Bergpark</p>'
             f'<h2>{titel}</h2><p>{satz}</p><p>{tipp}</p><a class="knopf" href="{href}"{rel}>{"Wohnung ansehen" if seite_ else "Wohnungen ansehen"}</a></div></aside>')
 
 
