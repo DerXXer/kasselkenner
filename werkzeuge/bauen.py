@@ -328,7 +328,7 @@ def klappen(rumpf):
     for x in teile:
         zeile = next((f for f in frei if f in x), "")  # Einzeiler steht offen hinter der Frage, zu der er gehört
         h3, _, text = x.replace(zeile, "").partition("</h3>") if zeile else x.partition("</h3>")
-        aus.append(f'<details class="g-klapp"><summary>{h3}</h3></summary><div>{text}</div></details>{zeile}')
+        aus.append(f'<details class="g-klapp{" erst" if len(aus) == 1 else ""}"{" open" if len(aus) == 1 else ""}><summary>{h3}</h3></summary><div>{text}</div></details>{zeile}')
     return "\n".join(aus)
 
 
@@ -370,7 +370,7 @@ def guide_seite(meta, h1_text, lede, rest, alle, tiefe, stand):
     werbung = meta.get("eigenwerbung", "ja") == "ja"
     if "@@EIGEN@@" in rest:
         href, rel = eigen_link(slug, tiefe, "kachel")
-        rest = rest.replace("@@EIGEN@@", f'<span class="etikett">In eigener Sache, Wohnen am Bergpark</span><a href="{href}"{rel}>{"Wohnung ansehen" if empfehlung(slug)[6] else "Wohnungen ansehen"}</a>')
+        rest = rest.replace("@@EIGEN@@", f'<span class="etikett">In eigener Sache, Wohnen am Bergpark</span><a href="{href}"{rel}>{wohnung_knopf(slug)}</a>')
     elif werbung and slug not in OHNE_ZEILE:
         rest = zeile_einfuegen(rest, slug, tiefe)
     vorn, _, hinten = h1_text.partition(": ")
@@ -388,7 +388,7 @@ def guide_seite(meta, h1_text, lede, rest, alle, tiefe, stand):
     doppel = ""
     if meta.get("vergleich"):  # zweites Foto im Titel, die Kante dazwischen lässt sich ziehen
         zweit, wort_a, wort_b = [x.strip() for x in meta["vergleich"].split("|")]
-        doppel = (f'<div class="t2">{guide_foto(zweit, tiefe, "(max-width:760px) 180vw, 100vw")}</div><span class="t2-griff" aria-hidden="true"></span>'
+        doppel = (f'<div class="t2">{guide_foto(zweit, tiefe, "(max-width:760px) 60vw, 100vw", ' loading="lazy" decoding="async" fetchpriority="low"')}</div><span class="t2-griff" aria-hidden="true"></span>'
                   f'<div class="t2-wahl" hidden><button type="button" aria-pressed="true">{html.escape(wort_a)}</button><button type="button" aria-pressed="false">{html.escape(wort_b)}</button></div>')
     held = f"""<section class="g-titel{'' if bild else ' ohne-bild'}{' doppel' if doppel else ''}">{guide_foto(bild + lage, tiefe, '(max-width:760px) 180vw, 100vw', ' fetchpriority="high"') if bild else ''}{doppel}
 <div class="g-text"><div class="krumen"><a href="{tiefe}">Start</a> / {html.escape(meta.get("kurz", ""))}</div>{h1}<div class="marken">{kern}{marken}</div></div>
@@ -742,12 +742,18 @@ addEventListener('load',function(){{setTimeout(w,120)}});setTimeout(w,600)}})();
 """
 
 
+def wohnung_knopf(slug):
+    """„Wohnung Löwenburg ansehen“ statt nur „Wohnung ansehen“: Der Leser weiß vor dem Klick, wo er landet."""
+    name = {"loewenburg": "Löwenburg", "herkules": "Herkules"}.get(empfehlung(slug)[5])
+    return f"Wohnung {name} ansehen" if name else "Wohnung ansehen" if empfehlung(slug)[6] else "Wohnungen ansehen"
+
+
 def eigen_zeile(slug, tiefe):
     """Schmaler Streifen „In eigener Sache“ früh im Text (Aaron, 16.11.2026)."""
     _, _, _, _, zeile, kurz, seite_, _, _ = empfehlung(slug)
     zeile = ZEILE_SEITE.get(slug, zeile)
     href, rel = eigen_link(slug, tiefe, "zeile")
-    knopf = "Wohnung ansehen" if seite_ else "Wohnungen ansehen"
+    knopf = wohnung_knopf(slug)
     return (f'<aside class="eigen-zeile" aria-label="In eigener Sache"><span class="etikett">In eigener Sache, Wohnen am Bergpark</span>'
             f'<p>{html.escape(zeile)}</p><a class="pille" href="{href}"{rel}>{knopf}</a></aside>')
 
@@ -756,6 +762,11 @@ def zeile_einfuegen(rest, slug, tiefe):
     """Einzeiler nach dem ersten Absatz hinter der zweiten Zwischenüberschrift; sonst nach etwa einem Drittel.
     Nur zwischen Blöcken der obersten Ebene, nie in Tabellen, FAQ oder Quellen."""
     bloecke = rest.split("\n")
+    if slug not in ZEILE_NACH:  # direkt nach dem Bedienelement: dort ist der Leser gerade beim Thema (16.12.2026)
+        spiel = next((i for i, b in enumerate(bloecke) if b.startswith('<section class="g-voll') and b.endswith("</section>")), None)
+        if spiel is not None:
+            bloecke.insert(spiel + 1, f'<section class="g-voll g-zeile">{eigen_zeile(slug, tiefe)}</section>')
+            return "\n".join(bloecke)
     def ok(i):  # Einfügen hinter Block i? Nicht hinter einem Satz mit Doppelpunkt, der Tabelle oder Liste einleitet (Prüfung 20.11.2026)
         return bloecke[i].startswith(("<p>", "<ul>", "<ol>")) and not bloecke[i].rstrip().endswith(":</p>")
     h2 = [i for i, b in enumerate(bloecke) if b.startswith("<h2 ")]
@@ -780,7 +791,7 @@ def zeile_einfuegen(rest, slug, tiefe):
 def eigenwerbung(slug, tiefe, quer=False):
     _, titel, satz, tipp, _, _, seite_, bild, unterschrift = empfehlung(slug)
     href, rel = eigen_link(slug, tiefe, "kasten")
-    knopf = "Wohnung ansehen" if seite_ else "Wohnungen ansehen"
+    knopf = wohnung_knopf(slug)
     return f"""<aside class="eigen{' quer' if quer else ''}" aria-label="In eigener Sache">
 <figure class="polaroid"><img src="{tiefe}bilder/{Path(bild).stem}-600.webp" alt="{html.escape(BILDNACHWEIS.get(bild, {}).get("alt", ""))}" width="1000" height="667" decoding="async"><figcaption>{unterschrift}</figcaption></figure>
 <div class="k"><p class="dach">In eigener Sache</p>
