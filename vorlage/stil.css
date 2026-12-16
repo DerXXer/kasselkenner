@@ -806,3 +806,7 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
 @media (max-width:599px){.g-momente li{height:min(max(430px,calc(100svh - var(--kopf) - var(--leiste))),128vw)}.g-momente .wort{top:44px;font-size:min(calc((92vw - 2*var(--rand))/(var(--l)*.53)),21vw)}}
 @media (min-width:900px){.g-titel .g1{font-size:min(calc((100vw - 2*var(--rand))/(var(--l)*.53)),6.8vw,96px)}}
 @media (prefers-reduced-motion:no-preference) and (max-width:899px){.g-titel>img{animation:none}}
+/* „Von Kassel aus“ auf den Ausflugsseiten */
+.g-ab dl{margin:0;border-top:2px solid var(--ton)}.g-ab dl div{padding:14px 0;border-bottom:1px solid var(--linie,#ddd6cc)}
+.g-ab dt{font:600 15px/1.35 "Instrument Sans",sans-serif;color:var(--ton);margin-bottom:3px}.g-ab dd{margin:0}
+@media(min-width:900px){.g-ab dl div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;align-items:baseline}.g-ab dt{margin:0}}

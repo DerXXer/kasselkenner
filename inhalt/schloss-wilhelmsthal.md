@@ -6,6 +6,7 @@ kurz: Schloss Wilhelmsthal
 bild: schloss-wilhelmsthal.jpg
 stand: 2026-12-16
 blick: Eintritt=8 Euro ~ unter 18 Jahren frei | Besichtigung=nur mit Führung ~ zur halben Stunde | Sommer=10 bis 17 Uhr ~ dienstags bis sonntags | Ab Kassel=rund 14 Kilometer
+abkassel: So viel Zeit=Ein halber Tag | Losfahren=Gegen 13 Uhr. Dann gehst du erst durch den Park und nimmst um 14.30 Uhr die Führung. | Passt dazu=Danach zum Abendlicht auf den [Dörnberg](/doernberg/). | Lieber nicht, wenn=es Montag ist, im Winter auch von Dienstag bis Donnerstag. Dann ist nur der Park offen.
 weiter: schloss-wilhelmshoehe, schloss-arolsen, doernberg
 ---
 # Schloss Wilhelmsthal: Rokoko im Grünen vor Kassel

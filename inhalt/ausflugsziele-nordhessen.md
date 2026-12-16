@@ -2,7 +2,7 @@
 titel: Ausflugsziele in Nordhessen: 18 Ideen ab Kassel
 beschreibung: 18 Ausflugsziele in Nordhessen im Vergleich: Entfernung ab Kassel, Eintritt und ob der Hund mit darf. Seen, Tierparks, Fachwerk, Schlösser und Berge.
 slug: ausflugsziele-nordhessen
-kurz: Ausflugsziele Nordhessen
+kurz: Alle Ausflugsziele
 bild: edersee-blick.jpg
 stand: 2026-12-16
 blick: Mit Kindern=Tierpark Sababurg ~ oder Wildpark Knüll | Kostenlos=Dörnberg ~ die Seen und die Fachwerkstädte | Mit Hund=Diemelsee ~ Sababurg, Dörnberg und Meißner | Bei Regen=Schlösser ~ Weser-Therme und Tropenhaus
@@ -10,7 +10,7 @@ weiter: edersee-atlantis, tierpark-sababurg, kassel-sehenswuerdigkeiten
 ---
 # Ausflugsziele in Nordhessen: 18 Ideen rund um Kassel
 
-Rund um Kassel liegen Stauseen, Tierparks, Schlösser, Berge und alte Fachwerkstädte, alle an einem Tag zu schaffen. Hier siehst du sie nebeneinander: wie weit es ist, was es kostet und für wen es passt. Wo ein Ziel verlinkt ist, findest du auf einer eigenen Seite alle Einzelheiten.
+Du bist ein paar Tage in Kassel und willst einen davon raus ins Grüne? Stauseen, Tierparks, Schlösser, Berge und alte Fachwerkstädte sind alle an einem Tag zu schaffen, abends bist du wieder zurück. Hier siehst du sie nebeneinander: wie weit es ist, was es kostet und für wen es passt. Wo ein Ziel verlinkt ist, findest du auf einer eigenen Seite alle Einzelheiten.
 
 :::umkreis Wie weit willst du fahren? | 30, 45, 60 | 45
 [Schloss Wilhelmsthal](/schloss-wilhelmsthal/) | 20 | 14 Kilometer, 8 Euro, unter 18 frei | schloss-wilhelmsthal.jpg

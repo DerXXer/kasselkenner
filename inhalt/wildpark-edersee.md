@@ -7,6 +7,7 @@ bild: wildpark-edersee-uhu.jpg
 bildlage: 35% 25%
 stand: 2026-12-16
 blick: Eintritt=9 Euro ~ Kinder 4,50 Euro | Familie=22 Euro | Geöffnet=9 bis 18 Uhr ~ April bis Oktober, jeden Tag | Flugschau=11 und 15 Uhr ~ April bis Oktober, Dienstag bis Sonntag | Parken=kostenlos | Hunde=nicht erlaubt
+abkassel: So viel Zeit=Ein halber Tag, mit dem Baumkronenweg ein ganzer | Losfahren=Um 9.45 Uhr. Dann bist du von April bis Oktober pünktlich zur Flugschau um 11 Uhr da, außer montags. | Passt dazu=Bei niedrigem Wasser die Ruinen von [Edersee-Atlantis](/edersee-atlantis/). | Lieber nicht, wenn=dein Hund mit zu den Tieren soll. Das geht im [Tierpark Sababurg](/tierpark-sababurg/).
 weiter: edersee-atlantis, tierpark-sababurg, wildpark-knuell
 ---
 # Wildpark Edersee: Wölfe, Luchse und Greifvögel über dem See

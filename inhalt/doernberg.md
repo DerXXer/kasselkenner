@@ -6,6 +6,7 @@ kurz: Dörnberg
 bild: doernberg-helfensteine.jpg
 stand: 2026-12-16
 blick: Eintritt=frei | Alpenpfad=5 Kilometer ~ etwa 1,5 Stunden | Große Runde=6,2 Kilometer ~ etwa 2 Stunden | Ab Kassel=rund 21 Kilometer
+abkassel: So viel Zeit=Ein halber Tag oder ein langer Feierabend | Losfahren=Gut drei Stunden vor Sonnenuntergang. Dann stehst du nach dem Alpenpfad im Abendlicht an den Felsen. | Passt dazu=Vorher die Führung im [Schloss Wilhelmsthal](/schloss-wilhelmsthal/). | Lieber nicht, wenn=du einen Kinderwagen schiebst. Nimm dann lieber den Park am Schloss Wilhelmsthal.
 weiter: habichtswald-wandern, aussichtspunkte-kassel, schloss-wilhelmsthal
 ---
 # Dörnberg: zu den Helfensteinen und über die Wacholderheide

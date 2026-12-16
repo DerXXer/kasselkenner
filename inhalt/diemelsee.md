@@ -6,6 +6,7 @@ kurz: Diemelsee
 bild: diemelsee-luftbild.jpg
 stand: 2026-12-16
 blick: Baden=Eintritt frei ~ an drei Strandbädern | Rundweg=12,7 Kilometer ~ etwa 3 Stunden | Parken=2,50 Euro ~ bis 4 Stunden, nur bargeldlos | Ab Kassel=rund 70 Kilometer
+abkassel: So viel Zeit=Ein ganzer Tag | Losfahren=Um 9 Uhr. Dann schaffst du vormittags den Rundweg und gehst nachmittags baden. | Passt dazu=Nichts weiter, der See füllt den Tag. | Lieber nicht, wenn=du nur baden willst. Zum [Twistesee](/twistesee/) fährst du je Strecke 25 Minuten kürzer.
 weiter: twistesee, skywalk-willingen, edersee-atlantis
 ---
 # Diemelsee: Baden, wandern und Boot fahren zwischen den Bergen

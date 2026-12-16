@@ -6,6 +6,7 @@ kurz: Hoher Meißner
 bild: hoher-meissner-frau-holle-teich.jpg
 stand: 2026-12-16
 blick: Höhe=rund 751 Meter | Große Runde=13,7 Kilometer ~ gut 4 Stunden, Weg P1 | Bus=Linie 290 ~ bis Schwalbenthal | Ab Kassel=rund 40 Kilometer
+abkassel: So viel Zeit=Ein halber Tag für den Teich, ein ganzer für die große Runde | Losfahren=Für die große Runde um 9 Uhr. Dann bist du am Nachmittag wieder in Kassel. | Passt dazu=Eine Einkehr am Berg. Ruf vorher kurz an, ob offen ist. | Lieber nicht, wenn=du nur eine kurze Wanderung suchst. Dafür liegt der [Dörnberg](/doernberg/) näher.
 weiter: doernberg, habichtswald-wandern, ausflugsziele-nordhessen
 ---
 # Hoher Meißner: wandern auf dem Berg der Frau Holle

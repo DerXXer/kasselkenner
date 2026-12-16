@@ -7,6 +7,7 @@ bild: tierpark-sababurg-wisent.jpg
 bildlage: 30% 12%
 stand: 2026-12-16
 blick: Eintritt=12 Euro ~ Kinder 7,50 Euro | Familie=31 Euro | Geöffnet=täglich ~ April bis September 8 bis 18 Uhr | Flugschau=ab März ~ bis November, außer montags | Parken=kostenlos | Hunde=frei ~ an der Leine
+abkassel: So viel Zeit=Ein ganzer Tag | Losfahren=Um 9.30 Uhr. Dann siehst du um 10.30 Uhr die Pinguine beim Fressen und um 11.30 Uhr die Flugschau. | Passt dazu=Nichts weiter, der Park füllt den Tag. Dein Hund darf mit. | Lieber nicht, wenn=du wegen der Flugschau kommst und es Montag ist. Von Dezember bis Februar macht sie ganz Pause.
 weiter: ausflugsziele-nordhessen, wildpark-edersee, kassel-mit-hund
 ---
 # Tierpark Sababurg: Wisente, Wölfe und Adler im Reinhardswald

@@ -6,6 +6,7 @@ kurz: Twistesee
 bild: twistesee-cafe.jpg
 stand: 2026-12-16
 blick: Strandbad=Eintritt frei | Rundweg=rund 7 Kilometer ~ autofrei | Badezeit=ab Mai ~ bis September | Ab Kassel=rund 44 Kilometer
+abkassel: So viel Zeit=Ein ganzer Sommertag, für den Rundweg reicht ein halber | Losfahren=Im Juli und August um 9.15 Uhr. Dann bist du zum Frühstück im Strandcafé da. | Passt dazu=Vormittags das [Schloss Arolsen](/schloss-arolsen/), nachmittags der See. | Lieber nicht, wenn=du im Winter ohne Auto unterwegs bist. Der Bus zum See fährt nur von April bis Oktober.
 weiter: schloss-arolsen, diemelsee, kassel-mit-kindern
 ---
 # Twistesee: Sandstrand und Rundweg bei Bad Arolsen
