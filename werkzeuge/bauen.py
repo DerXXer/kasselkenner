@@ -383,7 +383,7 @@ def guide_seite(meta, h1_text, lede, rest, alle, tiefe, stand):
     held = f"""<section class="g-titel{'' if bild else ' ohne-bild'}">{guide_foto(bild + lage, tiefe, '(max-width:760px) 180vw, 100vw', ' fetchpriority="high"') if bild else ''}
 <div class="g-text"><div class="krumen"><a href="{tiefe}">Start</a> / {html.escape(meta.get("kurz", ""))}</div>{h1}<div class="marken">{kern}{marken}</div></div>
 </section>"""
-    fakten = ('<section class="g-fakten" id="blick" aria-label="Auf einen Blick"><dl>' +
+    fakten = (f'<section class="g-fakten n{len(blick)}" id="blick" aria-label="Auf einen Blick"><dl>' +
               "".join(f"<div><dt>{html.escape(k)}</dt><dd>{inline(v)}</dd></div>" for k, v in blick) + "</dl></section>") if blick else ""
     autor = (f'<div class="autor"><img class="kreis" src="{tiefe}aaron-160.webp" alt="" width="42" height="42"><div><a href="{tiefe}ueber-uns/"><strong>Aaron Schiele</strong></a><br>'
              f'geprüft am <time datetime="{stand}">{date.fromisoformat(stand).strftime("%d.%m.%Y")}</time></div></div>')
@@ -412,7 +412,7 @@ def guide_seite(meta, h1_text, lede, rest, alle, tiefe, stand):
 def guide_werbung(slug, tiefe):
     _, titel, satz, tipp, _, _, seite_, bild, unterschrift = empfehlung(slug)
     href, rel = eigen_link(slug, tiefe, "kasten")
-    return (f'<aside class="g-eigen" aria-label="In eigener Sache">{guide_foto(KASTEN_FOTO.get(empfehlung(slug)[0], bild), tiefe, "(max-width:899px) 110vw, 60vw")}<div class="k"><p class="etikett">In eigener Sache, Wohnen am Bergpark</p>'
+    return (f'<aside class="g-eigen" aria-label="In eigener Sache">{guide_foto(KASTEN_FOTO.get(slug, bild), tiefe, "(max-width:899px) 110vw, 60vw")}<div class="k"><p class="etikett">In eigener Sache, Wohnen am Bergpark</p>'
             f'<h2>{titel}</h2><p>{satz}</p><p>{tipp}</p><a class="knopf" href="{href}"{rel}>{"Wohnung ansehen" if seite_ else "Wohnungen ansehen"}</a></div></aside>')
 
 
@@ -569,10 +569,34 @@ EMPFEHLUNG = {  # Titel, Satz, Tipp, Wohnung (Kurzname oder "" = Übersicht), Ze
 # Foto und Unterschrift, wenn die Empfehlung auf die Übersicht zeigt (wie bisher)
 UEBERSICHT_FOTO = {"hund": ("wohnung-herkules.jpg", "Wohnung Herkules"), "klinik": ("wohnung-schlossteich.jpg", "Wohnung Schlossteich"),
                    "start": ("wohnung-schlossteich.jpg", "Wohnung Schlossteich")}
-# Foto im Kasten der Guides: ein Wohnungsfoto nur, wenn eine bestimmte Wohnung empfohlen wird, sonst ein Bild aus Kassel (Aaron, 16.12.2026)
-KASTEN_FOTO = {**{t: "wohnung-loewenburg-abend.jpg" for t in ("wasser", "berg", "kunst", "familie")},
-               "parken": "wohnung-herkules-garten.jpg", "bahn": "wohnung-herkules-garten.jpg", "winter": "wohnung-herkules-wohnzimmer.jpg",
-               "start": "kaskaden-morgenlicht.jpg", "hund": "kaskaden-morgenlicht.jpg"}
+# Foto im Kasten der Guides, je Seite gewählt: passend zum Text und abwechselnd, verlinkte Seiten zeigen nie dasselbe (Aaron, 16.12.2026).
+# Ein Wohnungsfoto nur, wenn eine bestimmte Wohnung empfohlen wird, sonst ein Bild aus Kassel.
+KASTEN_FOTO = {s: f"{b}.jpg" for b, seiten_ in {
+    "wohnung-loewenburg-schlafzimmer-hell": "bergpark-wilhelmshoehe",
+    "wohnung-loewenburg-bett": "kurhessen-therme grimmwelt-kassel",
+    "wohnung-loewenburg-kueche": "bad-wilhelmshoehe documenta-uebernachten orangerie-karlsaue",
+    "wohnung-loewenburg-sessel": "aussichtspunkte-kassel wasserspiele-kassel",
+    "wohnung-loewenburg-abend": "herkules-kassel beleuchtete-wasserspiele planetarium-kassel",
+    "wohnung-loewenburg-tisch-detail": "kassel-im-fruehling schloss-wilhelmshoehe",
+    "wohnung-loewenburg-zimmer": "loewenburg-kassel kletterwald-kassel steinhoefer-wasserfall",
+    "wohnung-loewenburg-esstisch": "documenta-2027 kassel-mit-kindern",
+    "wohnung-loewenburg-sofa": "habichtswald-wandern kassel-bei-regen",
+    "wohnung-herkules-garten": "parken-bergpark-wilhelmshoehe",
+    "wohnung-herkules-terrasse": "parken-bahnhof-wilhelmshoehe",
+    "wohnung-herkules-gartenblick": "parken-kassel-innenstadt",
+    "wohnung-herkules-regal": "mit-bus-und-bahn-zum-bergpark",
+    "wohnung-herkules-wohnzimmer": "kassel-im-winter",
+    "wohnung-herkules-esstisch": "weihnachtsmarkt-kassel",
+    "wohnung-herkules-kueche": "winterzauber-kassel",
+    "kaskaden-morgenlicht": "kassel-sehenswuerdigkeiten kassel-steig-bus-tram",
+    "loewenburg-sternenhimmel": "kassel-wochenende tierpark-sababurg",
+    "herkules-abendhimmel-teich": "kassel-altstadt",
+    "schloss-wilhelmshoehe-nacht": "documenta-kunstwerke-kassel",
+    "orangerie-nacht": "documenta-gruppe",
+    "merkurtempel": "kassel-geheimtipps kassel-mit-hund",
+    "grosse-fontaene": "termine-kassel-2027",
+    "fontaene-himmel": "zissel-kassel",
+    "kaskaden-besucher": "uebernachten-kassel"}.items() for s in seiten_.split()}
 EMPFEHLUNG["startseite"] = ("Dein Zuhause am Bergpark",  # Wortlaut der Startseite, dort gepflegt; die Guides nutzen „start“
                             "Zehn Ferienwohnungen in Bad Wilhelmshöhe, vom Apartment für zwei bis zur Wohnung mit Garten für sechs.",
                             "Kostenlos parken an der Straße, die Linie 4 ganz in der Nähe.", "", "")
@@ -1255,7 +1279,8 @@ def main():
         GROSS.update(block_bilder(r_))
         if m_.get("bild") and m_.get("art", "artikel") == "artikel":
             GROSS.add(m_["bild"])
-    benutzt |= GROSS | set(KASTEN_FOTO.values())
+    GROSS.update(KASTEN_FOTO.values())
+    benutzt |= GROSS
     bilder_kopieren(benutzt)  # vorab, damit Bildmaße für og:image und JSON-LD bekannt sind
     for slug, (meta, rumpf) in seiten.items():
         rumpf = zaehler_zeilen(rumpf)

@@ -750,7 +750,10 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
  .g-sprung a{flex:none;padding:0;font-size:16px}.g-sprung a:hover{color:var(--sonne)}.g-sprung a[aria-current]{box-shadow:inset 0 -4px 0 var(--sonne)}
  .guide [id]{scroll-margin-top:calc(var(--kopf) + var(--leiste) + 24px)}
  .g-start{padding-top:72px}.g-einstieg .lede{max-width:30em}
- .g-fakten{padding:34px 0 36px}.g-fakten dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 40px}.g-fakten dl div{padding:0;border:0}.g-fakten dd{font-size:30px}.g-einstieg{padding-top:0}
+ .g-fakten{padding:34px 0 36px}.g-fakten dl{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:30px 40px}.g-fakten dl div{grid-column:span 4}
+ /* Das Feld geht bei jeder Anzahl auf (Aaron, 16.12.2026): vier in einer Reihe, fünf als zwei große und drei, sieben als drei und vier */
+ .g-fakten.n2 dl div{grid-column:span 6}.g-fakten.n4 dl div,.g-fakten.n7 dl div:nth-child(n+4){grid-column:span 3}.g-fakten.n5 dl div:nth-child(-n+2){grid-column:span 6}.guide .g-fakten.n5 dl div:nth-child(-n+2) dd{font-size:clamp(40px,3.7vw,54px)}
+ .g-fakten dl div{padding:0;border:0}.g-fakten dd{font-size:30px}.g-einstieg{padding-top:0}
  .g-teil{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px;padding-top:104px;align-items:start}
  .g-teil>.g-lauf:first-child{grid-column:2}
  .g-kopf{position:sticky;top:calc(var(--kopf) + var(--leiste) + 32px)}.guide h2{font-size:clamp(34px,3.5vw,48px)}
