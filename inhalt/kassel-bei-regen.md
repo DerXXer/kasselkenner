@@ -3,7 +3,7 @@ titel: Kassel bei Regen: Museen, Therme und Ideen drinnen
 beschreibung: Kassel bei Regen: Schloss Wilhelmshöhe, Grimmwelt, Naturkundemuseum, Landesmuseum, Planetarium und Kurhessen-Therme mit Öffnungszeiten und Preisen.
 slug: kassel-bei-regen
 kurz: Bei Regen
-bild: ottoneum.jpg
+bild: marmorbad-kassel.jpg
 stand: 2026-12-01
 blick: Museen=Di bis So, an Feiertagen meist auch Mo, Heiligabend zu | Planetarium=Do bis So 10 bis 17 Uhr, 24./25./31.12. zu | Therme=täglich 9 bis 22 Uhr, 24.12. zu | Thermalbad=ab 18 Euro (2 Stunden) | Grimmwelt=10 Euro, unter 6 frei
 weiter: grimmwelt-kassel, kassel-mit-kindern, schloss-wilhelmshoehe

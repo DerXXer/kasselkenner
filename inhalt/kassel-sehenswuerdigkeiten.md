@@ -3,7 +3,7 @@ titel: Kassel Sehenswürdigkeiten und Ausflugsziele im Überblick
 beschreibung: Kassel Sehenswürdigkeiten im Überblick: Bergpark mit Herkules und Schloss, Innenstadt mit Fridericianum, Karlsaue und Grimmwelt, mit Eintritt und Zeiten.
 slug: kassel-sehenswuerdigkeiten
 kurz: Sehenswürdigkeiten
-bild: blick-landesmuseum-turm.jpg
+bild: loewenburg-abendsonne.jpg
 stand: 2026-12-01
 blick: Bergpark=Eintritt frei | Wasserspiele=Mi, So und Feiertag ab 14.30 Uhr | Museen=meist 8 Euro | Montag=fast alle Museen zu | Herkules=Tram 4, dann Bus 22
 weiter: bergpark-wilhelmshoehe, kassel-wochenende, kassel-geheimtipps

@@ -222,6 +222,11 @@ def laengstes(text):
     return max(len(w) for w in re.split(r"[\s-]+", re.sub("<.*?>", "", html.unescape(text))) if w)
 
 
+# „EIGEN“ als Link einer Momente-Kachel oder dritte Spalte einer Abendstufe: gekennzeichneter Weg zur Wohnung, nur wo er
+# wirklich zum Moment passt (Aaron, 16.12.2026). Auf solchen Seiten entfällt der Einzeiler im Text.
+EIGEN_ZIEL = '<p class="ziel eigen-ziel">@@EIGEN@@</p>'
+
+
 def momente_block(kopf, block):
     farben, kacheln = ["wein", "gelb", "orange"], []
     plakate = 0
@@ -233,22 +238,28 @@ def momente_block(kopf, block):
             plakate += 1
         else:
             art, grund = "bild", foto(bild, "../", "(max-width:899px) 120vw, 66vw")
-        kacheln.append(f'<li class="{art}{" an" if nr == 0 else ""}">{grund}<div class="txt"><h3 style="--l:{laengstes(titel)}">{inline(titel)}</h3><p>{inline(satz)}</p>{f"<p class=ziel>{inline(link)}</p>" if link else ""}</div></li>')
+        kacheln.append(f'<li class="{art}{" an" if nr == 0 else ""}">{grund}<div class="txt"><h3 style="--l:{laengstes(titel)}">{inline(titel)}</h3><p>{inline(satz)}</p>{EIGEN_ZIEL if link == "EIGEN" else f"<p class=ziel>{inline(link)}</p>" if link else ""}</div></li>')
     return (f'<section class="g-voll g-momente" aria-labelledby="{anker(kopf[0])}"><div class="g-mkopf"><h2 id="{anker(kopf[0])}" style="--l:{laengstes(kopf[0])}">{inline(kopf[0])}</h2>'
             f'</div>'
             f'<div class="g-segmente" aria-hidden="true">{"<i></i>" * len(block)}</div><ul tabindex="0">{"".join(kacheln)}</ul></section>')
 
 
 def abend_block(kopf, block):
-    stufen = "".join(f"<li><time>{inline(z[0])}</time><p>{inline(z[1])}</p></li>" for z in block)
+    stufen = "".join(f"<li><time{"" if z[0][:1].isdigit() else f" style={chr(34)}--g:{len(z[0])}{chr(34)}"}>{inline(z[0])}</time><p>{inline(z[1])}</p>{EIGEN_ZIEL if z[2:] == ["EIGEN"] else ""}</li>" for z in block)
     return (f'<section class="g-voll g-abend" aria-labelledby="{anker(kopf[0])}"><div class="g-himmel">{foto(kopf[1], "../", "(max-width:899px) 160vw, 100vw")}</div>'
             f'<div class="g-stufen"><h2 id="{anker(kopf[0])}" style="--l:{laengstes(kopf[0])}">{inline(kopf[0])}</h2><ol>{stufen}</ol></div></section>')
 
 
 def reise_block(kopf, block):
-    bilder = "".join(f'<div class="farbe {x[1][1:].split()[0]}"><b style="--l:{laengstes(x[1].partition(" ")[2])}">{inline(x[1].partition(" ")[2])}</b></div>' if x[1].startswith("=") else f'<div>{foto(x[1], "../", "(max-width:899px) 160vw, 60vw")}</div>'
-                     for x in block)
-    stufen = "".join(f'<li><strong>{inline(x[0])}</strong><p>{inline(x[2])}</p></li>' for x in block)
+    """Am Handy ist jedes Jahr ein Blatt, das einrastet und vom nächsten überdeckt wird; der Text gehört fest zum Blatt
+    (Aaron, 16.12.2026: nie Text über Text). Am Laptop steht das Bild links fest, rechts laufen die Jahre."""
+    def szene(x, sizes):
+        if x[1].startswith("="):
+            farbe, _, wort = x[1][1:].partition(" ")
+            return f'<div class="farbe {farbe}"><b style="--l:{laengstes(wort)}">{inline(wort)}</b></div>'
+        return f"<div>{foto(x[1], '../', sizes)}</div>"
+    bilder = "".join(szene(x, "60vw") for x in block)
+    stufen = "".join(f'<li{"" if x[1].startswith("=") else " class=foto"}><div class="g-blatt" aria-hidden="true">{szene(x, "160vw")}</div><strong>{inline(x[0])}</strong><p>{inline(x[2])}</p></li>' for x in block)
     return (f'<section class="g-voll g-reise" aria-labelledby="{anker(kopf[0])}"><h2 id="{anker(kopf[0])}">{inline(kopf[0])}</h2>'
             f'<div class="g-weg"><div class="g-buehne">{bilder}</div><ol>{stufen}</ol></div></section>')
 
@@ -348,7 +359,10 @@ def guide_seite(meta, h1_text, lede, rest, alle, tiefe, stand):
     if quellen:
         rest = rest.replace(quellen.group(0), "")
     werbung = meta.get("eigenwerbung", "ja") == "ja"
-    if werbung and slug not in OHNE_ZEILE:
+    if "@@EIGEN@@" in rest:
+        href, rel = eigen_link(slug, tiefe, "kachel")
+        rest = rest.replace("@@EIGEN@@", f'<span class="etikett">In eigener Sache, Wohnen am Bergpark</span><a href="{href}"{rel}>{"Wohnung ansehen" if empfehlung(slug)[6] else "Wohnungen ansehen"}</a>')
+    elif werbung and slug not in OHNE_ZEILE:
         rest = zeile_einfuegen(rest, slug, tiefe)
     vorn, _, hinten = h1_text.partition(": ")
     h1 = f'<h1 style="--l:{laengstes(vorn)}"><span class="g1">{vorn}{"<span class=nur-lesen>:</span>" if hinten else ""}</span>' + \
@@ -376,13 +390,16 @@ def guide_seite(meta, h1_text, lede, rest, alle, tiefe, stand):
             kacheln += (f'<li><a href="{tiefe}{s}/">{foto(m["bild"], tiefe, "(max-width:899px) 110vw, 50vw")}'
                         f'<b style="--l:{laengstes(m.get("kurz") or m["titel"])}">{html.escape(m.get("kurz") or m["titel"].split(":")[0])}</b></a></li>')
     weiter = f'<section class="g-weiter"><h2>Weiterlesen</h2><ul>{kacheln}</ul></section>' if kacheln else ""
+    teile, kasten = guide_teile(rest), guide_werbung(slug, tiefe) if werbung else ""
+    fragen = re.search(r'(?m)^<section class="g-teil[^"]*"><div class="g-kopf"><h2 id="haeufige-fragen"', teile)
+    stelle = fragen.start() if fragen else len(teile)  # vor den Fragen, danach sind viele schon weg (Aaron, 16.12.2026)
+    teile = f"{teile[:stelle]}\n{kasten}\n{teile[stelle:]}"
     return f"""{held}
 {sprungleiste(meta, rest, fakten)}
 <main id="inhalt">
 {fakten}
 <section class="g-start"><div class="g-einstieg">{f'<p class="lede">{lede}</p>' if lede else ''}{autor}</div></section>
-{guide_teile(rest)}
-{guide_werbung(slug, tiefe) if werbung else ''}
+{teile}
 {weiter}
 {f'<div class="g-quellen">{quellen.group(0)}</div>' if quellen else ''}
 </main>"""
@@ -391,7 +408,7 @@ def guide_seite(meta, h1_text, lede, rest, alle, tiefe, stand):
 def guide_werbung(slug, tiefe):
     _, titel, satz, tipp, _, _, seite_, bild, unterschrift = empfehlung(slug)
     href, rel = eigen_link(slug, tiefe, "kasten")
-    return (f'<aside class="g-eigen" aria-label="In eigener Sache">{foto(bild, tiefe, "(max-width:899px) 110vw, 60vw")}<div class="k"><p class="etikett">In eigener Sache, Wohnen am Bergpark</p>'
+    return (f'<aside class="g-eigen" aria-label="In eigener Sache">{foto(KASTEN_FOTO.get(empfehlung(slug)[0], bild), tiefe, "(max-width:899px) 110vw, 60vw")}<div class="k"><p class="etikett">In eigener Sache, Wohnen am Bergpark</p>'
             f'<h2>{titel}</h2><p>{satz}</p><p>{tipp}</p><a class="pille" href="{href}"{rel}>{"Wohnung ansehen" if seite_ else "Wohnungen ansehen"}</a></div></aside>')
 
 
@@ -522,8 +539,8 @@ EMPFEHLUNG = {  # Titel, Satz, Tipp, Wohnung (Kurzname oder "" = Übersicht), Ze
                 "Morgens frühstückt ihr im Schlafanzug, danach geht es in den Bergpark. Abends schlafen die Kinder im eigenen Zimmer, und ihr sitzt noch zusammen.",
                 "Die Wohnung Löwenburg hat zwei Schlafzimmer und eine eigene Küche, für bis zu 4 Personen.", "loewenburg",
                 "Die Kinder schlafen nebenan, und ihr habt noch einen Abend für euch."),
-    "winter": ("Nach der Kälte ins warme Wasser",
-               "Du kommst durchgefroren zurück, steigst im eigenen Garten in den Whirlpool und schaust in den Winterhimmel. Beheizt ist er das ganze Jahr. Aus der Innenstadt bringt dich die Linie 4 nach Hause.",
+    "winter": ("Draußen kalt, drinnen gemütlich",
+               "Ihr kommt mit kalten Nasen zurück, kocht zusammen und bleibt sitzen, so lange ihr wollt. Danach geht es noch einmal raus in den Garten, in den warmen Whirlpool. Aus der Innenstadt bringt euch die Linie 4 nach Hause.",
                "Die Wohnung Herkules ist für bis zu 6 Personen und hat eine eigene Küche.", "herkules",
                "Kalte Finger? Im Garten der Wohnung Herkules steigst du in den warmen Whirlpool."),
     "hund": ("Mit deinem Hund am Bergpark",
@@ -542,6 +559,10 @@ EMPFEHLUNG = {  # Titel, Satz, Tipp, Wohnung (Kurzname oder "" = Übersicht), Ze
 # Foto und Unterschrift, wenn die Empfehlung auf die Übersicht zeigt (wie bisher)
 UEBERSICHT_FOTO = {"hund": ("wohnung-herkules.jpg", "Wohnung Herkules"), "klinik": ("wohnung-schlossteich.jpg", "Wohnung Schlossteich"),
                    "start": ("wohnung-schlossteich.jpg", "Wohnung Schlossteich")}
+# Foto im Kasten der Guides: ein Wohnungsfoto nur, wenn eine bestimmte Wohnung empfohlen wird, sonst ein Bild aus Kassel (Aaron, 16.12.2026)
+KASTEN_FOTO = {**{t: "wohnung-loewenburg-abend.jpg" for t in ("wasser", "berg", "kunst", "familie")},
+               "parken": "wohnung-herkules-garten.jpg", "bahn": "wohnung-herkules-garten.jpg", "winter": "wohnung-herkules-wohnzimmer.jpg",
+               "start": "kaskaden-morgenlicht.jpg", "hund": "kaskaden-morgenlicht.jpg"}
 EMPFEHLUNG["startseite"] = ("Dein Zuhause am Bergpark",  # Wortlaut der Startseite, dort gepflegt; die Guides nutzen „start“
                             "Zehn Ferienwohnungen in Bad Wilhelmshöhe, vom Apartment für zwei bis zur Wohnung mit Garten für sechs.",
                             "Kostenlos parken an der Straße, die Linie 4 ganz in der Nähe.", "", "")
@@ -1191,7 +1212,7 @@ def main():
         GROSS.update(block_bilder(r_))
         if m_.get("bild") and m_.get("art", "artikel") == "artikel":
             GROSS.add(m_["bild"])
-    benutzt |= GROSS
+    benutzt |= GROSS | set(KASTEN_FOTO.values())
     bilder_kopieren(benutzt)  # vorab, damit Bildmaße für og:image und JSON-LD bekannt sind
     for slug, (meta, rumpf) in seiten.items():
         rumpf = zaehler_zeilen(rumpf)

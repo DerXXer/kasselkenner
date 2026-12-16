@@ -8,7 +8,7 @@ bildlage: 47% 50%
 sprung: Erleben=#die-highlights-auf-dem-weihnachtsmarkt | Plätze=#wo-ist-der-weihnachtsmarkt-in-kassel | Anreise=#wie-komme-ich-mit-tram-und-bus-zum-weihnachtsmarkt | Parken=#wo-parke-ich-am-weihnachtsmarkt | Fragen=#haeufige-fragen
 stand: 2026-12-15
 blick: Termin 2026=23. November bis 30. Dezember | Geöffnet=täglich 11 bis 20 Uhr | Gastronomie=bis 22 Uhr | Geschlossen=24. bis 26. Dezember | Ort=Königsplatz und Friedrichsplatz
-weiter: kassel-sehenswuerdigkeiten, grimmwelt-kassel, bergpark-wilhelmshoehe
+weiter: winterzauber-kassel, kassel-im-winter, kassel-sehenswuerdigkeiten
 ---
 # Weihnachtsmarkt Kassel 2026: wann, wo und wie du hinkommst
 
@@ -51,6 +51,7 @@ Verzehrgutscheine zu 4 Euro gibt es in der Tourist Information in der Wilhelmsst
 18 Uhr | Er seilt sich vom City Point zum Königsplatz ab. Beides täglich vom 23. November bis 23. Dezember, schau kurz vor deinem Besuch noch einmal ins Programm.
 20 Uhr | Die Stände schließen. An den Gastronomieständen geht es weiter.
 22 Uhr | Auch die Gastronomie macht zu. Deine Bahn fährt an Markttagen teils eine Umleitung, [hier steht wie](#wie-komme-ich-mit-tram-und-bus-zum-weihnachtsmarkt).
+Danach | Kalte Finger vom Bummeln? Im Garten der Wohnung Herkules steigst du in den warmen Whirlpool. | EIGEN
 :::
 
 ## Praktisches: Anreise und Parken

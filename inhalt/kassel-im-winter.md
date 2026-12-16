@@ -6,7 +6,7 @@ kurz: Im Winter
 bild: karlsaue-winter-schnee.jpg
 stand: 2026-11-20
 blick: Bergpark=ganzjährig, Eintritt frei | Gewächshaus=1. November bis 31. März | Weihnachtsmarkt=23. November bis 30. Dezember | Therme=täglich 9 bis 22 Uhr | Herkules-Monument=im Winter geschlossen
-weiter: weihnachtsmarkt-kassel, bergpark-wilhelmshoehe, kassel-bei-regen
+weiter: weihnachtsmarkt-kassel, winterzauber-kassel, bergpark-wilhelmshoehe
 sprung: Erleben=#was-du-im-winter-alles-machen-kannst | Bergpark=#was-kannst-du-im-winter-im-bergpark-machen | Therme=#wo-waermst-du-dich-nach-einem-kalten-tag-auf | Geschlossen=#was-ist-in-kassel-im-winter-geschlossen | Fragen=#haeufige-fragen
 ---
 # Kassel im Winter: was offen ist und sich lohnt
@@ -17,6 +17,7 @@ Im Winter wird Kassel ruhiger, und genau das hat seinen Reiz. Der Bergpark bleib
 teufelsbruecke-eis.jpg@50% 50% | Eis an der Teufelsbrücke suchen | Im Februar 2012 war der Wasserfall im Bergpark komplett gefroren. So sieht das nach langem Frost aus.
 gewaechshaus-kamelien.jpg | Zwischen Kamelien auftauen | Das Große Gewächshaus öffnet nur in der kalten Jahreszeit, bis 31. März. | [Zeiten und Eintritt](#warum-lohnt-sich-das-grosse-gewaechshaus-im-winter)
 kurhessen-therme-aussen.jpg | Im Dampf der Therme sitzen | Außenbecken mit 31 Grad und Thermalsole, täglich von 9 bis 22 Uhr. | [Zur Kurhessen-Therme](/kurhessen-therme/)
+=Whirlpool | Im eigenen Garten abtauchen | Schnee auf der Wiese, warmes Wasser bis zum Kinn. Der Whirlpool der Wohnung Herkules ist das ganze Jahr beheizt. | EIGEN
 weihnachtsmarkt-kassel.jpg@42% 0 | Durch die Lichter bummeln | Der Märchenweihnachtsmarkt läuft bis 30. Dezember, vom 24. bis 26. Dezember ist Pause. | [Zum Weihnachtsmarkt](/weihnachtsmarkt-kassel/)
 laserscape-ueber-kassel.jpg@50% 36% | Samstags den Laser suchen | Die Laserscape leuchtet jeden Samstag nach Einbruch der Dunkelheit über der Stadt.
 habichtswald-winter.jpg | Durch den Winterwald laufen | Hinter dem Herkules beginnt der Habichtswald. | [Vier Touren](/habichtswald-wandern/)

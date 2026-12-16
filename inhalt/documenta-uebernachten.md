@@ -3,7 +3,7 @@ titel: Unterkunft documenta 2027: welcher Stadtteil mit der Bahn?
 beschreibung: Unterkunft zur documenta 2027 in Kassel: fünf Gegenden im Vergleich, mit Fahrzeit der Tram vom ICE-Bahnhof und zum Friedrichsplatz.
 slug: documenta-uebernachten
 kurz: Unterkunft documenta
-bild: vorderer-westen-goethestern.jpg
+bild: karlsaue-abend.jpg
 stand: 2026-12-15
 blick: documenta=100 Tage, 10 bis 20 Uhr | ICE-Halt=Kassel-Wilhelmshöhe | Vom ICE zum Friedrichsplatz=rund 11 Min. mit Tram 1 oder 3
 weiter: documenta-2027, uebernachten-kassel, bergpark-wilhelmshoehe

@@ -662,7 +662,9 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
 .g-stufen li p{margin:12px 0 0;font-size:20px;line-height:1.4;max-width:27em}
 .g-stufen a{color:#fff}
 @media (prefers-reduced-motion:no-preference){.g-abend.lebt li{opacity:.28;transition:opacity .45s}.g-abend.lebt li.an{opacity:1}}
-/* Werbung am Ende, Weiterlesen, Quellen */
+.g-momente .txt .eigen-ziel,.g-stufen li .eigen-ziel{margin:14px 0 0;padding:0}.eigen-ziel .etikett{display:block;font:600 14px/1.4 "Instrument Sans",sans-serif;opacity:.86}.eigen-ziel a{display:inline-block;padding:8px 0;font-weight:700;text-underline-offset:5px;color:inherit}
+.g-eigen+.g-teil{padding-top:72px}
+/* Werbung vor den Fragen, Weiterlesen, Quellen */
 .g-eigen{margin-top:80px;background:var(--grund)}
 .g-eigen>img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .g-eigen .k{padding:24px var(--rand) 36px}.g-eigen .etikett{font:600 14px/1.4 "Instrument Sans",sans-serif;color:var(--leise);margin:0 0 10px}
@@ -686,17 +688,19 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
 @media (min-width:761px){.guide{--kopf:69px}}
 /* Zeitreise: am Handy füllt das Foto den Schirm und wechselt beim Scrollen */
 .g-reise{margin-top:72px}.g-reise>h2{max-width:1240px;margin-inline:auto;padding:0 var(--rand) 24px}
-.g-weg{position:relative;background:var(--nacht);color:#fff}
-.g-buehne{position:sticky;top:var(--kopf);height:calc(100vh - var(--kopf) - var(--leiste));height:calc(100svh - var(--kopf) - var(--leiste));overflow:hidden}
-.g-buehne>div{position:absolute;inset:0;opacity:0;transition:opacity .6s}.g-buehne>div:first-child,.lebt .g-buehne>div.an{opacity:1}.lebt .g-buehne>div:not(.an){opacity:0}
-.g-buehne img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 1.6s cubic-bezier(.16,.8,.3,1)}.g-buehne .an img{transform:none}
-.g-buehne>div:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,10,12,.15) 30%,rgba(20,10,12,.86))}.g-buehne>.farbe:after{display:none}
-.g-buehne .farbe b{position:absolute;left:var(--rand);right:var(--rand);top:36px;font:900 min(calc((100vw - 2*var(--rand))/(var(--l)*.53)),30vw)/.86 Archivo,sans-serif;font-stretch:62%;text-transform:uppercase;letter-spacing:-.02em;color:#fff}
-.g-buehne .wein{background:var(--wein)}.g-buehne .orange{background:#A84600}.g-buehne .blau{background:#17324A}
-.g-weg ol{list-style:none;position:relative;z-index:1;margin:calc(-100vh + var(--kopf) + var(--leiste)) 0 0;margin-top:calc(-100svh + var(--kopf) + var(--leiste));padding:0 var(--rand)}
-.g-weg li{margin:0;min-height:74vh;min-height:74svh;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:44px}
-.g-weg strong{display:block;font:900 min(44vw,260px)/.8 Archivo,sans-serif;font-stretch:62%;letter-spacing:-.03em;color:var(--zettel)}
+.g-weg{position:relative;background:var(--nacht);color:#fff}.g-buehne{display:none}
+.g-weg ol{list-style:none;margin:0;padding:0}
+.g-weg li{--blatt:max(440px,calc(100svh - var(--kopf) - var(--leiste)));position:sticky;top:var(--kopf);height:max(440px,calc(100vh - var(--kopf) - var(--leiste)));height:var(--blatt);margin:0;padding:34px var(--rand);overflow:hidden;background:var(--nacht)}
+.g-weg li+li{box-shadow:0 -10px 24px -4px rgba(20,10,12,.45)}.g-weg{overflow:clip}
+@media (max-width:899px){.g-weg .foto{display:flex;flex-direction:column;justify-content:space-between}.g-weg .foto+li{margin-top:14vh}.g-weg .foto .g-blatt>div:after{background:linear-gradient(180deg,rgba(20,10,12,.5) 0,rgba(20,10,12,0) 34%,rgba(20,10,12,0) 46%,rgba(20,10,12,.88) 80%)}}
+@media (max-height:620px) and (max-width:899px){.g-weg li{padding-top:22px;padding-bottom:20px}.g-weg strong{font-size:min(34vw,24vh)}.g-weg li p{font-size:18px;margin-top:12px}.g-reise .g-blatt .farbe b{bottom:20px;font-size:min(18vw,13vh)}}
+.g-weg strong,.g-weg li p{position:relative;z-index:1}
+.g-weg strong{display:block;font:900 min(44vw,30vh,260px)/.8 Archivo,sans-serif;font-stretch:62%;letter-spacing:-.03em;color:var(--zettel)}
 .g-weg li p{margin:18px 0 0;font-size:21px;line-height:1.4;max-width:24em}
+.g-blatt,.g-blatt>div{position:absolute;inset:0}.g-blatt img,.g-buehne img{width:100%;height:100%;object-fit:cover}
+.g-blatt>div:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,10,12,.84) 0,rgba(20,10,12,.66) 42%,rgba(20,10,12,0) 74%)}.g-blatt>.farbe:after{display:none}
+.g-reise .farbe b{position:absolute;font:900 min(calc((100vw - 2*var(--rand))/(var(--l)*.53)),24vw,17vh)/.86 Archivo,sans-serif;font-stretch:62%;text-transform:uppercase;letter-spacing:-.02em;color:#fff}.g-blatt .farbe b{left:var(--rand);right:var(--rand);bottom:34px}
+.g-reise .wein{background:var(--wein)}.g-reise .orange{background:#A84600}.g-reise .blau{background:#17324A}
 /* Auswahl: antippen, und Bild und Antwort wechseln */
 .g-wahl{margin-top:72px;display:flex;flex-direction:column}.g-wahl ul{order:1;margin-top:20px!important}.g-knoepfe{order:2}.g-wahl>h2{width:100%;max-width:1240px;margin-inline:auto;padding:0 var(--rand)}
 .g-knoepfe{display:none;flex-wrap:wrap;gap:8px;padding:20px var(--rand)}.lebt .g-knoepfe{display:flex}
@@ -735,7 +739,7 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
  .g-lauf{padding-top:4px}
  .g-foto{margin:26px 0 0 min(0px,calc((1240px - 100vw)/2 - var(--rand)))}.g-foto img{aspect-ratio:auto;height:min(52vh,460px)}.g-foto figcaption{padding-inline:max(0px,calc((100vw - 1240px)/2 + var(--rand))) 0}
  .g-klapp:first-of-type{border-top:0}.g-klapp{border:0}.g-klapp summary{pointer-events:none;padding:0 0 10px}.g-klapp summary:after{display:none}.g-klapp+.g-klapp{margin-top:34px}.g-klapp summary h3{font-size:24px}
- .g-stufen{padding-top:88px;padding-bottom:88px}.g-stufen li{min-height:0;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center;padding:min(4.5vh,40px) 0}.g-stufen time{font-size:min(13vw,24vh,190px)}.g-stufen li p{font-size:24px;margin:0}
+ .g-stufen{padding-top:88px;padding-bottom:88px}.g-stufen li{min-height:0;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center;padding:min(4.5vh,40px) 0;row-gap:0}.g-stufen time{font-size:min(13vw,24vh,190px,calc(33vw/(var(--g,1)*.5)))}.g-stufen li:has(.eigen-ziel) time{grid-row:1/3}.g-stufen li:has(.eigen-ziel) p{align-self:end}.g-stufen li .eigen-ziel{grid-column:2;align-self:start!important;font-size:18px}.g-stufen li p{font-size:24px;margin:0}
  .g-eigen{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);align-items:center;margin-top:120px}.g-eigen>img{height:100%;max-height:560px;aspect-ratio:auto;min-height:420px}.g-eigen .k{padding:48px 56px;max-width:600px}
  .g-weiter{padding-top:104px}.g-weiter ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:1240px;margin:28px auto 0}.g-weiter li{width:auto;max-width:none}.g-weiter b{font-size:min(3.4vw,44px,calc(26vw/(var(--l)*.53)));left:24px;right:24px;bottom:24px}
  /* Momente am Laptop: offenes Fotoraster im Seitenraster, alles auf einen Blick; gewischt wird nur am Handy */
@@ -755,8 +759,10 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
  /* Zeitreise am Laptop: Foto bleibt links stehen, rechts laufen die Jahre */
  .g-reise{margin-top:0;padding-top:104px}.g-reise>h2{padding-bottom:36px}
  .g-weg{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:72px;background:none;color:var(--text);max-width:1240px;margin-inline:auto;padding-inline:var(--rand)}
- .g-buehne{top:calc(var(--kopf) + var(--leiste) + 24px);height:min(66vh,600px);min-height:360px}.g-buehne>div:after{display:none}
- .g-weg ol{margin:0;padding:0}.g-weg li{min-height:min(52vh,460px);justify-content:center;padding:0;transition:opacity .4s}.g-weg li:last-child{min-height:min(66vh,600px)}
+ .g-blatt{display:none}.g-buehne{display:block;position:sticky;top:calc(var(--kopf) + var(--leiste) + 24px);height:min(66vh,600px);min-height:360px;overflow:hidden}
+ .g-buehne>div{position:absolute;inset:0;opacity:0;transition:opacity .6s}.g-buehne>div:first-child,.lebt .g-buehne>div.an{opacity:1}.lebt .g-buehne>div:not(.an){opacity:0}
+ .g-buehne img{transform:scale(1.12);transition:transform 1.6s cubic-bezier(.16,.8,.3,1)}.g-buehne .an img{transform:none}
+ .g-weg ol{margin:0;padding:0}.g-weg li{position:static;height:auto;overflow:visible;background:none;min-height:min(52vh,460px);display:flex;flex-direction:column;justify-content:center;padding:0;transition:opacity .4s}.g-weg li+li{box-shadow:none}.g-weg li:last-child{min-height:min(66vh,600px)}
  .g-reise.lebt li:not(.an){opacity:.3}.g-weg strong{font-size:min(13vw,180px);color:var(--wein)}.g-weg li p{font-size:20px}
  /* Auswahl am Laptop: Fragen links, Antwort rechts */
  .g-wahl{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:auto 1fr;column-gap:72px;max-width:1240px;margin:0 auto;padding:104px var(--rand) 0}
@@ -766,7 +772,7 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
  .g-wahl li{min-height:clamp(420px,58vh,560px)}.g-wahl .wort{padding:32px 32px 0;font-size:min(calc(40vw/(var(--g)*.49)),calc(580px/(var(--g)*.49)),170px)}.g-wahl .txt{padding:24px 32px 30px}.g-wahl h3{font-size:min(calc(44vw/(var(--l)*.53)),50px)}
 }
 @media (prefers-reduced-motion:reduce){.g-buehne>div,.g-buehne img,.g-wahl.lebt li.an,.g-knoepfe button,.g-weg li{transition:none!important}.g-buehne img{transform:none}}
-@media print{.g-buehne,.g-knoepfe{display:none!important}.g-weg{display:block;background:none;color:#000}.g-weg ol{margin:0}.g-weg li,.g-wahl li{min-height:0!important}.g-wahl.lebt li{grid-area:auto;visibility:visible;clip-path:none;background:none!important;color:#000}}
+@media print{.g-buehne,.g-blatt,.g-knoepfe{display:none!important}.g-weg li{position:static;height:auto!important;background:none}.g-weg strong{color:#000}.g-weg{display:block;background:none;color:#000}.g-weg ol{margin:0}.g-weg li,.g-wahl li{min-height:0!important}.g-wahl.lebt li{grid-area:auto;visibility:visible;clip-path:none;background:none!important;color:#000}}
 @media (hover:hover){.g-momente .bild>img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}.g-momente .bild:hover>img{transform:scale(1.05)}.g-weiter img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}.g-weiter a:hover img{transform:scale(1.05)}}
 @media (prefers-reduced-motion:reduce){.g-momente .bild>img,.g-segmente i:after,.g-weiter img{transition:none!important}.g-weiter a:hover img{transform:none}}
 @supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){.g-foto img,.g-eigen>img{animation:g-heran linear both;animation-timeline:view();animation-range:entry 0% cover 55%}@keyframes g-heran{from{transform:scale(1.18)}to{transform:none}}.g-eigen{overflow:hidden}}}

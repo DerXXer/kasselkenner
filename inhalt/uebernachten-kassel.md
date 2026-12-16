@@ -3,7 +3,7 @@ titel: Kassel übernachten: welcher Stadtteil, welcher Bahnhof?
 beschreibung: Übernachten in Kassel: welche Stadtteile zu deinem Plan passen, warum der Bahnhof Wilhelmshöhe zählt und wo du Ferienwohnungen findest.
 slug: uebernachten-kassel
 kurz: Übernachten
-bild: blick-bergpark-stadtteile.jpg
+bild: herkules-abendrot.jpg
 stand: 2026-11-18
 blick: Für Bergpark=Bad Wilhelmshöhe | Für Stadt=Mitte | ICE-Halt=Kassel-Wilhelmshöhe
 weiter: documenta-uebernachten, kliniken-angehoerige, bergpark-wilhelmshoehe

@@ -28,10 +28,10 @@ karlsaue-wasserachse.jpg | Durch die Karlsaue streifen | 2022 war der Park selbs
 Seit den Fünfzigerjahren kommt die documenta alle fünf Jahre für 100 Tage nach Kassel, deshalb heißt sie auch „Museum der hundert Tage“. Ihr Mittelpunkt ist bis heute das Fridericianum am Friedrichsplatz. Im Sommer ist die ganze Innenstadt voller Besucher aus aller Welt, und an vielen Ecken stößt du auf Kunst, auch dort, wo du sie nicht erwartest. Viele Werke früherer Ausstellungen sind geblieben: Wo sie stehen, zeigt die Übersicht der [documenta-Kunstwerke in Kassel](/documenta-kunstwerke-kassel/).
 
 :::reise Eine Zeitreise durch die documenta
-1955 | fridericianum-friedrichsplatz.jpg@55% 50% | Arnold Bode ruft die documenta ins Leben. Das Fridericianum ist von Anfang an ihr Mittelpunkt.
+1955 | fridericianum-friedrichsplatz.jpg@88% 50% | Arnold Bode ruft die documenta ins Leben. Das Fridericianum ist von Anfang an ihr Mittelpunkt.
 1977 | laserscape-karlsaue.jpg@50% 50% | Zur documenta 6 ziehen Laserstrahlen durch die Nacht, einer vom Fridericianum bis zum Herkules. Samstags leuchten sie heute noch.
 1982 | =wein 7000 Eichen | Joseph Beuys beginnt mit seinen 7000 Eichen. Fünf Jahre später ist das Kunstwerk fertig, und die Stadt ist grüner.
-1992 | documenta-halle.jpg@38% 50% | Zur documenta 9 bekommt der Friedrichsplatz die documenta Halle, und vor dem Kulturbahnhof läuft der Himmelsstürmer los.
+1992 | himmelsstuermer.jpg@86% 50% | Zur documenta 9 läuft vor dem Kulturbahnhof der Himmelsstürmer los. Am Friedrichsplatz kommt die documenta Halle dazu.
 2027 | =blau 100 Tage Kunst | Diesmal bist du dabei. Am 12. Juni geht die documenta 16 los.
 :::
 
