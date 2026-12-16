@@ -534,7 +534,7 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
  .wahl-feld ul{grid-template-columns:1fr 1fr;grid-template-rows:min(46vh,350px) 170px 200px;gap:4px}.wahl .idee:first-child{grid-row:auto;grid-column:span 2}
  .wahl .txt{left:14px;right:12px;bottom:14px}.wahl .idee:first-child .txt{left:20px;bottom:18px}.wahl .idee:first-child b{font-size:clamp(42px,12.4vw,64px)}.wahl .idee b{font-size:25px}.wahl .idee:nth-child(n+3) b{font-size:23px}.wahl .idee:nth-child(2) img{object-position:50% 35%}
  .wahl .idee:nth-child(n+3) .dazu{display:none}.wahl .dazu{font-size:16px}.wahl .live{font-size:13px;padding:6px 8px}}
-.wahl .m-herkules-abendhimmel-teich img{object-position:50% 96%}.wahl .m-weihnachtsmarkt-kassel img{object-position:40% 0}.wahl .m-kassel-steig-markierung-herkules img{object-position:0 50%}.wahl .m-herkules-achse-daemmerung img{object-position:50% 30%}.wahl .m-rotkaeppchen img{object-position:50% 12%}.wahl .m-riesenrad-daemmerung img{object-position:50% 62%}
+.wahl .m-herkules-abendhimmel-teich img{object-position:50% 62%}.wahl .m-weihnachtsmarkt-kassel img{object-position:40% 0}.wahl .m-kassel-steig-markierung-herkules img{object-position:0 50%}.wahl .m-herkules-achse-daemmerung img{object-position:50% 30%}.wahl .m-rotkaeppchen img{object-position:50% 12%}.wahl .m-riesenrad-daemmerung img{object-position:50% 62%}
 
 /* Startseite unten: Tag, Termine, Zuhause, Ratgeber im Stil von „Worauf hast du Lust?“ (16.12.2026) */
 .tagesplan h2,.demnaechst h2,.zuhause h2,.register h2{margin:0;font:900 clamp(42px,5.6vw,80px)/.94 Archivo,sans-serif;font-stretch:62%;text-transform:uppercase;letter-spacing:-.01em;text-wrap:balance}
