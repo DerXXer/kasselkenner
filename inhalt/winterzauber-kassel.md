@@ -6,11 +6,20 @@ kurz: Winterzauber
 bild: orangerie-winter-laser.jpg
 stand: 2026-12-01
 blick: Termin 2027=4. bis 7. und 11. bis 13. November | Ort=Orangerie in der Karlsaue | Eintritt=12 Euro, Vorverkauf 10 Euro | Kinder=bis 17 Jahre frei | Bis dahin=Märchenweihnachtsmarkt ab 23. November
-weiter: weihnachtsmarkt-kassel, orangerie-karlsaue, kassel-sehenswuerdigkeiten
+weiter: weihnachtsmarkt-kassel, kassel-im-winter, orangerie-karlsaue
+sprung: Dein Abend=#dein-abend-im-winterzauber | Termin=#wann-ist-der-winterzauber-2027 | Eintritt=#was-kostet-der-eintritt | Parken=#wo-parkt-man-beim-winterzauber | Fragen=#haeufige-fragen
 ---
 # Winterzauber Kassel 2027: Termin, Eintritt und Anreise
 
 Der Winterzauber kommt im November 2027 wieder an die Orangerie, an zwei Wochenenden, und Karten gibt es schon jetzt. Wer bis dahin Lichter, Glühwein und Geschenke sucht, geht auf den Märchenweihnachtsmarkt in der Innenstadt.
+
+:::abend Dein Abend im Winterzauber | orangerie-nacht.jpg@70% 50%
+16 Uhr | Du kommst an, solange es noch hell ist, und stöberst in Ruhe. Rund 120 Aussteller waren 2026 dabei.
+17 Uhr | Es wird dunkel, und die Orangerie beginnt zu leuchten. Jetzt gibt es Glühwein, gebrannte Mandeln und Baumkuchen.
+20 Uhr | Letzter Einlass am Freitag und Samstag. Wer schon drin ist, dreht noch eine Runde durch die Lichter.
+21 Uhr | Feierabend. Donnerstags und sonntags ist [früher Schluss](#wann-ist-der-winterzauber-2027).
+Danach | Noch nicht genug vom Glitzern? Im Garten der Wohnung Herkules steigst du unter dem Nachthimmel in den warmen Whirlpool. | EIGEN
+:::
 
 ## Was ist der Winterzauber in Kassel?
 
@@ -18,7 +27,16 @@ Der Winterzauber ist kein Weihnachtsmarkt im üblichen Sinn, sondern eine Ausste
 
 Am schönsten ist es nach Einbruch der Dunkelheit, wenn Lichtinszenierungen die Orangerie und das ganze Gelände anstrahlen. Zum Aufwärmen gab es herzhafte Speisen, gebrannte Mandeln, Baumkuchen und Glühwein, dazu einen Walking Act, ein historisches Karussell und einen Fotobus.
 
-## Wann ist der Winterzauber 2027?
+:::wahl Was machst du in Kassel, solange kein Winterzauber ist?
+Lichter gucken | weihnachtsmarkt-kassel.jpg@42% 0 | Auf den Märchenweihnachtsmarkt | Er läuft bis 30. Dezember 2026 täglich von 11 bis 20 Uhr, vom 24. bis 26. Dezember ist Pause. | [Zum Weihnachtsmarkt](/weihnachtsmarkt-kassel/)
+Spazieren gehen | laserscape-karlsaue.jpg@50% 50% | Abends durch die Karlsaue | Der Park ist das ganze Jahr frei zugänglich. Samstags zieht der grüne Laser über den Himmel. | [Zur Karlsaue](/orangerie-karlsaue/)
+Sterne sehen | =8 Euro | Unter die Kuppel | Das Planetarium ist gleich in der Orangerie. Vorstellungen gibt es donnerstags bis sonntags zwischen 10 und 17 Uhr. | [Zum Planetarium](/planetarium-kassel/)
+Aufwärmen | kurhessen-therme-aussen.jpg@50% 50% | Im Dampf sitzen | Die Kurhessen-Therme hat täglich von 9 bis 22 Uhr offen, das Außenbecken auch. | [Zur Kurhessen-Therme](/kurhessen-therme/)
+:::
+
+## Termin, Eintritt und Anreise
+
+### Wann ist der Winterzauber 2027?
 
 Der Veranstalter hat die Termine schon genannt: vom 4. bis 7. November und vom 11. bis 13. November 2027. Wie 2026 sind es zwei Wochenenden, jeweils ab Donnerstag.
 
@@ -30,21 +48,15 @@ Der Veranstalter hat die Termine schon genannt: vom 4. bis 7. November und vom 1
 
 Am Sonntag, 14. November, ist Volkstrauertag, dann bleibt der Winterzauber zu, deshalb endet das zweite Wochenende schon am Samstag. Wer die Lichter sehen will, kommt am späten Nachmittag oder abends.
 
-## Was kostet der Eintritt?
+### Was kostet der Eintritt?
 
 Erwachsene zahlen an der Tageskasse 12 Euro. Im Online-Vorverkauf bis zum 3. November 2027 kostet die Karte 10 Euro plus 0,30 Euro Gebühr, und der läuft schon. Ermäßigt und für Gruppen ab 20 Personen sind es 10 Euro. Kinder bis 17 Jahre kommen in Begleitung einer erziehungsberechtigten Person kostenlos hinein.
 
-## Wo parkt man beim Winterzauber?
-
-![Karlsaue im Winter](karlsaue-winter-schnee.jpg)
+### Wo parkt man beim Winterzauber?
 
 Am bequemsten auf dem Parkplatz der Messe Kassel: Nur von dort fährt ein kostenloser Bus-Shuttle alle 15 Minuten vom Parkplatz Messehallen an der Damaschkestraße über den Auedamm zur Orangerie. Weitere Parkplätze gibt es am Regierungspräsidium und am Auedamm. Zu Fuß erreichbar sind die Parkhäuser Königsgalerie, Friedrichsplatz und Staatstheater.
 
 Ohne Auto fährst du vom Bahnhof Wilhelmshöhe mit den Linien 1, 3 oder 4 zum Friedrichsplatz und gehst 8 bis 12 Minuten hinunter zur Orangerie.
-
-## Was machst du in Kassel, solange kein Winterzauber ist?
-
-Der [Märchenweihnachtsmarkt](/weihnachtsmarkt-kassel/) läuft vom 23. November bis 30. Dezember 2026 rund um Königsplatz und Friedrichsplatz, täglich von 11 bis 20 Uhr. Die Karlsaue selbst ist das ganze Jahr frei zugänglich, ein Spaziergang unter kahlen Bäumen gehört im Winter dazu. In der Orangerie zeigt das Planetarium donnerstags bis sonntags von 10 bis 17 Uhr den Sternenhimmel, eine Vorstellung kostet 8 Euro. Mehr zum Park steht unter [Orangerie und Karlsaue](/orangerie-karlsaue/), weitere Ideen unter [Sehenswürdigkeiten in Kassel](/kassel-sehenswuerdigkeiten/).
 
 ## Häufige Fragen
 

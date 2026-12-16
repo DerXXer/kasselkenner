@@ -6,37 +6,38 @@ kurz: Wasserspiele
 bild: wasserspiele-kaskaden.jpg
 stand: 2026-12-01
 blick: Saison=1. Mai bis 3. Oktober | Tage=Mi, So und Feiertage | Start=14.30 Uhr am Herkules | Ende=gegen 16 Uhr, Große Fontäne | Eintritt=frei | Strecke=rund 2,3 km bergab
-weiter: beleuchtete-wasserspiele, parken-bergpark-wilhelmshoehe, herkules-kassel
+weiter: beleuchtete-wasserspiele, herkules-kassel, loewenburg-kassel
+sprung: Ablauf=#mit-dem-wasser-den-berg-hinunter | Termine=#wann-gibt-es-wieder-wasserspiele-in-kassel | Anreise=#wie-komme-ich-ohne-auto-zu-den-wasserspielen | Parken=#was-kostet-das-parken-an-wasserspieltagen | Fragen=#haeufige-fragen
 ---
 # Wasserspiele Kassel: wann, wo und wie sie ablaufen
 
 Bei den Wasserspielen rauscht Wasser aus dem Habichtswald ohne eine einzige Pumpe durch den [Bergpark Wilhelmshöhe](/bergpark-wilhelmshoehe/), vom Herkules über mehrere Stationen bis zur Großen Fontäne. Wer das ganze Schauspiel erleben will, wandert mit dem Wasser bergab. Wer es gemütlicher mag, wartet unten am Schloss auf das Finale.
 
-## Wann beginnen die Wasserspiele und wie läuft der Ablauf?
+:::reise Mit dem Wasser den Berg hinunter
+14.30 | kaskaden-besucher.jpg@50% 70% | Oben am Herkules geht es los. Das Wasser läuft über die Kaskaden, und du läufst nebenher.
+15.05 | steinhoefer-wasserfall.jpg@60% 50% | Am Steinhöfer Wasserfall stürzt es zwischen den Bäumen über die Felsen.
+15.20 | teufelsbruecke.jpg@50% 40% | Unter der Teufelsbrücke rauscht es in die Tiefe. Ein guter Platz für dein Foto.
+15.30 | aquaedukt-wasserfall.jpg@22% 50% | Das Aquädukt sieht aus, als wäre es abgebrochen. Genau dort fällt das Wasser hinunter.
+15.45 | grosse-fontaene.jpg@56% 50% | Das Finale. Die Große Fontäne steigt rund 50 Meter hoch, nur durch das Gefälle.
+:::
+
+:::wahl Wie willst du die Wasserspiele sehen?
+Den ganzen Weg | =2,3 km | Einmal alles, bergab | Sei um 14.30 Uhr oben am Herkules und geh mit. Zieh feste Schuhe an, an den Kaskaden gibt es über 500 Stufen und kein Geländer. | [So kommst du hoch](#wie-komme-ich-ohne-auto-zu-den-wasserspielen)
+Nur das Finale | =15.45 Uhr | Ohne Aufstieg zur Fontäne | Fahr mit der Tram 1 bis Wilhelmshöhe (Park). Von dort gehst du gut 10 Minuten zum Schloss und siehst die Große Fontäne steigen.
+Mit wenig Laufen | =2 Euro | Mit dem Bergparkshuttle | Er bringt dich an Wasserspieltagen von 10 bis 17 Uhr vom Parkplatz Wilhelmshöhe zum Schloss und zu den unteren Stationen.
+Im Dunkeln | aquaedukt-beleuchtet.jpg@35% 50% | Wenn das Wasser leuchtet | An wenigen Abenden im Jahr laufen die Wasserspiele mit farbigem Licht. | [Zu den Beleuchteten Wasserspielen](/beleuchtete-wasserspiele/)
+Jetzt im Winter | sichelbachbecken-wintersonne.jpg@55% 50% | Dem Wasser beim Warten zusehen | Bis zum 1. Mai ist Pause. Im Sichelbachbecken hinter dem Herkules sammelt sich das Wasser für die Wasserspiele.
+:::
+
+## Tipps für deinen Wasserspieltag
+
+![Die Fontäne vor blauem Himmel](fontaene-himmel.jpg)
+
+### Wann beginnen die Wasserspiele und wie läuft der Ablauf?
 
 Los geht es um 14.30 Uhr am Herkules, die Große Fontäne steigt um 15.45 Uhr. Jedes Wasserbild dauert etwa 10 Minuten, das ganze Schauspiel rund eineinhalb Stunden. Dazwischen bleibt gerade genug Zeit, um zur nächsten Station zu gehen.
 
-| Uhrzeit | Station |
-|---|---|
-| 14.30 Uhr | Kaskaden unterhalb des Herkules |
-| 15.05 Uhr | Steinhöfer Wasserfall |
-| 15.20 Uhr | Teufelsbrücke |
-| 15.30 Uhr | Aquädukt |
-| 15.45 Uhr | Große Fontäne (bis ca. 16 Uhr) |
-
-Wer den Anfang sehen will, ist um 14.30 Uhr oben am Herkules.
-
-## Wie lang ist die Route der Wasserspiele?
-
-Vom Herkules bis zum Schloss Wilhelmshöhe sind es rund 2,3 km, zu Fuß und immer talwärts, das Rauschen des Wassers ist dabei dein Wegweiser.
-
-Links und rechts der Kaskaden führen Treppen mit über 500 Stufen hinab, ganz ohne Geländer. Feste Schuhe und ein sicherer Tritt sind also Pflicht, barrierefrei sind die Wege nur bedingt.
-
-Vom Aquädukt stürzt das Wasser über die Peneuskaskaden in den Fontänenteich. Nach der Fontäne fließt es über künstliche Wasserfälle in den Schlossteich, den „Lac“.
-
-## Wo sieht man die Wasserspiele in Kassel am besten?
-
-![Aquädukt-Wasserfall](aquaedukt-wasserfall.jpg)
+### Wo sieht man die Wasserspiele in Kassel am besten?
 
 Die Große Fontäne springt um 15.45 Uhr unterhalb des Schlosses, den Start um 14.30 Uhr siehst du nur oben am Herkules. Gute Plätze zum Schauen und Fotografieren:
 
@@ -47,13 +48,15 @@ Die Große Fontäne springt um 15.45 Uhr unterhalb des Schlosses, den Start um 1
 
 An Wasserspieltagen ist viel los, früh da sein lohnt sich. Wer alle Stationen sehen will, startet oben und geht mit dem Wasser hinunter.
 
-## Unser Tipp: das Finale ohne Aufstieg
+### Wie lang ist die Route der Wasserspiele?
 
-Du musst nicht auf den Berg, um das Schönste mitzunehmen. Von der Tram-Endhaltestelle Wilhelmshöhe (Park) gehst du in gut 10 Minuten zum Schloss Wilhelmshöhe. Um 15.45 Uhr steigt dort die Große Fontäne, danach fließt das Wasser in den Schlossteich direkt vor dem Schloss. Vom Schloss zum Herkules wären es dagegen rund 1,5 Stunden bergauf über Wege und Treppen.
+Vom Herkules bis zum Schloss Wilhelmshöhe sind es rund 2,3 km, zu Fuß und immer talwärts, das Rauschen des Wassers ist dabei dein Wegweiser.
 
-## Wie funktionieren die Wasserspiele ohne Pumpen?
+Links und rechts der Kaskaden führen Treppen mit über 500 Stufen hinab, ganz ohne Geländer. Feste Schuhe und ein sicherer Tritt sind also Pflicht, barrierefrei sind die Wege nur bedingt.
 
-![Steinhöfer Wasserfall](steinhoefer-wasserfall.jpg)
+Vom Aquädukt stürzt das Wasser über die Peneuskaskaden in den Fontänenteich. Nach der Fontäne fließt es über künstliche Wasserfälle in den Schlossteich, den „Lac“.
+
+### Wie funktionieren die Wasserspiele ohne Pumpen?
 
 Mehr als 750.000 Liter Wasser stürzen bei den Wasserspielen in die Tiefe. Gesammelt wird es in Speicherbecken auf den Höhen des Habichtswalds, von dort fließt es allein mit dem natürlichen Gefälle bergab. Alle Ventile werden noch heute von Hand geöffnet. Danach läuft das Wasser über die Drusel in die Fulda.
 

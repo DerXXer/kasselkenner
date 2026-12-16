@@ -673,11 +673,11 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
 /* Abend: die Uhrzeiten ziehen vor einem stehenden Nachtfoto vorbei */
 .g-abend{position:relative;background:var(--nacht);color:#fff;margin-top:72px}
 .g-himmel{position:sticky;top:var(--kopf);height:calc(100vh - var(--kopf));height:calc(100svh - var(--kopf));overflow:hidden}
-.g-himmel img{width:100%;height:100%;object-fit:cover}.g-himmel:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,10,12,.5),rgba(20,10,12,.3))}
+.g-himmel img{width:100%;height:100%;object-fit:cover}.g-himmel:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,10,12,.62),rgba(20,10,12,.5))}
 .g-stufen{position:relative;z-index:1;margin-top:calc(-100vh + var(--kopf));margin-top:calc(-100svh + var(--kopf));padding-top:52px;padding-bottom:60px}
 .g-stufen ol{list-style:none;margin:0;padding:0}
 .g-stufen li{min-height:46vh;display:flex;flex-direction:column;justify-content:center;margin:0}
-.g-stufen time{display:block;font:900 clamp(84px,27vw,190px)/.84 Archivo,sans-serif;font-stretch:62%;text-transform:uppercase;letter-spacing:-.025em;color:var(--zettel);white-space:nowrap}
+.g-stufen time{display:block;font:900 min(clamp(84px,27vw,190px),calc((100vw - 2*var(--rand))/(var(--g,1)*.385)))/.84 Archivo,sans-serif;font-stretch:62%;text-transform:uppercase;letter-spacing:-.025em;color:var(--zettel);white-space:nowrap}
 .g-stufen li p{margin:12px 0 0;font-size:20px;line-height:1.4;max-width:27em}
 .g-stufen a{color:#fff}
 @media (prefers-reduced-motion:no-preference){.g-abend.lebt li{opacity:.28;transition:opacity .45s}.g-abend.lebt li.an{opacity:1}}
@@ -764,7 +764,8 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
  .g-lauf{padding-top:4px}
  .g-foto{margin:26px 0 0 min(0px,calc((1240px - 100vw)/2 - var(--rand)))}.g-foto img{aspect-ratio:auto;height:min(52vh,460px)}.g-foto figcaption{padding-inline:max(0px,calc((100vw - 1240px)/2 + var(--rand))) 0}
  .g-klapp:first-of-type{border-top:0}.g-klapp{border:0}.g-klapp summary{pointer-events:none;padding:0 0 10px}.g-klapp summary:after{display:none}.g-klapp+.g-klapp{margin-top:34px}.g-klapp summary h3{font-size:24px}
- .g-stufen{padding-top:88px;padding-bottom:88px}.g-stufen li{min-height:0;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center;padding:min(4.5vh,40px) 0;row-gap:0}.g-stufen time{font-size:min(13vw,24vh,190px,calc(33vw/(var(--g,1)*.5)))}.g-stufen li:has(.eigen-ziel) time{grid-row:1/3}.g-stufen li:has(.eigen-ziel) p{align-self:end}.g-stufen li .eigen-ziel{grid-column:2;align-self:start!important;font-size:18px}.g-stufen li p{font-size:24px;margin:0}
+ .g-himmel:after{background:linear-gradient(90deg,rgba(20,10,12,.5),rgba(20,10,12,.72) 55%)}
+ .g-stufen{padding-top:88px;padding-bottom:88px}.g-stufen li{min-height:0;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center;padding:min(4.5vh,40px) 0;row-gap:0}.g-stufen time{font-size:min(13vw,24vh,168px,calc(33vw/(var(--g,1)*.5)))}.g-stufen li:has(.eigen-ziel) time{grid-row:1/3}.g-stufen li:has(.eigen-ziel) p{align-self:end}.g-stufen li .eigen-ziel{grid-column:2;align-self:start!important;font-size:18px}.g-stufen li p{font-size:24px;margin:0}
  .g-eigen{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);align-items:center;margin-top:120px}.g-eigen>img{height:100%;max-height:560px;aspect-ratio:auto;min-height:420px}.g-eigen .k{padding:48px 56px;max-width:600px}
  .g-weiter{padding-top:104px}.g-weiter ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:1240px;margin:28px auto 0}.g-weiter li{width:auto;max-width:none}.g-weiter b{font-size:min(3.4vw,44px,calc(26vw/(var(--l)*.53)));left:24px;right:24px;bottom:24px}
  /* Momente am Laptop: offenes Fotoraster im Seitenraster, alles auf einen Blick; gewischt wird nur am Handy */

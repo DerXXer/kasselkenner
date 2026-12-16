@@ -6,35 +6,37 @@ kurz: Bergpark
 bild: teufelsbruecke.jpg
 stand: 2026-12-01
 blick: Eintritt=Park frei | Geöffnet=ganzjährig | Rundweg=rund 2,3 km bergab | Anreise=Tram 4, dann Bus 22 | Parken=am Herkules und am Schloss | Welterbe=seit 2013
-weiter: wasserspiele-kassel, herkules-kassel, habichtswald-wandern
+weiter: wasserspiele-kassel, herkules-kassel, kassel-im-winter
+sprung: Erleben=#was-gibt-es-im-bergpark | Rundweg=#wie-laeuft-man-den-bergpark-an-einem-tag-ab | Preise=#was-kosten-die-tickets-im-bergpark | Anreise=#wie-komme-ich-zum-bergpark-wilhelmshoehe | Fragen=#haeufige-fragen
 ---
 # Bergpark Wilhelmshöhe in Kassel: was dich erwartet
 
 Der Bergpark Wilhelmshöhe zieht sich im Westen Kassels einen steilen Hang hinauf, mit dem Herkules ganz oben, Schloss Wilhelmshöhe unten und der Löwenburg dazwischen. Für einen Tag draußen ist er die erste Adresse in Kassel, am entspanntesten, wenn du oben startest und bergab gehst.
 
-## Was ist der Bergpark Wilhelmshöhe?
+:::momente Was gibt es im Bergpark?
+loewenburg-abendsonne.jpg@24% 50% | In einer Ritterburg landen | Die Löwenburg wurde gleich als Ruine gebaut. Hinein kommst du mit Führung zur vollen Stunde. | [Zur Löwenburg](/loewenburg-kassel/)
+=515 Meter | Vom Herkules hinunterschauen | So hoch steht er über dem Meer. Von dort siehst du, wie Park, Schloss und Stadt in einer Linie liegen. | [Zum Herkules](/herkules-kassel/)
+grosse-fontaene.jpg@56% 50% | Die Fontäne steigen sehen | Rund 50 Meter hoch, ganz ohne Pumpe. Von Mai bis Oktober an festen Tagen um 15.45 Uhr. | [Zu den Wasserspielen](/wasserspiele-kassel/)
+gemaeldegalerie.jpg@60% 50% | Vor den Alten Meistern stehen | Im Schloss hängt die Gemäldegalerie, dazu kommt die Antikensammlung. | [Zum Schloss Wilhelmshöhe](/schloss-wilhelmshoehe/)
+merkurtempel.jpg@50% 50% | Kleine Tempel im Wald finden | Abseits der großen Wege steht plötzlich der Merkurtempel zwischen den Bäumen.
+=200 Jahre | Unter alten Bäumen sitzen | So alt sind manche Bäume im Park. Und schattig ist es darunter auch noch.
+:::
 
-Der Bergpark gilt als größter Bergpark Europas. Angefangen hat alles als barocker Garten der Landgrafen, später wurde daraus ein weitläufiger englischer Landschaftsgarten mit Teichen, Wasserfällen und alten Bäumen, manche über 200 Jahre alt. Unterwegs wechseln sich schattige Wege und weite Ausblicke ab.
+:::abend Ein Wasserspieltag von oben nach unten | peneuskaskaden.jpg@50% 55%
+10 Uhr | Das Oktogon am Herkules öffnet. Du bist mit Tram 4 und Bus 22 hochgefahren und schaust erst einmal über die ganze Stadt.
+12 Uhr | Mittagspause am Herkules. Danach suchst du dir einen Platz an den Kaskaden.
+14.30 Uhr | Das Wasser läuft los, und du gehst mit. Das gibt es vom 1. Mai bis 3. Oktober immer mittwochs, sonntags und feiertags.
+15.45 Uhr | Unten steigt die Große Fontäne. Bis 17 Uhr bekommst du danach noch Kaffee im Café Jérôme im Schloss.
+Danach | Schuhe aus, Füße hoch. Vom Schloss bist du zu Fuß in 14 Minuten in der Wohnung Löwenburg. | EIGEN
+:::
 
-## Seit wann ist der Bergpark UNESCO-Welterbe?
-
-Seit 2013 gehört der Bergpark mit seinen historischen Wasserkünsten zum UNESCO-Welterbe. Aufgenommen hat ihn das Welterbekomitee am 23. Juni 2013.
-
-## Was gibt es im Bergpark?
-
-![Merkurtempel](merkurtempel.jpg)
-
-Der Eintritt in den Park ist frei, und der Herkules ganz oben steht auf 515 Metern über dem Meer.
-
-**Herkules.** Das Wahrzeichen Kassels thront oben über dem Bergpark, an seinem Fuß beginnen die Kaskaden. Von dort blickst du über Schloss, Stadt und Kasseler Becken. Mehr unter [Herkules Kassel](/herkules-kassel/).
-
-**Löwenburg.** Eine Ritterburg, die gleich als Ruine gebaut wurde. Hinein kommst du nur mit Führung zur vollen Stunde. Mehr unter [Löwenburg Kassel](/loewenburg-kassel/).
-
-**Schloss Wilhelmshöhe.** Das Schloss am unteren Ende des Parks war einst Sommerresidenz der Kaiserfamilie. Heute zeigt es die Gemäldegalerie Alte Meister und die Antikensammlung. Mehr unter [Schloss Wilhelmshöhe](/schloss-wilhelmshoehe/).
-
-**Wasserspiele.** Von Mai bis Oktober rauscht das Wasser an festen Tagen ohne Pumpen vom Herkules bis zur Großen Fontäne. Das Schauspiel dauert rund eineinhalb Stunden und kostet keinen Eintritt. Mehr unter [Wasserspiele Kassel](/wasserspiele-kassel/).
-
-Was es in der Stadt zu sehen gibt, steht unter [Kassel Sehenswürdigkeiten](/kassel-sehenswuerdigkeiten/).
+:::wahl Worauf hast du heute Lust?
+Nur kurz raus | =30 Minuten | Vom Herkules zum Schloss | So lange gehst du bergab, wenn du nicht stehen bleibst. Rechne lieber mit mehr, du wirst stehen bleiben. | [Zum Weg](#wie-laeuft-man-den-bergpark-an-einem-tag-ab)
+Burg und Ritter | loewenburg-burghof.jpg@60% 50% | Einmal durchs Burgtor | Der Rundgang dauert eine Stunde. Buch deinen Platz am besten vorher. | [Zur Löwenburg](/loewenburg-kassel/)
+Alles an einem Tag | =8 Euro | Das Tagesticket Wilhelmshöhe | Schloss, Löwenburg und in der Saison der Herkules sind drin. Bis 17. Januar 2027 kostet es wegen der Ausstellung „DÜRER“ 12 Euro. | [Alle Preise](#was-kosten-die-tickets-im-bergpark)
+Es regnet | gewaechshaus-kamelien.jpg@50% 50% | Ins warme Gewächshaus | Vom 1. November bis 31. März stehst du hier zwischen Palmen, Orchideen und Kamelien. | [Kassel im Winter](/kassel-im-winter/)
+Mit Hund | =An der Leine | Die große Runde zu zweit | Dein Hund darf mit, an der kurzen Leine und auf den Wegen. | [Kassel mit Hund](/kassel-mit-hund/)
+:::
 
 ## Wie läuft man den Bergpark an einem Tag ab?
 
@@ -53,13 +55,23 @@ Vom Herkules bis zum Schloss sind es rund 2,3 km, und es geht nur bergab. Am beq
 
 Mit Pausen, Ausblicken und einem Museum zwischendurch füllt der Weg gut einen ganzen Tag.
 
-## Wie lange läuft man vom Herkules zum Schloss Wilhelmshöhe?
+## Gut zu wissen
+
+### Was ist der Bergpark Wilhelmshöhe?
+
+Der Bergpark gilt als größter Bergpark Europas. Angefangen hat alles als barocker Garten der Landgrafen, später wurde daraus ein weitläufiger englischer Landschaftsgarten mit Teichen, Wasserfällen und alten Bäumen, manche über 200 Jahre alt. Unterwegs wechseln sich schattige Wege und weite Ausblicke ab.
+
+### Seit wann ist der Bergpark UNESCO-Welterbe?
+
+Seit 2013 gehört der Bergpark mit seinen historischen Wasserkünsten zum UNESCO-Welterbe. Aufgenommen hat ihn das Welterbekomitee am 23. Juni 2013.
+
+### Wie lange läuft man vom Herkules zum Schloss Wilhelmshöhe?
 
 Bergab sind es rund 2,3 Kilometer und reine Gehzeit von etwa 30 Minuten, wenn du ohne Halt durchgehst. Das schafft allerdings kaum jemand: Die Treppen an den Kaskaden wollen mit Bedacht genommen werden, und an Teufelsbrücke, Aquädukt und Fontäne bleibt man ohnehin stehen. An Wasserspieltagen folgst du dem Wasser von 14.30 Uhr bis etwa 16 Uhr, also rund eineinhalb Stunden.
 
 Andersherum ist es ein anderer Spaziergang: Vom Schloss hinauf zum Herkules rechnest du etwa 1,5 Stunden über Wege und Treppen. Wer nicht bergauf will, fährt mit Tram 4 und Bus 22 nach oben und läuft nur hinunter.
 
-## Wo kann man im Bergpark essen?
+### Wo kann man im Bergpark essen?
 
 Am Herkules gibt es Gastronomie. Die Kaskadenwirtschaft Grischäfer im Park ist wegen Renovierung geschlossen. Unten im Schloss lädt das Café Jérôme ein, dienstags bis sonntags von 10 bis 17 Uhr, auch ohne Museumsbesuch. Gleich in der Nähe liegt die „Alte Wache“, auch „Gloria in der Alten Wache“ genannt.
 

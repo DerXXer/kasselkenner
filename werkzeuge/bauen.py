@@ -249,7 +249,9 @@ def momente_block(kopf, block):
 
 
 def abend_block(kopf, block):
-    stufen = "".join(f"<li><time{"" if z[0][:1].isdigit() else f" style={chr(34)}--g:{len(z[0])}{chr(34)}"}>{inline(z[0])}</time><p>{inline(z[1])}</p>{EIGEN_ZIEL if z[2:] == ["EIGEN"] else ""}</li>" for z in block)
+    # eine lange Uhrzeit (14.30 Uhr) bestimmt die Größe für alle, sonst wirken die Zeilen zufällig groß (Aaron, 16.12.2026)
+    lang = max([len(z[0]) for z in block if z[0][:1].isdigit() and len(z[0]) > 7], default=0)
+    stufen = "".join(f"<li><time{"" if z[0][:1].isdigit() and not lang else f" style={chr(34)}--g:{max(lang, len(z[0]))}{chr(34)}"}>{inline(z[0])}</time><p>{inline(z[1])}</p>{EIGEN_ZIEL if z[2:] == ["EIGEN"] else ""}</li>" for z in block)
     return (f'<section class="g-voll g-abend" aria-labelledby="{anker(kopf[0])}"><div class="g-himmel">{guide_foto(kopf[1], "../", "(max-width:899px) 160vw, 100vw")}</div>'
             f'<div class="g-stufen"><h2 id="{anker(kopf[0])}" style="--l:{laengstes(kopf[0])}">{inline(kopf[0])}</h2><ol>{stufen}</ol></div></section>')
 
