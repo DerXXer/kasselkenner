@@ -942,7 +942,7 @@ def startseite(meta, h1_text, lede, rest, alle):
     zeilen = "".join(f'<li data-ort="{o}"{" data-saison" if sa else ""}><a href="{s}/"><span class="name">{html.escape(n)}</span><span class="wann">{HEUTE_FEST[o]}</span></a></li>'
                      for o, n, s, sa in HEUTE if s in alle)
     tag_titel, tag_satz, stationen = TAG_WINTER if md >= "1101" or md <= "0331" else TAG_WASSER
-    stationen_html = "".join(f"""<li class="t-{Path(b).stem}"{f' data-bis="{bis}"' if bis else ""}><a href="{s}/">{foto(b, "(max-width:760px) 100vw, 46vw")}<span class="txt"><span class="zeit">{z}</span><b>{html.escape(t)}</b><span class="dazu">{html.escape(satz)}</span></span></a></li>"""
+    stationen_html = "".join(f"""<li class="t-{Path(b).stem}"{f' data-bis="{bis}"' if bis else ""}><a href="{s}/">{foto(b, "(max-width:760px) 100vw, 60vw")}<span class="txt"><span class="zeit">{z}</span><b>{html.escape(t)}</b><span class="dazu">{html.escape(satz)}</span></span></a></li>"""
                              for z, t, satz, s, b, bis in stationen if s in alle and (bis is None or bis >= heute.isoformat()))
     termine = [x for x in DEMNAECHST if x[4] in alle and x[1] >= heute.isoformat()]
     kommt = "".join(f'<li data-von="{von}" data-bis="{bis}"{f""" data-foto="{Path(TERMIN_BILD[t]).stem}" """ if t in TERMIN_BILD else ""}><a href="{s}/"><span class="datum">{html.escape(d)}</span><b>{html.escape(t)}</b><span class="noch"></span></a></li>'
@@ -968,7 +968,7 @@ def startseite(meta, h1_text, lede, rest, alle):
 <div class="heute"><h2>Jetzt in Kassel</h2><p class="heute-tag">Übliche Öffnungszeiten</p><ul>{zeilen}</ul>
 <button class="heute-mehr" type="button" aria-expanded="false">Alle Ziele anzeigen</button></div></div></section>
 {knoepfe(alle, md)}
-<section class="tagesplan"><div class="breite"><h2>{html.escape(tag_titel)}</h2><p>{html.escape(tag_satz)}</p><ol>{stationen_html}</ol></div></section>
+<section class="tagesplan"><div class="breite"><h2>{html.escape(tag_titel)}</h2><p>{html.escape(tag_satz)}</p></div><ol>{stationen_html}</ol></section>
 <section class="demnaechst"><div class="breite"><div class="liste"><h2>Das kommt in Kassel</h2><ol>{kommt}</ol><p><a class="knopf" href="termine-kassel-2027/">Termine 2027 ansehen</a><span>Auch als Kalender fürs Handy.</span></p></div><div class="fotos">{termin_fotos}</div></div></section>
 <section class="breite zuhause-platz">{eigen_gross()}</section>
 <section class="breite register"><h2>Alle Ratgeber</h2><div>{register}</div></section>
