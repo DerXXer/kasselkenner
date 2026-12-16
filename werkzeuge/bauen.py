@@ -833,11 +833,11 @@ WAHL = [
         ("Durch den Wald wandern", "Rundwege ab 2 Kilometern.", "habichtswald-wandern", None, "kassel-steig-markierung-herkules.jpg", *J),
         ("Durch die Karlsaue", "Ein weiter Park an der Fulda.", "orangerie-karlsaue", None, "karlsaue-winter-schnee.jpg", "1101", "0331"),
         ("Durch die Karlsaue", "Ein weiter Park an der Fulda.", "orangerie-karlsaue", None, "karlsaue-wasserachse.jpg", "0401", "1031"),
-        ("Die ganze Stadt sehen", "Die schönsten Aussichten.", "aussichtspunkte-kassel", None, "hohes-gras-baumkronen.jpg", "0401", "1031")]),
+        ("Die ganze Stadt sehen", "Die schönsten Aussichten.", "aussichtspunkte-kassel", None, "blick-bergpark-stadtteile.jpg", "0401", "1031")]),
     ("Mit Hund", [
         ("Zusammen durch den Bergpark", "An der kurzen Leine darf er mit.", "bergpark-wilhelmshoehe", None, "herkules-abendhimmel-teich.jpg", *J),
         ("Wiesen und Wasser", "Die Karlsaue, an der kurzen Leine.", "orangerie-karlsaue", None, "karlsaue-spaziergang-hund.jpg", *J),
-        ("Lange Runden im Wald", "2 bis 18 Kilometer.", "habichtswald-wandern", None, "wegweiser-habichtswaldsteig.jpg", *J),
+        ("Lange Runden im Wald", "2 bis 18 Kilometer.", "habichtswald-wandern", None, "hohes-gras-baumkronen.jpg", *J),
         ("Wo er mit darf", "In Bus und Tram fährt er kostenlos.", "kassel-mit-hund", None, "fulda-spitzhacke.jpg", *J)]),
     ("Ganzes Wochenende", [
         ("Zwei Tage, ein Plan", "Samstag die Innenstadt, Sonntag der Bergpark.", "kassel-wochenende", None, "laserscape-karlsaue.jpg", *J),
