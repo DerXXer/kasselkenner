@@ -14,7 +14,7 @@ Alle fünf Jahre wird Kassel für einen Sommer zur Bühne der Gegenwartskunst: D
 
 ## Was ist die documenta?
 
-Seit den Fünfzigerjahren kommt die documenta alle fünf Jahre für 100 Tage nach Kassel, deshalb heißt sie auch „Museum der hundert Tage“. Ihr Mittelpunkt ist bis heute das Fridericianum am Friedrichsplatz. Im Sommer ist die ganze Innenstadt voller Besucher aus aller Welt, und an vielen Ecken stößt du auf Kunst, auch dort, wo du sie nicht erwartest.
+Seit den Fünfzigerjahren kommt die documenta alle fünf Jahre für 100 Tage nach Kassel, deshalb heißt sie auch „Museum der hundert Tage“. Ihr Mittelpunkt ist bis heute das Fridericianum am Friedrichsplatz. Im Sommer ist die ganze Innenstadt voller Besucher aus aller Welt, und an vielen Ecken stößt du auf Kunst, auch dort, wo du sie nicht erwartest. Viele Werke früherer Ausstellungen sind geblieben: Wo sie stehen, zeigt die Übersicht der [documenta-Kunstwerke in Kassel](/documenta-kunstwerke-kassel/).
 
 ## Was ist das Thema der documenta 16?
 

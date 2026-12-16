@@ -54,6 +54,8 @@ Vom [Schloss Wilhelmshöhe](/schloss-wilhelmshoehe/) brauchst du zu Fuß etwa 1,
 
 Unser Tipp: Mit dem Bus hinauf und dann gemütlich zu Fuß hinunter. Vom Herkules bis zum Schloss sind es rund 2,3 Kilometer bergab, mit dem Blick über die Stadt immer vor Augen.
 
+Wer länger wandern will: Am Herkules beginnt und endet der [Kassel-Steig](/kassel-steig-bus-tram/), der in zwölf Etappen einmal um Kassel führt.
+
 ## Was kostet der Eintritt am Herkules?
 
 8 Euro für Erwachsene, ermäßigt 5 Euro, unter 18 Jahren gar nichts: Ins Oktogon und auf die Aussichtsplattform kommst du mit dem Tagesticket Wilhelmshöhe. Tickets gibt es im Besucherzentrum am Parkplatz hinter dem Herkules.
