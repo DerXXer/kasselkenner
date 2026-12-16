@@ -18,9 +18,17 @@ teufelsbruecke-eis.jpg@50% 50% | Eis an der Teufelsbrücke suchen | Im Februar 2
 gewaechshaus-kamelien.jpg | Zwischen Kamelien auftauen | Das Große Gewächshaus öffnet nur in der kalten Jahreszeit, bis 31. März. | [Zeiten und Eintritt](#warum-lohnt-sich-das-grosse-gewaechshaus-im-winter)
 kurhessen-therme-aussen.jpg | Im Dampf der Therme sitzen | Außenbecken mit 31 Grad und Thermalsole, täglich von 9 bis 22 Uhr. | [Zur Kurhessen-Therme](/kurhessen-therme/)
 weihnachtsmarkt-kassel.jpg@42% 0 | Durch die Lichter bummeln | Der Märchenweihnachtsmarkt läuft bis 30. Dezember, vom 24. bis 26. Dezember ist Pause. | [Zum Weihnachtsmarkt](/weihnachtsmarkt-kassel/)
-laserscape-ueber-kassel.jpg@50% 36% | Samstags dem Laser folgen | Die Laserscape leuchtet jeden Samstag nach Einbruch der Dunkelheit über der Stadt.
+laserscape-ueber-kassel.jpg@50% 36% | Samstags den Laser suchen | Die Laserscape leuchtet jeden Samstag nach Einbruch der Dunkelheit über der Stadt.
 habichtswald-winter.jpg | Durch den Winterwald laufen | Hinter dem Herkules beginnt der Habichtswald. | [Vier Touren](/habichtswald-wandern/)
 sichelbachbecken-wintersonne.jpg | Wintersonne im Bergpark einfangen | Der Park ist das ganze Jahr offen und kostet keinen Eintritt. | [Was im Park offen ist](#was-kannst-du-im-winter-im-bergpark-machen)
+:::
+
+:::wahl Wie ist das Wetter gerade?
+Es schneit | herkules-achse-daemmerung.jpg@50% 60% | ^ Rauf zum Herkules | Von oben schaust du über die Kaskaden bis in die Stadt. Aufwärmen kannst du dich im Besucherzentrum, dienstags bis sonntags von 10 bis 17 Uhr. | [Was im Park offen ist](#was-kannst-du-im-winter-im-bergpark-machen)
+Es regnet | gemaeldegalerie.jpg@60% 50% | Ins Schloss zu den Gemälden | Mit dem Tagesticket Wilhelmshöhe kommst du am selben Tag auch ins warme Gewächshaus. | [Zum Schloss Wilhelmshöhe](/schloss-wilhelmshoehe/)
+Es ist eisig | =37 Grad | Ab in die Therme | So warm sind die Hot Whirlpools in der Kurhessen-Therme. Offen ist täglich von 9 bis 22 Uhr. | [Zur Kurhessen-Therme](/kurhessen-therme/)
+Alles grau | =7000 Sterne | Unter die Kuppel | Im Planetarium ist der Himmel immer klar. Vorführungen gibt es donnerstags bis sonntags zwischen 10 und 17 Uhr. | [Zum Planetarium](/planetarium-kassel/)
+Schon dunkel | friedrichsplatz-winterabend.jpg@40% 50% | In die Stadt zu den Lichtern | Samstags zieht der Laser über den Friedrichsplatz. Bis 30. Dezember hat der Weihnachtsmarkt bis 20 Uhr offen, vom 24. bis 26. Dezember ist Pause. | [Zum Weihnachtsmarkt](/weihnachtsmarkt-kassel/)
 :::
 
 ## Zeiten, Preise und Tipps

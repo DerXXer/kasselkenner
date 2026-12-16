@@ -15,8 +15,8 @@ weiter: documenta-uebernachten, termine-kassel-2027, uebernachten-kassel
 Alle fünf Jahre wird Kassel für einen Sommer zur Bühne der Gegenwartskunst: Die documenta 16, kurz D16, verteilt sich über die ganze Stadt, und zwischen den Ausstellungsorten bist du mit Tram, Rad oder zu Fuß unterwegs. Der Vorverkauf läuft schon. Wer mehrere Tage bleiben oder von weiter her anreisen will, sucht sich jetzt am besten das passende Ticket und die [Unterkunft zur documenta](/documenta-uebernachten/) aus.
 
 :::momente Was du von der documenta schon heute siehst
-himmelsstuermer-wolken.jpg@62% 50% | Dem Himmelsstürmer nachschauen | Er läuft seit der documenta 9 im Jahr 1992 in den Himmel, auf dem Vorplatz des Kulturbahnhofs.
-laserscape-ueber-kassel.jpg@50% 36% | Den Laser am Nachthimmel finden | Kunst von der documenta 6. Die Laserscape leuchtet jeden Samstag nach Einbruch der Dunkelheit.
+himmelsstuermer-wolken.jpg@62% 50% | Dem Himmelsstürmer nachschauen | Auf dem Vorplatz des Kulturbahnhofs läuft er einfach weiter nach oben.
+laserscape-ueber-kassel.jpg@50% 36% | Den Laser am Nachthimmel finden | Die Laserscape leuchtet jeden Samstag nach Einbruch der Dunkelheit.
 =7000 Eichen | Unter den Bäumen von Beuys laufen | Du erkennst sie an den Basaltstelen daneben. Der erste und der letzte Baum stehen vor dem Fridericianum.
 spitzhacke-fulda.jpg@40% 50% | An der Spitzhacke am Wasser sitzen | Die riesige Hacke steht am Ufer der Fulda, ein guter Platz für eine Pause.
 karlsaue-wasserachse.jpg | Durch die Karlsaue streifen | 2022 war der Park selbst Ausstellungsort. | [Zur Karlsaue](/orangerie-karlsaue/)
@@ -27,21 +27,39 @@ karlsaue-wasserachse.jpg | Durch die Karlsaue streifen | 2022 war der Park selbs
 
 Seit den Fünfzigerjahren kommt die documenta alle fünf Jahre für 100 Tage nach Kassel, deshalb heißt sie auch „Museum der hundert Tage“. Ihr Mittelpunkt ist bis heute das Fridericianum am Friedrichsplatz. Im Sommer ist die ganze Innenstadt voller Besucher aus aller Welt, und an vielen Ecken stößt du auf Kunst, auch dort, wo du sie nicht erwartest.
 
-## Was ist das Thema der documenta 16?
+:::reise Eine Zeitreise durch die documenta
+1955 | fridericianum-friedrichsplatz.jpg@55% 50% | Arnold Bode ruft die documenta ins Leben. Das Fridericianum ist von Anfang an ihr Mittelpunkt.
+1977 | laserscape-karlsaue.jpg@50% 50% | Zur documenta 6 ziehen Laserstrahlen durch die Nacht, einer vom Fridericianum bis zum Herkules. Samstags leuchten sie heute noch.
+1982 | =wein 7000 Eichen | Joseph Beuys beginnt mit seinen 7000 Eichen. Fünf Jahre später ist das Kunstwerk fertig, und die Stadt ist grüner.
+1992 | himmelsstuermer.jpg@82% 50% | Zur documenta 9 läuft der Himmelsstürmer los. Am Friedrichsplatz kommt die documenta Halle dazu.
+2027 | =blau 100 Tage Kunst | Diesmal bist du dabei. Am 12. Juni geht die documenta 16 los.
+:::
+
+## Was schon feststeht und was noch offen ist
+
+![Friedrichsplatz bei Nacht](friedrichsplatz-tram-nacht.jpg)
+
+### Was ist das Thema der documenta 16?
 
 Ein Titel oder Motto ist bisher nicht bekannt. Künstlerische Leiterin der D16 ist Naomi Beckwith vom Solomon R. Guggenheim Museum in New York. Sie will mit ihrem Team auf die großen Fragen der Gegenwart eingehen. Im Mittelpunkt stehen künstlerische Praktiken, Musik, Performances, Improvisation und gemeinsames Lernen, die verbinden sollen.
 
-## Wo findet die documenta 2027 statt?
-
-![Friedrichsplatz bei Nacht](friedrichsplatz-tram-nacht.jpg)
+### Wo findet die documenta 2027 statt?
 
 Die D16 wird an mehreren Orten über das Stadtgebiet verteilt sein. Die Liste der Orte steht noch aus. Ein Leitsystem und ein kostenloser Lageplan sind geplant, und die Rundgänge starten am Welcome Center am Friedrichsplatz. Was es in der Stadt sonst zu sehen gibt, steht unter [Kassel Sehenswürdigkeiten](/kassel-sehenswuerdigkeiten/).
 
 Zum Vergleich 2022: Damals waren unter anderem das Fridericianum, die documenta Halle, das Ottoneum, das Hallenbad Ost und die [Karlsaue](/orangerie-karlsaue/) Ausstellungsorte. Gerade dieser Wechsel zwischen Museum, altem Hallenbad und Park macht den Reiz aus.
 
-## Wie voll wird es?
+### Wie voll wird es?
 
 Zur documenta 14 kamen 2017 891.500 Besucher nach Kassel, zur documenta fifteen 2022 waren es rund 738.000 Besuche. Unterkünfte sind im documenta-Sommer entsprechend gefragt, mehr dazu unter [Unterkunft zur documenta](/documenta-uebernachten/).
+
+:::wahl Wie lange bleibst du?
+Nur abends | =12 Euro | Das Abendticket | Du schaust von 17 bis 20 Uhr vorbei. Ermäßigt zahlst du 8 Euro. | [Alle Tickets](#was-kosten-tickets-fuer-die-documenta-2027)
+Einen Tag | =29 Euro | Das Tagesticket | Du darfst in alle Ausstellungsorte, von 10 bis 20 Uhr. Bus und Bahn in Kassel sind an dem Tag dabei. Ermäßigt zahlst du 19 Euro. | [Alle Tickets](#was-kosten-tickets-fuer-die-documenta-2027)
+Zwei Tage | =45 Euro | Das 2-Tagesticket | Es gilt an zwei Tagen hintereinander. Ermäßigt zahlst du 32 Euro. | [Wo du gut übernachtest](/documenta-uebernachten/)
+Fünf Tage und mehr | =125 Euro | Das Dauerticket | Du kommst den ganzen Sommer, so oft du willst. Es läuft auf deinen Namen, ermäßigt für 100 Euro. | [Alle Tickets](#was-kosten-tickets-fuer-die-documenta-2027)
+Mit der Familie | =60 Euro | Das Familienticket | Es gilt für bis zu zwei Erwachsene und drei Kinder bis 17 Jahre. Bis einschließlich zwölf kommen Kinder immer umsonst hinein. | [Alle Tickets](#was-kosten-tickets-fuer-die-documenta-2027)
+:::
 
 ## Praktisches: Tickets, Bus und Bahn, Anreise
 

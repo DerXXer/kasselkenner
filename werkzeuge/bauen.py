@@ -199,8 +199,9 @@ def monatskalender(reihen):
 
 # Guides als Erlebnis (Entwurf 16.12.2026): Handy zuerst. Bausteine „:::momente“ (Wischgeschichte, am Laptop Fotopaneele)
 # und „:::abend“ (Uhrzeiten vor stehendem Nachtfoto). Bildangabe „datei.jpg@35% 50%“ setzt den Ausschnitt,
-# „=17 Uhr“ statt eines Bildes macht eine Plakatkachel.
-BLOCK_BILD = re.compile(r"^(?:([\w.-]+\.jpg)(?:@[^|]*)?\s*\||:::abend [^|]+\|\s*([\w.-]+\.jpg))", re.M)
+# „=17 Uhr“ statt eines Bildes macht eine Plakatkachel. „:::reise“ (Jahr | Bild oder =Farbe | Text) wechselt das Bild beim Scrollen,
+# „:::wahl Frage“ (Knopf | Bild oder =Wort | Titel | Satz | Link) zeigt die Antwort, die angetippt wird.
+BLOCK_BILD = re.compile(r"^(?:(?:[^|\n:]{1,24}\|\s*)?([\w.-]+\.jpg)(?:@[^|]*)?\s*\||:::abend [^|]+\|\s*([\w.-]+\.jpg))", re.M)
 GROSS = set()  # Bilder, die randlos stehen und auch in 1920 Pixeln gebraucht werden
 
 
@@ -232,10 +233,9 @@ def momente_block(kopf, block):
             plakate += 1
         else:
             art, grund = "bild", foto(bild, "../", "(max-width:899px) 120vw, 66vw")
-        kacheln.append(f'<li class="{art}{" an" if nr == 0 else ""}">{grund}<span class="hoch" aria-hidden="true">{inline(titel)}</span>'
-                       f'<div class="txt"><h3 style="--l:{laengstes(titel)}">{inline(titel)}</h3><p>{inline(satz)}</p>{f"<p class=ziel>{inline(link)}</p>" if link else ""}</div></li>')
+        kacheln.append(f'<li class="{art}{" an" if nr == 0 else ""}">{grund}<div class="txt"><h3 style="--l:{laengstes(titel)}">{inline(titel)}</h3><p>{inline(satz)}</p>{f"<p class=ziel>{inline(link)}</p>" if link else ""}</div></li>')
     return (f'<section class="g-voll g-momente" aria-labelledby="{anker(kopf[0])}"><div class="g-mkopf"><h2 id="{anker(kopf[0])}" style="--l:{laengstes(kopf[0])}">{inline(kopf[0])}</h2>'
-            f'<div class="g-pfeile"><button type="button" aria-label="Zurück">←</button><button type="button" aria-label="Weiter">→</button></div></div>'
+            f'</div>'
             f'<div class="g-segmente" aria-hidden="true">{"<i></i>" * len(block)}</div><ul tabindex="0">{"".join(kacheln)}</ul></section>')
 
 
@@ -245,6 +245,33 @@ def abend_block(kopf, block):
             f'<div class="g-stufen"><h2 id="{anker(kopf[0])}" style="--l:{laengstes(kopf[0])}">{inline(kopf[0])}</h2><ol>{stufen}</ol></div></section>')
 
 
+def reise_block(kopf, block):
+    bilder = "".join(f'<div class="farbe {x[1][1:].split()[0]}"><b style="--l:{laengstes(x[1].partition(" ")[2])}">{inline(x[1].partition(" ")[2])}</b></div>' if x[1].startswith("=") else f'<div>{foto(x[1], "../", "(max-width:899px) 160vw, 60vw")}</div>'
+                     for x in block)
+    stufen = "".join(f'<li><strong>{inline(x[0])}</strong><p>{inline(x[2])}</p></li>' for x in block)
+    return (f'<section class="g-voll g-reise" aria-labelledby="{anker(kopf[0])}"><h2 id="{anker(kopf[0])}">{inline(kopf[0])}</h2>'
+            f'<div class="g-weg"><div class="g-buehne">{bilder}</div><ol>{stufen}</ol></div></section>')
+
+
+def wahl_block(kopf, block):
+    farben, knoepfe, tafeln, plakate = ["gelb", "orange", "wein"], "", "", 0
+    for nr, zelle in enumerate(block):
+        name, bild, titel, satz, link = (zelle + ["", ""])[:5]
+        if bild.startswith("="):
+            wort = bild[1:].strip()
+            art, grund = f"plakat {farben[plakate % 3]}", f'<p class="wort" style="--g:{len(wort)}">{inline(wort)}</p>'
+            plakate += 1
+        else:
+            art, grund = "bild" + (" oben" if titel.startswith("^") else ""), foto(bild, "../", "(max-width:899px) 120vw, 60vw")
+            titel = titel.lstrip("^ ")  # „^ Titel“: Text steht oben, wenn das Motiv unten liegt
+        knoepfe += f'<button type="button" aria-pressed="{"true" if nr == 0 else "false"}">{inline(name)}</button>'
+        tafeln += (f'<li class="{art}">{grund}<div class="txt"><p class="fall">{inline(name)}</p><h3 style="--l:{laengstes(titel)}">{inline(titel)}</h3><p>{inline(satz)}</p>'
+                   f'{f"<p class=ziel>{inline(link)}</p>" if link else ""}</div></li>')
+    return (f'<section class="g-voll g-wahl" aria-labelledby="{anker(kopf[0])}"><h2 id="{anker(kopf[0])}">{inline(kopf[0])}</h2>'
+            f'<div class="g-knoepfe">{knoepfe}</div><ul aria-live="polite">{tafeln}</ul></section>')
+
+
+BLOECKE = {"momente": momente_block, "abend": abend_block, "reise": reise_block, "wahl": wahl_block}
 SPRUNG = [("Zeiten", r"\bwann\b|öffnungszeit|geöffnet|uhrzeit|termin"), ("Preise", r"preis|koste|eintritt|ticket"),
           ("Anreise", r"komme? ich|kommst du|anreise|\bbus\b|\btram\b|hinkomm"), ("Parken", r"\bpark(e|en|platz|plätze|haus|häuser|st)\b")]
 
@@ -276,13 +303,12 @@ def klappen(rumpf):
     if len(re.findall(r"(?m)^<h3 ", rumpf)) < 2:
         return rumpf
     frei = re.findall(r'(?m)^<aside class="eigen-zeile".*</aside>$', rumpf)
-    for x in frei:
-        rumpf = rumpf.replace(x, "")
     erst, *teile = re.split(r"(?m)^(?=<h3 )", rumpf)
-    aus = [erst] + frei
+    aus = [erst]
     for x in teile:
-        h3, _, text = x.partition("</h3>")
-        aus.append(f'<details class="g-klapp"><summary>{h3}</h3></summary><div>{text}</div></details>')
+        zeile = next((f for f in frei if f in x), "")  # Einzeiler steht offen hinter der Frage, zu der er gehört
+        h3, _, text = x.replace(zeile, "").partition("</h3>") if zeile else x.partition("</h3>")
+        aus.append(f'<details class="g-klapp"><summary>{h3}</h3></summary><div>{text}</div></details>{zeile}')
     return "\n".join(aus)
 
 
@@ -364,7 +390,7 @@ def guide_seite(meta, h1_text, lede, rest, alle, tiefe, stand):
 def guide_werbung(slug, tiefe):
     _, titel, satz, tipp, _, _, seite_, bild, unterschrift = empfehlung(slug)
     href, rel = eigen_link(slug, tiefe, "kasten")
-    return (f'<aside class="g-eigen" aria-label="In eigener Sache">{foto(bild, tiefe, "(max-width:899px) 110vw, 60vw")}<div class="k"><p class="etikett">In eigener Sache</p>'
+    return (f'<aside class="g-eigen" aria-label="In eigener Sache">{foto(bild, tiefe, "(max-width:899px) 110vw, 60vw")}<div class="k"><p class="etikett">In eigener Sache, Wohnen am Bergpark</p>'
             f'<h2>{titel}</h2><p>{satz}</p><p>{tipp}</p><a class="pille" href="{href}"{rel}>{"Wohnung ansehen" if seite_ else "Wohnungen ansehen"}</a></div></aside>')
 
 
@@ -401,7 +427,7 @@ def markdown(rumpf):
                 aus.append(f'<h{ebene} id="{anker(text)}">{inline(text)}</h{ebene}>')
             i += 1
             continue
-        m = re.match(r":::(momente|abend) (.+)", z)
+        m = re.match(r":::(momente|abend|reise|wahl) (.+)", z)
         if m:
             block = []
             i += 1
@@ -412,7 +438,7 @@ def markdown(rumpf):
             i += 1
             kopfzeile = [c.strip() for c in m.group(2).split("|")]
             toc.append((anker(kopfzeile[0]), kopfzeile[0]))
-            aus.append((momente_block if m.group(1) == "momente" else abend_block)(kopfzeile, block))
+            aus.append(BLOECKE[m.group(1)](kopfzeile, block))
             continue
         if z.startswith("|"):
             reihen = []
@@ -469,47 +495,48 @@ WOHNUNG = {  # Kurzname (für /zu/-Zählseiten) -> (Wohnungsseite oder "" = Übe
     "herkules": ("herkules-whirlpool-im-garten-100-m2-6-gaste", "wohnung-herkules.jpg", "Wohnung Herkules"),
     "romantisch": ("romantische-wohnung-dachbalkon-mit-herkulesblick", "wohnung-romantisch.jpg", "Romantische Wohnung"),
 }
+# Hauptperson ist immer der Gast, nie „unsere Wohnung“ oder „wir vermieten“ (Aaron, 16.12.2026); wer wirbt, steht im Etikett
 EMPFEHLUNG = {  # Titel, Satz, Tipp, Wohnung (Kurzname oder "" = Übersicht), Zeile (Einzeiler im Text)
-    "wasser": ("Nach dem Finale zu Fuß nach Hause",
-               "Von unserer Wohnung Löwenburg in der Lindenstraße gehst du 14 Minuten flach zum Schloss Wilhelmshöhe. Kein Parkplatzsuchen, kein Stau nach den Wasserspielen.",
-               "Zwei Schlafzimmer, eigene Küche, für bis zu 4 Personen.", "loewenburg",
-               "Unsere Wohnung Löwenburg liegt 14 Minuten zu Fuß vom Schloss Wilhelmshöhe."),
-    "berg": ("Der Bergpark als Vorgarten",
-             "Von unserer Wohnung Löwenburg sind es 14 Minuten zu Fuß zum Schloss und 18 Minuten zur Löwenburg. Morgens bist du im Park, bevor die Busse kommen.",
-             "Zwei Schlafzimmer, eigene Küche, für bis zu 4 Personen.", "loewenburg",
-             "Wir vermieten Ferienwohnungen in Bad Wilhelmshöhe, 14 Minuten zu Fuß vom Schloss."),
-    "parken": ("Auto abstellen, Park zu Fuß",
-               "An unseren Häusern in Bad Wilhelmshöhe parkst du kostenlos an der Straße. Zum Bergpark gehst du zu Fuß oder fährst mit der Linie 4, Parkgebühren am Park fallen weg.",
-               "Unser Tipp: die Wohnung „Herkules“ mit Garten und Whirlpool für bis zu 6 Personen.", "herkules",
-               "Bei uns parkst du kostenlos an der Straße und gehst zu Fuß in den Bergpark."),
-    "bahn": ("Vom ICE direkt in die Wohnung",
-             "Die Linie 4 fährt vom Bahnhof Wilhelmshöhe zur Haltestelle Brabanter Straße, direkt an unserem Haus. Der Check-in ist kontaktlos, auch wenn dein Zug spät ankommt.",
-             "Unser Tipp: die Wohnung „Herkules“ mit Garten und Whirlpool für bis zu 6 Personen.", "herkules",
-             "Mit der Linie 4 vom ICE-Bahnhof bis vor unsere Ferienwohnungen."),
+    "wasser": ("Vom Finale zu Fuß nach Hause",
+               "Die Große Fontäne ist gesprungen, und du gehst einfach heim. 14 Minuten sind es vom Schloss bis in die Wohnung Löwenburg, alles flach. Dein Auto stand den ganzen Tag kostenlos an der Straße.",
+               "Für bis zu 4 Personen, mit zwei Schlafzimmern und eigener Küche.", "loewenburg",
+               "Nach dem letzten Wasser gehst du vom Schloss in 14 Minuten nach Hause."),
+    "berg": ("Der Bergpark als dein Vorgarten",
+             "Du frühstückst in Ruhe und stehst 14 Minuten später vor dem Schloss, nach 18 Minuten an der Löwenburg. Mittags legst du zu Hause die Füße hoch und gehst abends noch einmal los.",
+             "Die Wohnung Löwenburg hat zwei Schlafzimmer und eine eigene Küche, für bis zu 4 Personen.", "loewenburg",
+             "Morgens Kaffee in der eigenen Küche, 14 Minuten später stehst du vor dem Schloss."),
+    "parken": ("Dein Auto hat frei",
+               "Du stellst es kostenlos an der Straße ab und gehst zu Fuß in den Bergpark. In die Innenstadt bringt dich die Linie 4.",
+               "Die Wohnung Herkules hat einen Garten mit Whirlpool, für bis zu 6 Personen.", "herkules",
+               "Dein Auto steht kostenlos an der Straße, und in den Bergpark gehst du zu Fuß."),
+    "bahn": ("Vom ICE direkt in deine Wohnung",
+             "Am Bahnhof Wilhelmshöhe steigst du in die Linie 4, an der Haltestelle Brabanter Straße wieder aus, und schon bist du da. Der Check-in ist kontaktlos, auch ein später Zug bringt dich nicht ins Schwitzen.",
+             "Die Wohnung Herkules hat einen Garten mit Whirlpool, für bis zu 6 Personen.", "herkules",
+             "Vom ICE in die Linie 4, an der Brabanter Straße aussteigen, und du bist schon fast in deiner Wohnung."),
     "kunst": ("Kunst am Tag, Ruhe am Abend",
-              "Mit der Linie 4 bist du schnell in der Innenstadt und abends zurück im Grünen am Bergpark.",
-              "Unser Tipp: die „Löwenburg“ mit zwei Schlafzimmern für bis zu 4 Personen.", "loewenburg",  # statt romantisch, derzeit gesperrt (Aaron, 15.12.2026)
-              "Für die documenta: Ferienwohnungen am Bergpark, mit der Linie 4 in die Innenstadt."),
-    "familie": ("Platz für die ganze Familie",
-                "Mehr Raum als im Hotelzimmer, eine eigene Küche und der Bergpark gleich um die Ecke.",
-                "Unser Tipp: die „Löwenburg“ mit zwei Schlafzimmern für bis zu 4 Personen.", "loewenburg",
-                "Für Familien: Ferienwohnungen mit eigener Küche am Bergpark."),
-    "winter": ("Nach dem Markt ins Warme",
-               "Mit der Linie 4 bist du aus der Innenstadt schnell zurück in Bad Wilhelmshöhe. Die Wohnung „Herkules“ hat einen beheizten Whirlpool im Garten, das ganze Jahr.",
-               "Für bis zu 6 Personen, mit eigener Küche.", "herkules",
-               "Nach dem Weihnachtsmarkt zurück in die eigene Ferienwohnung am Bergpark."),
-    "hund": ("Mit Hund am Bergpark wohnen",
-             "Morgens die erste Runde im Park, abends zurück in die eigene Wohnung: Haustiere sind bei uns auf Anfrage möglich, gegen Aufpreis.",
-             "Unser Tipp: vor der Buchung kurz nachfragen, dann klären wir die passende Wohnung.", "",
-             "Mit Hund? Unsere Ferienwohnungen am Bergpark gibt es auf Anfrage auch für Vierbeiner."),
-    "klinik": ("Nah bei den Kliniken",
-               "Unsere Wohnungen liegen in Bad Wilhelmshöhe, im selben Stadtteil wie die Kliniken am Bergpark. Eigene Küche, kostenlos parken an der Straße, Check-in kontaktlos.",
-               "Auch für längere Aufenthalte.", "",
-               "Für Angehörige: Ferienwohnungen mit Küche in Bad Wilhelmshöhe."),
+              "Am Friedrichsplatz steigst du in die Linie 4 und fährst zurück ins Grüne. Beim Abendessen in der eigenen Küche habt ihr Zeit, über alles zu reden, was ihr gesehen habt.",
+              "Die Wohnung Löwenburg hat zwei Schlafzimmer, für bis zu 4 Personen.", "loewenburg",  # statt romantisch, derzeit gesperrt (Aaron, 15.12.2026)
+              "Den Kopf voller Kunst, die Füße müde? Die Linie 4 bringt dich vom Friedrichsplatz zurück ins Grüne."),
+    "familie": ("Platz für euch alle",
+                "Morgens frühstückt ihr im Schlafanzug, danach geht es in den Bergpark. Abends schlafen die Kinder im eigenen Zimmer, und ihr sitzt noch zusammen.",
+                "Die Wohnung Löwenburg hat zwei Schlafzimmer und eine eigene Küche, für bis zu 4 Personen.", "loewenburg",
+                "Die Kinder schlafen nebenan, und ihr habt noch einen Abend für euch."),
+    "winter": ("Nach der Kälte ins warme Wasser",
+               "Du kommst durchgefroren zurück, steigst im eigenen Garten in den Whirlpool und schaust in den Winterhimmel. Beheizt ist er das ganze Jahr. Aus der Innenstadt bringt dich die Linie 4 nach Hause.",
+               "Die Wohnung Herkules ist für bis zu 6 Personen und hat eine eigene Küche.", "herkules",
+               "Kalte Finger? Im Garten der Wohnung Herkules steigst du in den warmen Whirlpool."),
+    "hund": ("Mit deinem Hund am Bergpark",
+             "Morgens dreht ihr die erste Runde im Park, abends rollt er sich neben dir zusammen. Haustiere sind auf Anfrage willkommen, gegen Aufpreis.",
+             "Frag vor der Buchung kurz nach, dann bekommt ihr die passende Wohnung.", "",
+             "Morgens Leine dran und ab in den Park. Dein Hund darf auf Anfrage mit in die Wohnung, gegen Aufpreis."),
+    "klinik": ("Nah dran, wenn du gebraucht wirst",
+               "Du wohnst im selben Stadtteil wie die Kliniken am Bergpark, kochst in der eigenen Küche und parkst kostenlos an der Straße. Der Check-in ist kontaktlos.",
+               "Wenn es länger dauert, kannst du auch länger bleiben.", "",
+               "Du wohnst im selben Stadtteil wie die Kliniken und kochst in der eigenen Küche."),
     "start": ("Dein Zuhause am Bergpark",
-              "Zehn Ferienwohnungen in Bad Wilhelmshöhe, vom Apartment für zwei bis zur Wohnung mit Garten für sechs.",
-              "Kostenlos parken an der Straße, die Linie 4 ganz in der Nähe.", "",
-              "Wir vermieten zehn Ferienwohnungen in Bad Wilhelmshöhe, nah am Bergpark."),
+              "Tagsüber bist du in Kassel unterwegs, abends im Grünen. Ob zu zweit im Apartment oder zu sechst mit Garten, du hast eine Wohnung ganz für dich.",
+              "Dein Auto parkst du kostenlos an der Straße, die Linie 4 hält ganz in der Nähe.", "",
+              "Tagsüber Stadt, abends Grün, und eine Wohnung ganz für dich."),
 }
 # Foto und Unterschrift, wenn die Empfehlung auf die Übersicht zeigt (wie bisher)
 UEBERSICHT_FOTO = {"hund": ("wohnung-herkules.jpg", "Wohnung Herkules"), "klinik": ("wohnung-schlossteich.jpg", "Wohnung Schlossteich"),
@@ -531,41 +558,43 @@ for _thema, _seiten in {
     EMPFEHLUNG_THEMA.update({s: _thema for s in _seiten})
 # Einzeiler je Seite, mit Bezug zum Artikel (Aaron, 17.11.2026); sonst gilt die Zeile des Themas
 ZEILE_SEITE = {
-    "wasserspiele-kassel": "Nach dem Finale gehst du vom Schloss in 14 Minuten zu Fuß in unsere Wohnung Löwenburg.",
-    "beleuchtete-wasserspiele": "Nach den beleuchteten Wasserspielen spazierst du vom Schloss in 14 Minuten in unsere Wohnung Löwenburg.",
-    "steinhoefer-wasserfall": "Schöne Ferienwohnungen am Bergpark, von unserer Wohnung Löwenburg sind es 14 Minuten zu Fuß zum Schloss.",
-    "herkules-kassel": "Abends vom Herkules zurück in die eigene Ferienwohnung, 14 Minuten zu Fuß vom Schloss.",
-    "bergpark-wilhelmshoehe": "Schöne Ferienwohnungen direkt um die Ecke. Von unserer Wohnung Löwenburg gehst du 14 Minuten zum Schloss.",
-    "loewenburg-kassel": "Von unserer Wohnung Löwenburg sind es 18 Minuten zu Fuß bis zur echten Löwenburg.",
-    "schloss-wilhelmshoehe": "Schöne Ferienwohnungen gleich um die Ecke, von unserer Wohnung Löwenburg sind es 14 Minuten zum Schloss.",
-    "habichtswald-wandern": "Nach der Tour die Füße hochlegen, in unserer Ferienwohnung 14 Minuten zu Fuß vom Schloss.",
-    "kurhessen-therme": "Nach der Therme ist es nicht weit, unsere Ferienwohnungen liegen im selben Stadtteil.",
-    "bad-wilhelmshoehe": "Mittendrin wohnen, unsere Ferienwohnungen liegen hier in Bad Wilhelmshöhe.",
-    "kassel-im-fruehling": "Für ein paar Frühlingstage am Bergpark, schöne Ferienwohnungen gleich um die Ecke vom Schloss.",
-    "parken-bahnhof-wilhelmshoehe": "An unseren Ferienwohnungen parkst du kostenlos an der Straße, ganz ohne Parkhaus.",
-    "documenta-2027": "Nach einem langen Tag auf der documenta zurück ins Grüne, in eine unserer Ferienwohnungen.",
-    "documenta-uebernachten": "Ferienwohnungen für die documenta 2027, mit der Tram schnell in der Innenstadt.",
-    "kassel-mit-kindern": "Mehr Platz als im Hotelzimmer, unsere Wohnung Löwenburg hat zwei Schlafzimmer und eine eigene Küche.",
-    "kassel-bei-regen": "Regentag? Zurück in die eigene Ferienwohnung mit Küche am Bergpark.",
-    "grimmwelt-kassel": "Nach der Grimmwelt zurück ins Grüne, in eine Ferienwohnung mit eigener Küche am Bergpark.",
-    "orangerie-karlsaue": "Nach der Karlsaue zurück an den Bergpark, in eine Ferienwohnung mit eigener Küche.",
-    "kletterwald-kassel": "Nach dem Klettern ausruhen, in unserer Wohnung Löwenburg mit zwei Schlafzimmern am Bergpark.",
-    "planetarium-kassel": "Nach dem Sternenhimmel im Planetarium zurück in die eigene Ferienwohnung am Bergpark.",
-    "weihnachtsmarkt-kassel": "Nach dem Glühwein in den warmen Whirlpool, im Garten unserer Wohnung Herkules.",
-    "winterzauber-kassel": "Nach dem Winterzauber in den beheizten Whirlpool unserer Wohnung Herkules.",
-    "kliniken-angehoerige": "Ferienwohnungen mit eigener Küche im selben Stadtteil wie die Kliniken, auch für längere Aufenthalte.",
-    "kassel-altstadt": "Nach dem Stadtbummel zurück ins Grüne, unsere Ferienwohnungen liegen am Bergpark.",
-    "kassel-geheimtipps": "Ruhig wohnen am Bergpark, in einer unserer Ferienwohnungen in Bad Wilhelmshöhe.",
-    "kassel-sehenswuerdigkeiten": "Schöne Ferienwohnungen am Bergpark, mit der Linie 4 schnell in der Innenstadt.",
-    "kassel-steig-bus-tram": "Mit der Linie 4 bis vor unsere Ferienwohnungen in Bad Wilhelmshöhe.",
-    "kassel-wochenende": "Fürs Wochenende eine eigene Ferienwohnung am Bergpark, mit Küche und kostenlosem Parken an der Straße.",
-    "termine-kassel-2027": "Für die großen Termine 2027 eine eigene Ferienwohnung am Bergpark, mit Küche und kostenlosem Parken.",
-    "uebernachten-kassel": "Schöne Ferienwohnungen direkt am Bergpark, vom Apartment für zwei bis zur Wohnung mit Garten für sechs.",
-    "zissel-kassel": "Nach dem Zissel an der Fulda mit der Tram zurück in die Ferienwohnung am Bergpark.",
-    "aussichtspunkte-kassel": "Unsere Wohnung Löwenburg liegt 14 Minuten zu Fuß vom Schloss Wilhelmshöhe.",
-    "parken-kassel-innenstadt": "Bei uns parkst du kostenlos an der Straße, die Linie 4 fährt dich zum Friedrichsplatz.",
-    "kassel-im-winter": "Nach dem Winterspaziergang in den beheizten Whirlpool im Garten unserer Wohnung Herkules.",
+    "wasserspiele-kassel": "Die Fontäne ist gesprungen, und du spazierst einfach heim. Vom Schloss bis in die Wohnung Löwenburg sind es 14 Minuten.",
+    "beleuchtete-wasserspiele": "Das Wasser ist still, der Park ist dunkel, und bis in dein Bett sind es vom Schloss nur 14 Minuten zu Fuß.",
+    "steinhoefer-wasserfall": "Am Ende des Wasserwegs stehst du am Schloss. Bis auf dein Sofa sind es von dort noch 14 Minuten zu Fuß.",
+    "herkules-kassel": "Nach all den Stufen darfst du die Füße hochlegen. Vom Schloss gehst du 14 Minuten bis in deine Ferienwohnung.",
+    "bergpark-wilhelmshoehe": "Morgens Kaffee in der eigenen Küche, 14 Minuten später stehst du vor dem Schloss.",
+    "loewenburg-kassel": "Wach in der einen Löwenburg auf und spazier zur anderen. Von der gleichnamigen Wohnung bist du in 18 Minuten an der Burg.",
+    "schloss-wilhelmshoehe": "Erst die Gemälde, dann die Große Fontäne, dann 14 Minuten zu Fuß bis in deine eigene Wohnung.",
+    "habichtswald-wandern": "Schuhe aus, Füße hoch. Vom Schloss gehst du nach der Tour noch 14 Minuten bis in deine Ferienwohnung.",
+    "kurhessen-therme": "So müde, wie du nach der Sauna bist, willst du nicht mehr weit. Dein Bett steht im selben Stadtteil.",
+    "bad-wilhelmshoehe": "Bleib über Nacht, dann drehst du morgens vor dem Frühstück schon eine Runde durch den Bergpark.",
+    "kassel-im-fruehling": "Fenster auf, Frühling rein. Von deiner Ferienwohnung bist du zu Fuß in 14 Minuten am Schloss.",
+    "parken-bahnhof-wilhelmshoehe": "Bleibst du ein paar Tage? An deiner Ferienwohnung in Bad Wilhelmshöhe parkst du kostenlos an der Straße.",
+    "parken-kassel-innenstadt": "Lass das Auto stehen. An deiner Ferienwohnung in Bad Wilhelmshöhe parkst du kostenlos, und die Linie 4 bringt dich zum Friedrichsplatz.",
+    "documenta-2027": "Den Kopf voller Kunst, die Füße müde? Die Linie 4 bringt dich vom Friedrichsplatz ins Grüne, in eine Wohnung ganz für dich.",
+    "documenta-uebernachten": "Tagsüber mittendrin, abends Ruhe. Mit der Linie 4 fährst du vom Friedrichsplatz ohne Umsteigen nach Hause an den Bergpark.",
+    "documenta-gruppe": "Ihr wollt zusammenwohnen? Bis zu sechs von euch teilen sich eine Wohnung mit Garten, und die Linie 4 fährt zum Friedrichsplatz.",
+    "kassel-mit-kindern": "Die Kinder schlafen nebenan, und ihr habt noch einen Abend für euch. Die Wohnung Löwenburg hat zwei Schlafzimmer.",
+    "kassel-bei-regen": "Nasse Jacken aus, Nudeln auf den Herd. Mit eigener Küche wird auch ein Regentag gemütlich.",
+    "grimmwelt-kassel": "Und abends lest ihr das Märchen zu Ende, in eurer eigenen Wohnung am Bergpark.",
+    "orangerie-karlsaue": "Von einem Park in den nächsten. Nach der Karlsaue schläfst du nah am Bergpark, in einer Wohnung ganz für dich.",
+    "kletterwald-kassel": "Müde Arme, großer Hunger? In der Wohnung Löwenburg kocht ihr selbst und fallt danach in eure Betten.",
+    "planetarium-kassel": "Erst Sterne in der Kuppel, abends ein Blick in den Himmel über dem Bergpark und dann ab ins eigene Bett.",
+    "weihnachtsmarkt-kassel": "Kalte Finger vom Bummeln? Im Garten der Wohnung Herkules steigst du in den warmen Whirlpool.",
+    "winterzauber-kassel": "Erst Lichter an der Orangerie, dann Dampf im eigenen Garten. In der Wohnung Herkules ist der Whirlpool schon warm.",
+    "kassel-im-winter": "Raus aus den Stiefeln, rein ins warme Wasser. Im Garten der Wohnung Herkules ist der Whirlpool das ganze Jahr beheizt.",
+    "kassel-altstadt": "Genug Stadt für heute? Mit der Linie 4 fährst du zurück ins Grüne, in deine Wohnung am Bergpark.",
+    "kassel-geheimtipps": "Für alle Orte auf dieser Liste reicht ein Tag kaum. Bleib ein paar Nächte am Bergpark und such morgens weiter.",
+    "kassel-sehenswuerdigkeiten": "Wohnst du am Bergpark, liegt die größte Sehenswürdigkeit gleich um die Ecke. Zu den anderen fährst du mit der Linie 4.",
+    "kassel-steig-bus-tram": "Zwölf Etappen und jeden Abend dasselbe Bett. Dein Gepäck bleibt in der Wohnung, du läufst nur mit dem Tagesrucksack.",
+    "kassel-wochenende": "Freitagabend ankommen, das Auto kostenlos an der Straße lassen und am Samstag in der eigenen Küche frühstücken.",
+    "termine-kassel-2027": "Dein Termin steht? Dann such dir gleich das Bett dazu, mit eigener Küche und kostenlosem Parken an der Straße.",
+    "uebernachten-kassel": "Zu zweit im kleinen Apartment oder zu sechst mit Garten? Such dir aus, wie du am Bergpark wohnen willst.",
+    "zissel-kassel": "Wenn es an der Fulda ruhiger wird, fährst du mit der Tram zurück an den Bergpark und schläfst dich aus.",
+    "aussichtspunkte-kassel": "Steh früh auf und hab den Park fast für dich. Von der Wohnung Löwenburg bist du zu Fuß in 14 Minuten am Schloss.",
 }
+# Wo der Einzeiler steht, wenn die übliche Stelle nicht zum Thema passt: hinter dem ersten Absatz dieses Abschnitts (Aaron, 16.12.2026)
+ZEILE_NACH = {"documenta-2027": "wie-voll-wird-es", "kassel-im-winter": "wo-waermst-du-dich-nach-einem-kalten-tag-auf"}
 # Kein Einzeiler auf diesen Seiten
 OHNE_ZEILE = {"impressum", "datenschutz", "bildnachweise", "ueber-uns", "404", "index",
               "kliniken-angehoerige"}  # Klinikseite: nur der Kasten am Ende (Linkplan 17.11.2026)
@@ -634,7 +663,7 @@ def eigen_zeile(slug, tiefe):
     zeile = ZEILE_SEITE.get(slug, zeile)
     href, rel = eigen_link(slug, tiefe, "zeile")
     knopf = "Wohnung ansehen" if seite_ else "Wohnungen ansehen"
-    return (f'<aside class="eigen-zeile" aria-label="In eigener Sache"><span class="etikett">In eigener Sache</span>'
+    return (f'<aside class="eigen-zeile" aria-label="In eigener Sache"><span class="etikett">In eigener Sache, Wohnen am Bergpark</span>'
             f'<p>{html.escape(zeile)}</p><a class="pille" href="{href}"{rel}>{knopf}</a></aside>')
 
 
@@ -646,7 +675,10 @@ def zeile_einfuegen(rest, slug, tiefe):
         return bloecke[i].startswith(("<p>", "<ul>", "<ol>")) and not bloecke[i].rstrip().endswith(":</p>")
     h2 = [i for i, b in enumerate(bloecke) if b.startswith("<h2 ")]
     stelle = None
-    if len(h2) >= 2 and 'id="haeufige-fragen"' not in bloecke[h2[1]]:
+    if slug in ZEILE_NACH:
+        ab = next((i for i in range(len(bloecke)) if f'id="{ZEILE_NACH[slug]}"' in bloecke[i]), None)
+        stelle = next((i for i in range(ab + 1, len(bloecke)) if ok(i)), None) if ab is not None else None
+    if stelle is None and len(h2) >= 2 and 'id="haeufige-fragen"' not in bloecke[h2[1]]:
         ende = h2[2] if len(h2) > 2 else len(bloecke)
         stelle = next((i for i in range(h2[1] + 1, ende) if ok(i)), None)
     if stelle is None:
