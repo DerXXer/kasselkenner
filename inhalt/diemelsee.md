@@ -12,9 +12,19 @@ weiter: twistesee, skywalk-willingen, edersee-atlantis
 
 Der Diemelsee liegt schmal und gewunden zwischen bewaldeten Hängen, fast wie ein Fjord. Er ist kleiner und ruhiger als der Edersee, und die drei Strandbäder kosten keinen Eintritt. Für einen Sommertag mit Kindern oder Hund ist er eine gute Wahl.
 
-## Wo kann man am Diemelsee baden?
+:::pfad Einmal um den ganzen See | weg | 12,7 Kilometer, etwa 3 Stunden, kaum Steigung. Auch mit Kinderwagen gut zu gehen.
+Heringhausen | Los geht es an der Tourist-Information, dort bekommst du eine Karte geschenkt. Am Strandbad wartet eine große Wasserrutsche. | diemelsee-heringhausen.jpg | Zuerst Richtung Seebrücke
+Seebrücke und Hohes Rad | Hier gibt es Beachvolleyball und einen Hundestrand. | | Immer am Wasser entlang
+Staumauer Helminghausen | Geh über die Krone und dann den Serpentinenweg hinunter. Von unten wirkt die Mauer am größten. Im Café Fährhaus machst du Pause. | diemelsee-staumauer.jpg | Noch rund 4 Kilometer
+Zurück in Heringhausen | Schuhe aus und ins Wasser. Im Hochsommer wird es bis zu 24 Grad warm.
+:::
 
-![Der Diemelsee bei Heringhausen](diemelsee-heringhausen.jpg)
+:::tarif Wie lange parkst du? | Zahl mit Karte oder App, bevor du losfährst. Bargeld geht nicht.
+ | 30 Minuten | 2 Stunden | 4 Stunden | 12 Stunden | 24 Stunden
+Am See | frei | 1,50 Euro | 2,50 Euro | 5 Euro | 10 Euro
+:::
+
+## Wo kann man am Diemelsee baden?
 
 An drei Strandbädern, alle mit Imbiss, Toiletten und Spielplatz.
 
@@ -30,14 +40,6 @@ Im Hochsommer wird das Wasser bis zu 24 Grad warm. In der Badesaison wird es all
 
 Das Parken ist der einzige Haken, denn hier wird streng kontrolliert. Eine Kamera erfasst dein Kennzeichen bei der Einfahrt. Bezahlen musst du, bevor du wieder losfährst: am Automaten mit Karte oder mit der App EasyPark. Bargeld geht nicht.
 
-| Parkdauer | Preis |
-|---|---|
-| Bis 30 Minuten | kostenlos |
-| Bis 2 Stunden | 1,50 Euro |
-| Bis 4 Stunden | 2,50 Euro |
-| Bis 12 Stunden | 5,00 Euro |
-| Bis 24 Stunden | 10,00 Euro |
-
 Das gilt in Heringhausen, an der Seebrücke, am Hohen Rad und am Strandbad Helminghausen.
 
 > Klappt die Zahlung vor Ort nicht, kannst du binnen 24 Stunden online nachzahlen. Wer gar nicht zahlt, bekommt eine Forderung über 40 Euro plus Bearbeitungskosten.
@@ -49,8 +51,6 @@ Der H6 führt einmal ganz um den See: 12,7 Kilometer, etwa 3 Stunden, kaum Steig
 Geh zuerst Richtung Seebrücke. Dann liegt das Café Fährhaus an der Staumauer im letzten Drittel, genau richtig für eine Pause. Von dort sind es noch rund 4 Kilometer zurück.
 
 ## Die Staumauer in Helminghausen
-
-![Staumauer des Diemelsees](diemelsee-staumauer.jpg)
 
 Die geschwungene Mauer von 1924 ist aus grünlichem Stein der Gegend gebaut. Oben gehst du über die Krone, ein Serpentinenweg bringt dich hinunter an ihren Fuß. Von unten wirkt sie am größten. Der Großparkplatz liegt nur 100 Meter entfernt.
 

@@ -12,9 +12,17 @@ weiter: habichtswald-wandern, aussichtspunkte-kassel, schloss-wilhelmsthal
 
 Der Dörnberg bei Zierenberg sieht aus, als hätte jemand ein Stück Alpen vor die Tore von Kassel gestellt: offene Wiesen, Wacholder und oben drauf ein Fels mit Rundblick. Die Wege sind kurz und lohnen sich auch nach Feierabend. Wenn du nur eine Wanderung im Umland machst, nimm diese.
 
-## Was sind die Helfensteine?
+:::test Welcher Weg am Dörnberg passt zu dir?
+? Wie lange willst du gehen? | Eineinhalb Stunden=Alpen | Zwei Stunden=See+Rund+Jagd
+? Was willst du sehen? | Felsen und offene Wiesen=Alpen | Wald und Wasser=See | Den Berg von allen Seiten=Rund+Jagd
+? Wie viel darf es bergauf gehen? | So wenig wie möglich=See+Alpen | Gern ein bisschen=Rund | Ich will schwitzen=Jagd
+! Alpen | doernberg-helfensteine-rinder.jpg | Alpenpfad | 5 Kilometer, 1,5 Stunden und nur 63 Meter Anstieg. Der beste Einstieg, auch mit Kindern. Folg der Nummer 1.
+! See | =Wald und Wasser | Runde zum Hangarsteinsee | 5,5 Kilometer, 2 Stunden, 55 Meter Anstieg. Folg der Nummer 7.
+! Rund | =Einmal rundum | Dörnberg-Umrundung | 6,2 Kilometer, 2 Stunden, 105 Meter Anstieg. Du siehst den Berg von allen Seiten. Folg der Nummer 8.
+! Jagd | =146 Meter | Jägerpfad | 6,2 Kilometer, 2 Stunden und der stärkste Anstieg von allen. Folg der Nummer 2.
+:::
 
-![Rinder unterhalb der Helfensteine](doernberg-helfensteine-rinder.jpg)
+## Was sind die Helfensteine?
 
 Die Helfensteine sind Felsen aus Vulkangestein. Wind und Wetter haben sie über lange Zeit freigelegt. Vom Parkplatz gehst du über die Wiese hinauf, oben schaust du weit über die Region. Pass mit Kindern an den Felskanten auf.
 

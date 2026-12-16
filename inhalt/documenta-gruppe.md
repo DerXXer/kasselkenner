@@ -12,6 +12,12 @@ weiter: documenta-2027, kassel-bei-regen, termine-kassel-2027
 
 Du fährst mit deinem Verein, deinem Kurs oder deiner Klasse zur documenta 16? Dann lohnt es sich, früh zu planen: Tickets gibt es schon, für Gruppen günstiger, und die Führungen sind klein. Hier steht, was du für die Gruppe wissen musst, mit einer Liste zum Ausdrucken am Ende.
 
+:::gruppe Wie viele seid ihr? | Eine Führung hat höchstens 15 Plätze. Schieb den Regler, und ihr seht, wie ihr euch aufteilt.
+Führungen der documenta | fuehrung | Der feste Preis je Gruppe bis 15 Personen, dazu kommen die Tickets.
+Eure eigene Führung | eigene | Bringt ihr jemanden mit, zahlt ihr nur eine Gebühr. Ab der dritten Gruppe kostet jede weitere die Hälfte.
+Tagestickets für alle | ticket | Ab elf Tickets bekommt ihr zehn Prozent Rabatt, aus 29 Euro werden 26,10 Euro.
+:::
+
 ## Wie groß darf eine Führungsgruppe sein?
 
 ![Straßenbahn am Friedrichsplatz](strassenbahn-friedrichsplatz.jpg)

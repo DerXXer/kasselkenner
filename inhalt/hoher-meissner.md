@@ -12,6 +12,15 @@ weiter: doernberg, habichtswald-wandern, ausflugsziele-nordhessen
 
 Der Hohe Meißner ist der Berg, auf dem Frau Holle ihre Betten ausschüttelt. Oben gibt es dunkle Teiche, Felder aus Basaltblöcken und weite Blicke ins Land. Du kannst hier vier Stunden wandern oder einfach nur zum Teich spazieren.
 
+:::karten Die Sagen am Wegesrand | raetsel | Sechs Orte liegen auf der großen Runde. Tipp auf die Fragen.
+Wo wohnt Frau Holle? | =Im Teich | Frau-Holle-Teich | Auf dem Grund, so erzählt die Sage, steht ihr silbernes Schloss. Am Ufer wacht sie als Figur aus Holz.
+Was riecht hier so? | =Puh! | Stinksteinwand | Unter der Wand schwelt noch heute Kohle. Du riechst sie, bevor du sie siehst.
+Wo läufst du durch ein Meer aus Stein? | =Basalt | Seesteine | Steile Stufen führen mitten durch die Felsblöcke. Geh gegen den Uhrzeigersinn, dann nimmst du sie bergauf.
+Wo schaust du am weitesten? | hoher-meissner-ausblick.jpg | Kalbe | Ein weiter Ausblick, genau richtig für dein Brot aus dem Rucksack.
+Wo war früher ein Tagebau? | =See | Kalbesee | Wo einmal Kohle abgebaut wurde, liegt heute ein See.
+Welche Höhle hat Säulen? | =Höhle | Kitzkammer | Eine Höhle aus lauter Basaltsäulen.
+:::
+
 ## Was hat es mit dem Frau-Holle-Teich auf sich?
 
 Der Teich liegt still im Wald, am Ufer steht Frau Holle als Figur aus Holz. Auf dem Grund, so erzählt die Sage, steht ihr silbernes Schloss. Wenn das Wasser dunkel zwischen den Bäumen glänzt, glaubt man es fast.
@@ -20,18 +29,7 @@ Ein eigener Parkplatz liegt an der Straße L3242. Der Teich lohnt sich also auch
 
 ## Welche Wanderung auf dem Hohen Meißner lohnt sich?
 
-![Ausblick vom Hohen Meißner](hoher-meissner-ausblick.jpg)
-
 Unser Tipp ist der Premiumweg P1. Er verbindet alles, was den Berg ausmacht, ist aber kein Spaziergang: 13,7 Kilometer mit gut 500 Höhenmetern, steile Stücke und Stufen aus Naturstein.
-
-| Station | Das erwartet dich |
-|---|---|
-| Frau-Holle-Teich | der bekannteste Sagenort |
-| Seesteine | steile Stufen mitten durch ein Meer aus Basaltblöcken |
-| Kalbe | ein weiter Ausblick |
-| Kalbesee | ein See im alten Tagebau |
-| Stinksteinwand | darunter schwelt noch heute Kohle, das riechst du |
-| Kitzkammer | eine Höhle aus Basaltsäulen |
 
 Geh gegen den Uhrzeigersinn, dann nimmst du die Seesteine bergauf. Zu lang? Der Rundweg 6 kürzt ab. Wer die Stufen meiden will, nimmt die Umgehung 7a. Pack etwas zu essen ein und zieh feste Schuhe an.
 

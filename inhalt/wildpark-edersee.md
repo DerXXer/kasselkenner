@@ -13,9 +13,24 @@ weiter: edersee-atlantis, tierpark-sababurg, wildpark-knuell
 
 Der WildtierPark Edersee liegt im Wald oberhalb des Sees und zeigt Tiere, die hier zu Hause sind oder es einmal waren. Er ist klein genug für einen halben Tag mit Kindern. Mit dem Baumkronenweg nebenan wird ein ganzer daraus.
 
-## Welche Tiere leben im Wildpark Edersee?
+:::plan Dein Tag über dem Edersee
+= Mit kleinen Kindern | wildpark-edersee-fischotter.jpg
+10 Uhr | Streichelzoo | Erst zu den Ziegen, dann auf den großen Spielplatz am Eingang.
+11 Uhr | Flugschau | Falken, Uhus und Geier fliegen frei über dem See. April bis Oktober, außer montags.
+12 Uhr | Der Rundweg | 2,5 Kilometer zu Wölfen, Luchsen und Fischottern. Das schaffen auch kurze Beine.
+13.30 | Mittagessen | In der Bericher Hütte gleich am Eingang.
+= Ein ganzer Tag | edersee-blick.jpg
+11 Uhr | Flugschau | Gegenüber liegt Schloss Waldeck, eine schöne Kulisse für die Greifvögel.
+12 Uhr | Rundweg und Pause | Danach isst du in der Bericher Hütte.
+14 Uhr | Baumkronenweg | Du gehst 250 Meter durch die Wipfel, rund 30 Meter über dem Boden. Heb den Kassenbon auf, er bringt dir 20 Prozent Rabatt.
+Danach | Edersee | Schau nach, ob gerade die versunkenen Dörfer zu sehen sind.
+= Im Winter | edersee-sperrmauer.jpg
+10 Uhr | Wildpark | Von November bis März dienstags bis sonntags bis 16 Uhr offen. Die Flugschau macht Pause.
+13 Uhr | Baumkronenweg | Im Dezember nur an einzelnen Wochenenden offen. Ruf vorher an.
+15 Uhr | Sperrmauer | Vom Wildpark ist es nicht weit.
+:::
 
-![Fischotter im Wildpark Edersee](wildpark-edersee-fischotter.jpg)
+## Welche Tiere leben im Wildpark Edersee?
 
 Knapp 250 Tiere aus 21 heimischen Arten, verteilt auf rund 53 Hektar Wald und Wiese. Dazu gehören Rothirsche, Wölfe, Luchse, Fischotter, Uhus und sogar Gartenschläfer. Der Rundweg ist 2,5 Kilometer lang, das schaffen auch kleine Beine.
 
@@ -39,6 +54,13 @@ Ja, und das auch mit Kinderwagen oder Rollstuhl. Du spazierst 250 Meter durch di
 | 4 bis 17 Jahre | 4,90 Euro |
 
 Im Dezember 2026 ist der Weg nur am 12., 13., 19. und 20. Dezember von 10 bis 16 Uhr offen, letzter Einlass ist um 15 Uhr. Die Zeiten wechseln mit der Jahreszeit, frag vor der Fahrt unter 05623 9737977 nach.
+
+:::preis Was kostet es für euch?
+Ab 15 Jahren | 9 | 2
+Kinder von 4 bis 14 und Schüler | 4,50 | 1
+Kinder bis 3 | 0 | 0
+=Familienkarte | 22 | Ab 15 Jahren:2, Kinder von 4 bis 14 und Schüler:99
+:::
 
 ## Was kostet der Wildpark Edersee?
 

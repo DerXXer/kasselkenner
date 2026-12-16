@@ -13,9 +13,15 @@ sprung: Erleben=#was-dich-oben-erwartet | Zeiten=#wann-hat-der-herkules-geoeffne
 
 Der Herkules ist das Wahrzeichen Kassels und thront ganz oben über dem [Bergpark Wilhelmshöhe](/bergpark-wilhelmshoehe/): ein mächtiges Oktogon mit Aussichtsplattform, darauf eine Pyramide und obenauf die Herkules-Statue. Hinauf lohnt es sich vor allem für den weiten Blick über Park und Stadt und an Wasserspieltagen, weil das Wasser hier oben seinen Weg ins Tal beginnt.
 
+:::gang Steig die Kaskaden hinauf | kaskaden-morgenlicht.jpg@50% 60% | 500 | Stufen
+0 | Du stehst unten an den Kaskaden. Der Herkules sieht von hier aus wie eine Spielfigur.
+150 | Links und rechts vom Wasser führen Treppen nach oben. Ein Geländer gibt es nicht, also geh mit Ruhe.
+300 | Dreh dich um. Hinter dir liegt schon der halbe Park, und dein Atem geht schneller.
+500 | Und es sind sogar ein paar mehr. Jetzt stehst du unter dem Oktogon, und die Stadt liegt dir zu Füßen.
+:::
+
 :::momente Was dich oben erwartet
 blick-vom-herkules.jpg@60% 50% | Die ganze Stadt überblicken | Unter dir liegen Park, Schloss und Stadt in einer Linie. Der Blick vom Platz kostet nichts.
-=500 Stufen | Die Kaskaden hinaufsteigen | Links und rechts vom Wasser führen Treppen nach oben, ohne Geländer. Zähl ruhig mit, es sind sogar ein paar mehr.
 oktogon-innenraum.jpg@62% 50% | Im Riesenschloss stehen | Das Oktogon ist innen offen bis zum Himmel. Hinein kommst du vom 1. April bis 31. Oktober. | [Zeiten](#wann-hat-der-herkules-geoeffnet)
 =11 Meter | Merken, wie groß er ist | Von unten sieht der Herkules aus wie eine Spielfigur. Mit Sockel ist er über 11 Meter groß.
 kaskaden-besucher.jpg@50% 60% | Den Start der Wasserspiele sehen | Um 14.30 Uhr läuft hier oben das Wasser los, vom 1. Mai bis 3. Oktober immer mittwochs, sonntags und feiertags. | [Zu den Wasserspielen](/wasserspiele-kassel/)
@@ -29,13 +35,6 @@ Zu Fuß | =1,5 Stunden | Vom Schloss bergauf | Über Wege und Treppen geht es du
 Nur bergab | =2,3 km | Hoch fahren, runter laufen | Nimm den Bus nach oben und lauf gemütlich zum Schloss hinunter, die Stadt immer im Blick.
 :::
 
-:::reise Wie alt ist der Herkules, und wer hat ihn gebaut?
-1696 | kaskaden-morgenlicht.jpg@50% 60% | Landgraf Carl will einen Park, der den ganzen Berg hinunterläuft. Die Arbeiten beginnen.
-1701 | =wein Das Oktogon | Nach den Plänen von Giovanni Francesco Guerniero wächst ein Riesenschloss aus dem Berg.
-1717 | herkules-abendrot.jpg@44% 40% | Am 30. November steht der Herkules oben auf seiner Pyramide. Von dort schaut er bis heute über die Stadt.
-2013 | =blau UNESCO Welterbe | Der Bergpark mit seinen Wasserkünsten wird Welterbe, und der Herkules gehört dazu.
-:::
-
 ## Der Herkules aus der Nähe
 
 ![Der Herkules im Abendhimmel](herkules-abendhimmel-teich.jpg)
@@ -43,6 +42,10 @@ Nur bergab | =2,3 km | Hoch fahren, runter laufen | Nimm den Bus nach oben und l
 ### Was ist der Herkules in Kassel-Wilhelmshöhe?
 
 Der Herkules steht auf 515 Metern über dem Meer, ganz oben im Bergpark. Landgraf Carl ließ ihn vor über 300 Jahren als Krönung seines barocken Parks bauen, und seitdem schaut der Held von oben auf die Stadt. Seit 2013 gehört der Bergpark mit seinen Wasserkünsten zum UNESCO-Welterbe.
+
+### Wer hat den Herkules gebaut?
+
+Landgraf Carl wollte einen Park, der den ganzen Berg hinunterläuft, 1696 begannen die Arbeiten. Das Oktogon entstand ab 1701 nach den Plänen von Giovanni Francesco Guerniero. Am 30. November 1717 stand der Herkules oben auf seiner Pyramide.
 
 ### Wie hoch ist der Herkules?
 

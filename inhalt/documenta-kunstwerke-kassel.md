@@ -13,36 +13,30 @@ weiter: documenta-2027, orangerie-karlsaue, kassel-sehenswuerdigkeiten
 
 Die documenta kommt nur alle fünf Jahre, aber ein Teil von ihr ist immer da: Viele Kunstwerke früherer Ausstellungen sind in Kassel geblieben und stehen auf Plätzen, im Park und an der Fulda. Du kannst sie das ganze Jahr über bei einem Spaziergang entdecken. Hast du nur eine Viertelstunde, nimm den Friedrichsplatz. Mit mehr Zeit kommt die Karlsaue dazu.
 
-## Welche documenta-Kunstwerke stehen in Kassel?
-
-Die Tabelle ist nach Gegenden sortiert, damit du Werke, die nah beieinander liegen, zusammen anschauen kannst.
-
-| Kunstwerk | Künstler | documenta | Standort |
-|---|---|---|---|
-| Der vertikale Erdkilometer | Walter De Maria | 6 (1977) | Mitte des Friedrichsplatzes |
-| Die Fremden | Thomas Schütte | 9 (1992) | auf dem Portikus des Roten Palais, Friedrichsplatz |
-| 7000 Eichen | Joseph Beuys | 7 (1982) | ganze Stadt, erster und letzter Baum vor dem Fridericianum |
-| Laserscape Kassel | Horst H. Baumann | 6 (1977) | am Nachthimmel über der Stadt |
-| Three to One | Max Neuhaus | 9 (1992) | Treppenhaus der AOK, Friedrichsplatz 14 |
-| Rahmenbau | Haus-Rucker-Co | 6 (1977) | Friedrichsplatz, an der Gustav-Mahler-Treppe |
-| Raumskulptur | Per Kirkeby | 9 (1992) | hinteres Ende der documenta-Halle, Du-Ry-Straße |
-| Idee di Pietra | Giuseppe Penone | 13 (2012) | Karlsaue, unterhalb der Schönen Aussicht |
-| Arkansas Black Apple | Jimmie Durham | 13 (2012) | Kirschgarten in der Karlsaue |
-| Desire Lines | David Harding | 14 (2017) | Kunsthochschule, Menzelstraße 13–15 |
-| Spitzhacke | Claes Oldenburg und Coosje van Bruggen | 7 (1982) | Fuldaufer, Auedamm und Hiroshima-Ufer |
-| Time Capsule | Akram Zaatari | 13 (2012) | Fuldapromenade zwischen Gärtnerplatzbrücke und Damaschkebrücke |
-| Ein Granitblock | Ulrich Rückriem | 7 (1982) | neben der Neuen Galerie, Schöne Aussicht 1 |
-| Die Mitte von | Lawrence Weiner | 13 (2012) | Hauswand am Hugenottenhaus, Friedrichsstraße 25 |
-| Fremdlinge und Flüchtlinge Monument (Obelisk) | Olu Oguibe | 14 (2017) | Treppenstraße, Ecke Neue Fahrt |
-| Aschrottbrunnen | Horst Hoheisel | 1987, seit 2012 documenta-Kunstwerk | vor dem Rathaus, Obere Königsstraße 8 |
-| Himmelsstürmer (Man Walking to the Sky) | Jonathan Borofsky | 9 (1992) | Vorplatz des Kulturbahnhofs |
-| Das über Pflanzen ist eins mit ihnen | Lois Weinberger | 10 (1997) | Kulturbahnhof, Gleis 1 |
-| Alter Bahnhof Video Walk | Janet Cardiff und George Bures Miller | 13 (2012) | Kulturbahnhof, Rainer-Dierichs-Platz 1 |
-| Der Gefesselte | Vadim Sidur | seit 2017 documenta-Kunstwerk | Weinbergstraße, beim Ehrenmal für die Opfer des Faschismus |
-| Scultura Astratta | Alberto Viani | 2 (1959) | Foyer der Universität, Wilhelmshöher Allee 71–73 |
-| Das Traumschiff Tante Olga | Anatol | 6 (1977) | Heinrich-Schütz-Schule, Freigelände am Graf-Bernadotte-Platz |
-
-> Three to One ist eine Klanginstallation in einem Treppenhaus und zurzeit nicht zu hören.
+:::finder Wie viele der 22 Kunstwerke findest du? | Friedrichsplatz, Karlsaue und Fulda, Innenstadt, Kulturbahnhof, Etwas weiter draußen | sammeln Gefunden
+Der vertikale Erdkilometer | =1 km tief | Friedrichsplatz | Walter De Maria, 1977 | Mitten auf dem Platz. Such einen Kreis von fünf Zentimetern.
+Die Fremden | =Oben! | Friedrichsplatz | Thomas Schütte, 1992 | Schau hinauf, sie stehen auf dem Portikus des Roten Palais.
+7000 Eichen | =Baum und Stein | Friedrichsplatz | Joseph Beuys, 1982 | Der erste und der letzte Baum stehen vor dem Fridericianum, die anderen in der ganzen Stadt.
+Laserscape Kassel | laserscape-ueber-kassel.jpg | Friedrichsplatz | Horst H. Baumann, 1977 | Jeden Samstag am Nachthimmel, sobald es dunkel ist.
+Three to One | =Klang | Friedrichsplatz | Max Neuhaus, 1992 | Im Treppenhaus der AOK, Friedrichsplatz 14. Zurzeit ist es still.
+Rahmenbau | =Im Rahmen | Friedrichsplatz | Haus-Rucker-Co, 1977 | An der Gustav-Mahler-Treppe. Stell dich davor, und die Landschaft wird zum Bild.
+Raumskulptur | =Ziegel | Friedrichsplatz | Per Kirkeby, 1992 | Am hinteren Ende der documenta-Halle, Du-Ry-Straße.
+Idee di Pietra | =Stein im Baum | Karlsaue und Fulda | Giuseppe Penone, 2012 | In der Karlsaue unterhalb der Schönen Aussicht.
+Arkansas Black Apple | =Apfel | Karlsaue und Fulda | Jimmie Durham, 2012 | Im Kirschgarten in der Karlsaue.
+Spitzhacke | spitzhacke-fulda.jpg | Karlsaue und Fulda | Claes Oldenburg und Coosje van Bruggen, 1982 | Zwölf Meter hoch am Ufer der Fulda.
+Time Capsule | =Zeit | Karlsaue und Fulda | Akram Zaatari, 2012 | An der Fuldapromenade zwischen Gärtnerplatzbrücke und Damaschkebrücke.
+Ein Granitblock | =Granit | Karlsaue und Fulda | Ulrich Rückriem, 1982 | Neben der Neuen Galerie, Schöne Aussicht 1.
+Die Mitte von | =Mitte | Innenstadt | Lawrence Weiner, 2012 | Auf der Hauswand am Hugenottenhaus, Friedrichsstraße 25.
+Obelisk | =Obelisk | Innenstadt | Olu Oguibe, 2017 | Das Monument für Fremdlinge und Flüchtlinge, Treppenstraße, Ecke Neue Fahrt.
+Aschrottbrunnen | =Brunnen | Innenstadt | Horst Hoheisel, 1987 | Vor dem Rathaus, Obere Königsstraße 8.
+Himmelsstürmer | himmelsstuermer-wolken.jpg | Kulturbahnhof | Jonathan Borofsky, 1992 | Er läuft auf dem Vorplatz in den Himmel.
+Das über Pflanzen ist eins mit ihnen | =Gleis 1 | Kulturbahnhof | Lois Weinberger, 1997 | Am Gleis 1 im Kulturbahnhof.
+Alter Bahnhof Video Walk | =Video | Kulturbahnhof | Janet Cardiff und George Bures Miller, 2012 | Im Kulturbahnhof, Rainer-Dierichs-Platz 1.
+Desire Lines | =Linien | Etwas weiter draußen | David Harding, 2017 | An der Kunsthochschule, Menzelstraße 13 bis 15.
+Der Gefesselte | =Gefesselt | Etwas weiter draußen | Vadim Sidur | An der Weinbergstraße beim Ehrenmal für die Opfer des Faschismus.
+Scultura Astratta | =1959 | Etwas weiter draußen | Alberto Viani, 1959 | Im Foyer der Universität, Wilhelmshöher Allee 71 bis 73.
+Das Traumschiff Tante Olga | =Tante Olga | Etwas weiter draußen | Anatol, 1977 | Auf dem Freigelände der Heinrich-Schütz-Schule am Graf-Bernadotte-Platz.
+:::
 
 ## Welcher Rundgang passt zu dir?
 

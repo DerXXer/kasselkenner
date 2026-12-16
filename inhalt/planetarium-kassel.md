@@ -12,6 +12,12 @@ weiter: kassel-bei-regen, kassel-mit-kindern, grimmwelt-kassel
 
 Das Planetarium in der Orangerie ist das größte in Hessen und eine gute Idee für einen grauen Tag in Kassel: Du legst den Kopf zurück, und über dir dreht sich der Sternenhimmel. Es passt für Familien mit Kindern ab drei Jahren genauso wie für Paare, und du brauchst dafür nur einen kurzen Abstecher in die Karlsaue.
 
+:::sterne Mach das Licht aus | Dreh den Himmel mit dem Finger. So stehen die Bilder rund um den Polarstern.
+54 Plätze | Der Saal ist klein. Buch deine Karten vorher, am Wochenende und in den Ferien ist er schnell voll.
+7.000 Sterne | So viele zeigt der Zeiss-Projektor. Dazu fliegst du mit der digitalen Kuppel durch das Sonnensystem.
+Ab 3 Jahren | Jüngere Kinder dürfen nicht in den Saal. Für Kinder ab 6 gibt es eigene Programme.
+:::
+
 ## Was erwartet dich im Planetarium?
 
 Unter der Kuppel sitzen 54 Gäste. Ein Zeiss-Projektor zeigt bis zu 7.000 Sterne, dazu kommt eine digitale Kuppelprojektion, mit der die Vorführungen durch das Sonnensystem fliegen. Es gibt Programme für Kinder und Familien und Abende für Erwachsene. Der Ort hat Geschichte: Schon in den 1760er Jahren beobachtete Landgraf Friedrich von den Dächern der Orangerie Mond und Planeten.

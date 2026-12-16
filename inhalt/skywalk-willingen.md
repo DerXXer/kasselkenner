@@ -12,9 +12,14 @@ weiter: sommerrodelbahn-willingen, diemelsee, ausflugsziele-nordhessen
 
 Der Skywalk Willingen ist die längste Hängebrücke Deutschlands und führt direkt neben der Mühlenkopfschanze über das Strycktal. Unter deinen Füßen sind nur Gitterroste, dahinter die Baumwipfel. Wer Höhe mag, hat hier einen guten halben Tag.
 
-## Wie ist es auf dem Skywalk Willingen?
+:::gang Geh einmal hinüber | skywalk-willingen-bruecke.jpg | 665 | Meter
+0 | Du trittst auf ein Gitter und siehst durch. Die Brücke ist nur gut einen Meter breit.
+200 | Neben dir liegt die Mühlenkopfschanze. Wer weiche Knie bekommt, schaut am besten dorthin.
+400 | Bis zu 100 Meter tief liegt das Tal unter dir. Ein Stahlnetz reicht vom Boden bis zum Handlauf.
+665 | Du bist drüben. Dein Ticket gilt am selben Tag auch für den Rückweg.
+:::
 
-![Auf der Brücke neben der Schanze](skywalk-willingen-bruecke.jpg)
+## Wie ist es auf dem Skywalk Willingen?
 
 Luftig. Die Brücke ist nur gut einen Meter breit und stellenweise mit 12 Prozent recht steil. Vom Boden bis zum Handlauf ist ein engmaschiges Stahlnetz gespannt, durchrutschen kann also nichts und niemand. Wer bei offenen Gittern weiche Knie bekommt, schaut am besten nach vorn zur Schanze.
 

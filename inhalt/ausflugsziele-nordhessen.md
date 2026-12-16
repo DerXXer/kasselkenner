@@ -12,6 +12,21 @@ weiter: edersee-atlantis, tierpark-sababurg, kassel-sehenswuerdigkeiten
 
 Rund um Kassel liegen Stauseen, Tierparks, Schlösser und Berge, alle an einem Tag zu schaffen. Hier siehst du sie nebeneinander: wie weit es ist, was es kostet und für wen es passt. Zu jedem Ziel gibt es eine eigene Seite mit allen Einzelheiten.
 
+:::umkreis Wie weit willst du fahren? | Kassel | 50 | Minuten | Kostenlos, Mit Hund, Mit Kindern, Am Wasser, Bei Regen
+[Schloss Wilhelmsthal](/schloss-wilhelmsthal/) | 20 | 324 | Bei Regen, Mit Kindern | 14 Kilometer, 8 Euro, unter 18 frei | schloss-wilhelmsthal.jpg
+[Dörnberg und Helfensteine](/doernberg/) | 30 | 298 | Kostenlos, Mit Hund, Mit Kindern | 21 Kilometer, Eintritt frei | doernberg-helfensteine.jpg
+[Tierpark Sababurg](/tierpark-sababurg/) | 40 | 7 | Mit Hund, Mit Kindern | 37 Kilometer, 12 Euro, Kinder 7,50 Euro | tierpark-sababurg-burgblick.jpg
+[Twistesee](/twistesee/) | 40 | 292 | Kostenlos, Am Wasser, Mit Kindern | 44 Kilometer, Strandbad frei | twistesee-herbst.jpg
+[Schloss Arolsen](/schloss-arolsen/) | 45 | 280 | Bei Regen, Mit Kindern | 46 Kilometer, nur mit Führung | schloss-arolsen-ehrenhof.jpg
+[Wildpark Knüll](/wildpark-knuell/) | 45 | 187 | Mit Kindern | 48 Kilometer, 8 Euro, Kinder 4 Euro | wildpark-knuell-wolf.jpg
+[Hoher Meißner](/hoher-meissner/) | 50 | 114 | Kostenlos, Mit Hund, Mit Kindern | 40 Kilometer, Eintritt frei | hoher-meissner-ausblick.jpg
+[Wildpark Edersee](/wildpark-edersee/) | 50 | 240 | Mit Kindern | 49 Kilometer, 9 Euro, Kinder 4,50 Euro | wildpark-edersee-uhu.jpg
+[Diemelsee](/diemelsee/) | 65 | 276 | Kostenlos, Mit Hund, Am Wasser, Mit Kindern | 70 Kilometer, nur Parken kostet | diemelsee-luftbild.jpg
+[Edersee-Atlantis](/edersee-atlantis/) | 70 | 250 | Kostenlos, Am Wasser | 70 Kilometer, Eintritt frei | edersee-asel-niedrigwasser.jpg
+[Skywalk Willingen](/skywalk-willingen/) | 75 | 268 | Mit Kindern | 81 Kilometer, 12 Euro, Kinder 9 Euro | skywalk-willingen.jpg
+[Sommerrodelbahn Willingen](/sommerrodelbahn-willingen/) | 80 | 261 | Mit Kindern, Bei Regen | 84 Kilometer, 4,50 Euro je Fahrt, Kinder 3,50 Euro | sommerrodelbahn-willingen.jpg
+:::
+
 ## Alle Ausflugsziele im Vergleich
 
 | Ziel | Mit dem Auto ab Kassel | Eintritt | Hund |

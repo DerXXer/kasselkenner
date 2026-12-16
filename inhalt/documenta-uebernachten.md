@@ -12,6 +12,29 @@ weiter: documenta-2027, uebernachten-kassel, bergpark-wilhelmshoehe
 
 Für die documenta 2027 musst du nicht direkt am Friedrichsplatz schlafen. Wichtiger ist, dass du ohne Umsteigen hinkommst und abends gern dorthin zurückkehrst: mitten in die Stadt, ins Altbauviertel oder ins Grüne an den Bergpark. Wer vor allem Kunst sehen und abends in der Stadt sein will, wohnt in der Innenstadt; wer mit dem ICE kommt oder den Bergpark mitnimmt, wohnt rund um den Bahnhof Wilhelmshöhe oder in Bad Wilhelmshöhe, von beiden bringt dich die Tram direkt zum Friedrichsplatz.
 
+:::linie Wo willst du aufwachen? | Tipp einen Stadtteil an und sieh, wie du morgens zur Kunst kommst. Die Zeiten gelten von Haltestelle zu Haltestelle.
+= Bad Wilhelmshöhe | Ruhig und grün | Morgens ein Gang durch den Bergpark, danach zur Kunst. Das Richtige, wenn du beides willst.
+ | Aufwachen am Park | Haltestelle Wilhelmshöhe (Park)
+Tram 1 | Ohne Umsteigen in die Stadt | rund 17 Minuten
+ | Friedrichsplatz | mitten in der documenta
+= Am ICE-Bahnhof | Koffer sofort abstellen | Gut, wenn du mit dem Zug kommst und wenig Zeit hast.
+ | Aufwachen am Bahnhof Wilhelmshöhe | ICE vor der Tür
+Tram 1 | Oder die Tram 3, beide sind gleich schnell | rund 11 Minuten
+ | Friedrichsplatz | mitten in der documenta
+= Vorderer Westen | Altbau und Stadtleben | Hohe Gründerzeithäuser, und abends gehst du gleich ums Eck aus.
+ | Aufwachen am Bebelplatz | 5 Minuten mit der Tram 4 vom ICE
+Tram 4 | Oder die Tram 8 | rund 9 Minuten
+ | Friedrichsplatz | mitten in der documenta
+= Innenstadt | Mittendrin | Vom Bett ins Fridericianum ist es nur ein Spaziergang.
+ | Aufwachen in der Mitte | rund 11 Minuten mit der Tram vom ICE
+Fuß | Über die Königsstraße | zu Fuß
+ | Friedrichsplatz | mitten in der documenta
+= Kirchditmold | Wohnviertel am Wald | Ruhig, mit eigener Tram. Vom ICE-Bahnhof steigst du einmal um.
+ | Aufwachen an der Haltestelle Kirche | grenzt an den Bergpark
+Tram 8 | Ohne Umsteigen in die Stadt | rund 15 Minuten
+ | Friedrichsplatz | mitten in der documenta
+:::
+
 ## Worauf achte ich bei der Unterkunft zur documenta?
 
 ![Blick vom Herkules über Kassel](blick-vom-herkules.jpg)

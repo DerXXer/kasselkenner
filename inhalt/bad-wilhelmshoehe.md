@@ -12,6 +12,14 @@ weiter: bergpark-wilhelmshoehe, kurhessen-therme, uebernachten-kassel
 
 Bad Wilhelmshöhe ist der Stadtteil im Westen von Kassel, in dem der Bergpark beginnt. Hier liegen das Schloss Wilhelmshöhe, die Kurhessen-Therme und der ICE-Bahnhof, und hinter den Villen steigt der Habichtswald an. Wer Kassel wegen des Bergparks besucht, ist hier mittendrin.
 
+:::pfad Vom Gleis bis zur Ritterburg | weg | Du steigst aus dem ICE und bist schon fast im Park. Scroll dich den Hang hinauf.
+Bahnhof Wilhelmshöhe | Hier hält der ICE, gleich an der Wilhelmshöher Allee. | | Mit der Tram 1 den Hang hinauf
+Kurhessen-Therme | Warmes Solewasser und acht Saunen, täglich von 9 bis 22 Uhr. Die Tram hält direkt davor. | | Ein paar Haltestellen weiter
+Wilhelmshöhe (Park) | Nach rund 6 Minuten Fahrt bist du am unteren Bergpark. Ringsum stehen die alten Villen des Kurviertels. | | 10 Minuten zu Fuß
+Schloss Wilhelmshöhe | Drinnen Rembrandt und Rubens, draußen Wiesen und Wasser. | schloss-wilhelmshoehe.jpg | Bergauf durch den Park
+Löwenburg | Eine Ritterburg im Wald. Und ganz oben über allem wartet noch der Herkules. | loewenburg-vom-herkules.jpg
+:::
+
 ## Was macht Bad Wilhelmshöhe aus?
 
 Der Stadtteil ist grün und ruhig, mit alten Villen im Kurviertel und dem Park direkt vor der Tür. Seine Lage zieht seit über hundert Jahren Gäste an: Im späten 19. Jahrhundert entstanden hier Kurheime und Sanatorien, weil die Luft am Hang des Habichtswalds als besonders gut galt. 1979 stieß man bei einer Bohrung auf eine Thermalsolequelle, 1983 öffnete die Kurhessen-Therme. Ende 2020 lebten 12.262 Menschen im Stadtteil.

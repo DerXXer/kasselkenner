@@ -12,6 +12,18 @@ weiter: wasserspiele-kassel, habichtswald-wandern, bergpark-wilhelmshoehe
 
 Im Frühling wacht der Bergpark in Stufen auf: Ostern 2027 fällt auf den 28. März, der Herkules öffnet am 1. April, die Wasserspiele beginnen am 1. Mai. Wer an Ostern kommt, hat den Park fast für sich, wer im Mai kommt, erlebt das Wasser.
 
+:::offen Wann kommst du? | 2027-03-20 | 2027-05-31 | 2027-03-28 | Tag
+Bergpark Wilhelmshöhe | 2027-03-20..2027-05-31 | Immer offen, immer frei. An Ostern ist es am Hang herrlich still.
+Schloss Wilhelmshöhe | 2027-03-20..2027-05-31 | Dienstags bis sonntags und an Feiertagen von 10 bis 17 Uhr.
+Löwenburg | 2027-03-20..2027-05-31 | Bis Ende März freitags bis sonntags, ab April dienstags bis sonntags.
+Großes Gewächshaus | 2027-03-20..2027-03-31 | Palmen, Kamelien und Orchideen, danach ist Sommerpause.
+Herkules | 2027-04-01..2027-05-31 | Die Plattform am Oktogon öffnet am 1. April.
+Insel Siebenbergen | 2027-04-01..2027-05-31 | Täglich von 10 bis 18 Uhr. Ab Mai blühen die Rhododendren.
+Marmorbad | 2027-04-01..2027-05-31 | Neben der Orangerie in der Karlsaue.
+Wasserspiele | 2027-05-01..2027-05-31 | Mittwochs, sonntags und an Feiertagen ab 14.30 Uhr.
+Beleuchtete Wasserspiele | 2027-05-14..2027-05-15 | Nur an diesen beiden Abenden, mit Rahmenprogramm.
+:::
+
 ## Was ist an Ostern 2027 in Kassel offen?
 
 Ostern liegt 2027 früh, Karfreitag ist der 26. März, Ostermontag der 29. März. Der Herkules ist dann noch in der Winterpause, er öffnet erst am 1. April. Offen sind:

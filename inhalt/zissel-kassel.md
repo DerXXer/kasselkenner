@@ -12,6 +12,14 @@ weiter: orangerie-karlsaue, weihnachtsmarkt-kassel, uebernachten-kassel
 
 Der Zissel ist Kassels Sommerfest am Fluss, traditionell am ersten Augustwochenende. Beleuchtete Boote auf der Fulda, Jahrmarkt, Weindorf und zum Schluss ein Feuerwerk über dem Wasser: Die ganze Stadt feiert direkt neben der Innenstadt, und du kommst bequem ohne Auto hin.
 
+:::pfad Einmal quer übers Fest | weg | Das Fest zieht sich am Fluss entlang. Scroll dich von der Brücke bis zum Wein.
+Drahtbrücke | Hier beginnt die Zisselmeile am Auedamm, mit Ständen und Musik. | drahtbruecke-nacht.jpg | Am Fluss entlang
+Auf der Fulda | Festzug auf dem Wasser, Wasserski-Show und abends beleuchtete Boote. Beim Fackelschwimmen leuchtet der ganze Fluss. | | Weiter am Ufer
+Spitzhacke | Das Kunstwerk der documenta steht mitten im Festgelände. | spitzhacke-fulda.jpg@40% 50% | Hinüber in den Park
+Karlswiese | Nostalgischer Jahrmarkt mit Fahrgeschäften, gleich am Rand der Karlsaue. | | Ein paar Schritte
+Weindorf an der Orangerie | Such dir einen Platz. Zum Abschluss gehört das Feuerwerk.
+:::
+
 ## Was passiert beim Zissel?
 
 Das gehört jedes Jahr dazu:

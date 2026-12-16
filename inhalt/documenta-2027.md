@@ -5,7 +5,7 @@ slug: documenta-2027
 kurz: documenta 2027
 bild: fridericianum-sommernacht.jpg
 bildlage: 50% 50%
-sprung: Erleben=#was-du-von-der-documenta-schon-heute-siehst | Tickets=#was-kosten-tickets-fuer-die-documenta-2027 | Anreise=#wie-komme-ich-mit-dem-ice-zur-documenta | Parken=#wo-parke-ich-zur-documenta | Fragen=#haeufige-fragen
+sprung: Erleben=#was-ist-die-documenta | Tickets=#was-kosten-tickets-fuer-die-documenta-2027 | Anreise=#wie-komme-ich-mit-dem-ice-zur-documenta | Parken=#wo-parke-ich-zur-documenta | Fragen=#haeufige-fragen
 stand: 2026-12-01
 blick: Zeitraum=12. Juni bis 19. September 2027 | Geöffnet=täglich 10 bis 20 Uhr | Tagesticket=29 Euro, ermäßigt 19 Euro | Kinder=bis zwölf Jahre frei | Start=Welcome Center Friedrichsplatz | Anreise=ICE bis Kassel-Wilhelmshöhe
 weiter: documenta-uebernachten, termine-kassel-2027, uebernachten-kassel
@@ -13,15 +13,6 @@ weiter: documenta-uebernachten, termine-kassel-2027, uebernachten-kassel
 # documenta 2027 in Kassel: was du jetzt schon wissen kannst
 
 Alle fünf Jahre wird Kassel für einen Sommer zur Bühne der Gegenwartskunst: Die documenta 16, kurz D16, verteilt sich über die ganze Stadt, und zwischen den Ausstellungsorten bist du mit Tram, Rad oder zu Fuß unterwegs. Der Vorverkauf läuft schon. Wer mehrere Tage bleiben oder von weiter her anreisen will, sucht sich jetzt am besten das passende Ticket und die [Unterkunft zur documenta](/documenta-uebernachten/) aus.
-
-:::momente Was du von der documenta schon heute siehst
-himmelsstuermer-wolken.jpg@62% 50% | Dem Himmelsstürmer nachschauen | Auf dem Vorplatz des Kulturbahnhofs läuft er einfach weiter nach oben. | [Alle 22 Kunstwerke mit Standort](/documenta-kunstwerke-kassel/)
-laserscape-ueber-kassel.jpg@50% 36% | Den Laser am Nachthimmel finden | Die Laserscape leuchtet jeden Samstag nach Einbruch der Dunkelheit.
-=7000 Eichen | Unter den Bäumen von Beuys laufen | Du erkennst sie an den Basaltstelen daneben. Der erste und der letzte Baum stehen vor dem Fridericianum.
-spitzhacke-fulda.jpg@40% 50% | An der Spitzhacke am Wasser sitzen | Die riesige Hacke steht am Ufer der Fulda, ein guter Platz für eine Pause.
-karlsaue-wasserachse.jpg | Durch die Karlsaue streifen | 2022 war der Park selbst Ausstellungsort. | [Zur Karlsaue](/orangerie-karlsaue/)
-=100 Tage | Und dann kommt die D16 | Vom 12. Juni bis 19. September 2027, jeden Tag von 10 bis 20 Uhr. | [Tickets und Preise](#was-kosten-tickets-fuer-die-documenta-2027)
-:::
 
 ## Was ist die documenta?
 
@@ -53,12 +44,10 @@ Zum Vergleich 2022: Damals waren unter anderem das Fridericianum, die documenta 
 
 Zur documenta 14 kamen 2017 891.500 Besucher nach Kassel, zur documenta fifteen 2022 waren es rund 738.000 Besuche. Unterkünfte sind im documenta-Sommer entsprechend gefragt, mehr dazu unter [Unterkunft zur documenta](/documenta-uebernachten/).
 
-:::wahl Wie lange bleibst du?
-Nur abends | =12 Euro | Das Abendticket | Du schaust von 17 bis 20 Uhr vorbei. Ermäßigt zahlst du 8 Euro. | [Alle Tickets](#was-kosten-tickets-fuer-die-documenta-2027)
-Einen Tag | =29 Euro | Das Tagesticket | Du darfst in alle Ausstellungsorte, von 10 bis 20 Uhr. Bus und Bahn in Kassel sind an dem Tag dabei. Ermäßigt zahlst du 19 Euro. | [Alle Tickets](#was-kosten-tickets-fuer-die-documenta-2027)
-Zwei Tage | =45 Euro | Das 2-Tagesticket | Es gilt an zwei Tagen hintereinander. Ermäßigt zahlst du 32 Euro. | [Wo du gut übernachtest](/documenta-uebernachten/)
-Fünf Tage und mehr | =125 Euro | Das Dauerticket | Du kommst den ganzen Sommer, so oft du willst. Es läuft auf deinen Namen, ermäßigt für 100 Euro. | [Alle Tickets](#was-kosten-tickets-fuer-die-documenta-2027)
-Mit der Familie | =60 Euro | Das Familienticket | Es gilt für bis zu zwei Erwachsene und drei Kinder bis 17 Jahre. Bis einschließlich zwölf kommen Kinder immer umsonst hinein. | [Alle Tickets](#was-kosten-tickets-fuer-die-documenta-2027)
+:::tarif Welches Ticket brauchst du? | Kinder bis einschließlich zwölf Jahre kommen umsonst hinein. Das Familienticket kostet 60 Euro, für bis zu zwei Erwachsene und drei Kinder bis 17 Jahre.
+ | Nur abends | Ein Tag | Zwei Tage | Ganzer Sommer
+Voller Preis | 12 Euro | 29 Euro | 45 Euro | 125 Euro
+Ermäßigt | 8 Euro | 19 Euro | 32 Euro | 100 Euro
 :::
 
 ## Praktisches: Tickets, Bus und Bahn, Anreise

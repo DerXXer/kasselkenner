@@ -12,6 +12,15 @@ weiter: kassel-mit-kindern, kassel-bei-regen, orangerie-karlsaue
 
 Die Grimmwelt am Weinberg ist das Haus der Brüder Grimm in Kassel: Märchen, Sprache und viele Stationen zum Anfassen und Ausprobieren, und obendrauf eine Dachterrasse mit Blick über die Stadt. Ein guter Plan für Regentage und für Familien mit Kindern im Grundschulalter.
 
+:::karten Tipp einen Buchstaben an | buchstabe | Die 25 Bereiche heißen nach Buchstaben, aber nicht in der Reihenfolge des Alphabets. Du stöberst einfach los.
+Z | =ZETTEL | Z wie ZETTEL | Hier beginnt die Ausstellung, also ganz hinten im Alphabet.
+D | =HECKE | D wie DORNENHECKE | Der sprechende Spiegel, der Froschkönig, Zwerge, das Lebkuchenhaus und das Haus der Großmutter warten auf dich.
+I | =WALD | I wie IMMERGRÜN | Ein virtueller Märchenwald. Mit einem Stempel erweckst du Fantasiewesen zum Leben.
+Ä | =FREVEL | Ä wie ÄRSCHLEIN | Ein Schimpfworttrichter rund um das Deutsche Wörterbuch. Auch Erwachsene grinsen hier.
+W | =KRUMEN | W wie Weltreise | Eine Spur aus Brotkrumen führt Familien durch die Ausstellung.
+F | =PAUSE | F wie FALADA | So heißt das Restaurant im Haus. Hinein kommst du auch ohne Eintrittskarte.
+:::
+
 ## Was ist die Grimmwelt und was zeigt sie?
 
 ![Märchenbuch](kinder-und-hausmaerchen.jpg)
@@ -49,6 +58,13 @@ Mehr Ideen für Familien stehen unter [Kassel mit Kindern](/kassel-mit-kindern/)
 - **Fotos:** privat erlaubt, ohne Blitz, Stativ und Selfie-Stick.
 - **Essen und Shop:** Im Haus gibt es das Restaurant FALADA. Restaurant und Shop kannst du auch ohne Eintrittskarte besuchen; im Shop liegen Märchenausgaben der Brüder Grimm, Bücher der Grimmwelt, Biografien, Reiseführer und Souvenirs.
 - **Barrierefreiheit:** Alle Etagen sind per Aufzug erreichbar, barrierefreie Toiletten gibt es im Erdgeschoss und im 1. Obergeschoss.
+
+:::preis Was kostet es für euch? | Die App läuft kostenlos, und die Sonderausstellung ist im Preis dabei.
+Erwachsene | 10 | 2
+Kinder und Jugendliche ab 6 | 7 | 2
+Kinder unter 6 | 0 | 0
+=Familienkarte | 25 | Erwachsene:2, Kinder und Jugendliche ab 6:99
+:::
 
 ## Praktisches: Öffnungszeiten, Eintritt und Anreise
 

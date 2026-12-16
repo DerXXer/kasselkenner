@@ -4,6 +4,7 @@ beschreibung: Steinhöfer Wasserfall im Bergpark Wilhelmshöhe: wann das Wasser 
 slug: steinhoefer-wasserfall
 kurz: Steinhöfer Wasserfall
 bild: steinhoefer-wasserfall.jpg
+vergleich: steinhoefer-wasserfall-sommer.jpg | Wasser an | Wasser aus
 stand: 2026-12-01
 blick: Wasser fließt=an Wasserspieltagen gegen 15.05 Uhr | Saison=1. Mai bis 3. Oktober, Mi, So und Feiertage | Eintritt=frei | Vom Herkules=rund 16 Min. bergab | Angelegt=1793
 weiter: wasserspiele-kassel, bergpark-wilhelmshoehe, herkules-kassel
@@ -31,8 +32,6 @@ Bei den [Beleuchteten Wasserspielen](/beleuchtete-wasserspiele/) am Abend ist de
 Zwischen Kaskaden und Wasserfall liegen gut eine halbe Stunde, das reicht für den Weg bergab ohne Hetze. Danach geht es zügig weiter: Bis zur Teufelsbrücke hast du nur eine Viertelstunde. Alles kostet keinen Eintritt, du folgst dem Wasser einfach zu Fuß talwärts, insgesamt rund 2,3 Kilometer bis zum Schloss.
 
 ## Was ist das Besondere an diesem Wasserfall?
-
-![Basaltwand ohne Wasser](steinhoefer-wasserfall-sommer.jpg)
 
 Er sieht aus, als hätte die Natur ihn geschaffen, ist aber Gartenkunst aus dem Jahr 1793. Das Wasser kommt ohne eine einzige Pumpe aus: Es wird oben im Habichtswald in Becken gesammelt und fließt allein mit dem Gefälle, die Ventile werden von Hand geöffnet.
 

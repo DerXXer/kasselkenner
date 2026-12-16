@@ -12,14 +12,35 @@ weiter: parken-bergpark-wilhelmshoehe, wasserspiele-kassel, herkules-kassel
 
 Du kommst mit dem ICE in Kassel an und willst in den Bergpark? Dann bist du schon am richtigen Bahnhof: Von Kassel-Wilhelmshöhe fahren Tram und Bus in wenigen Minuten bis an den Parkrand. Welche Linie du nimmst, hängt nur davon ab, ob du oben am Herkules oder unten am Schloss anfangen willst.
 
-## Welche Linie fährt wohin?
+:::linie Wohin willst du zuerst? | Du steigst am Bahnhof Wilhelmshöhe aus dem Zug. Tipp dein Ziel an, und der Weg zeichnet sich.
+= Zum Herkules | Ganz nach oben | Plan die Wartezeit auf den Bus mit ein. Er fährt jede halbe Stunde.
+ | Bahnhof Wilhelmshöhe | hier hält dein ICE
+Tram 4 | Bis Druseltal | rund 10 Minuten
+Bus 22 | Hinauf zum Herkules | rund 7 Minuten
+ | Du stehst über der ganzen Stadt | Besucherzentrum nebenan
+= Zum Schloss | Auch zur Großen Fontäne | Wer lieber läuft, braucht vom Bahnhof rund 35 Minuten.
+ | Bahnhof Wilhelmshöhe | hier hält dein ICE
+Tram 1 | Bis Wilhelmshöhe (Park) | 6 Minuten
+Fuß | Durch den unteren Park | 10 Minuten
+ | Schloss Wilhelmshöhe | Wiesen, Wasser, Alte Meister
+= Bis vor die Schlosstür | Mit dem kleinen Bus | Täglich von 10 bis 18 Uhr alle 30 Minuten, Stand 2026.
+ | Bahnhof Wilhelmshöhe, Bussteig A | nur bis zu fünf Plätze
+Bus 24 | Ohne Umsteigen | über Wilhelmshöhe (Park)
+ | Direkt vor dem Schloss | kein Fußweg
+= Zur Löwenburg | Ein Stück bergauf | Reservier deine Führung, bevor du losgehst.
+ | Bahnhof Wilhelmshöhe | hier hält dein ICE
+Tram 1 | Bis Wilhelmshöhe (Park) | 6 Minuten
+Fuß | Bergauf durch den Park | 1,7 Kilometer
+ | Vor dem Burgtor | Führung zur vollen Stunde
+= Zu den Wasserspielen | Mittwochs, sonntags und feiertags | Vom 1. Mai bis 3. Oktober. Sei um 14.30 Uhr oben.
+ | Bahnhof Wilhelmshöhe | hier hält dein ICE
+Tram 1 | Bis Wilhelmshöhe (Park) | 6 Minuten
+Bus 23 | Hinauf zum Herkules | alle 10 bis 30 Minuten
+Fuß | Mit dem Wasser hinunter | rund 2,3 Kilometer
+ | Große Fontäne | 15.45 Uhr
+:::
 
-| Ziel | Linie ab Bahnhof Wilhelmshöhe | Umstieg | Fahrzeit |
-|---|---|---|---|
-| [Herkules](/herkules-kassel/) und Besucherzentrum | Tram 4 bis Druseltal | Bus 22 bis Herkules | rund 10 Min. + rund 7 Min., plus Wartezeit |
-| [Schloss Wilhelmshöhe](/schloss-wilhelmshoehe/), Große Fontäne | Tram 1 bis Wilhelmshöhe (Park) | zu Fuß 0,8 km | 6 Min. + 10 Min. |
-| Schloss direkt | Linie 24 ab Bussteig A | – | täglich 10 bis 18 Uhr (Stand 2026), alle 30 Min. |
-| [Löwenburg](/loewenburg-kassel/) | Tram 1 bis Wilhelmshöhe (Park) | zu Fuß 1,7 km bergauf | 6 Min. + Fußweg |
+## Welche Linie fährt wohin?
 
 Am Bahnhof halten die Straßenbahnlinien 1, 3, 4 und 7 sowie die RegioTram RT5. Von den Straßenbahnen brauchst du für den Bergpark die 1 und die 4, dazu kommen die Busse 22, 23 und 24.
 

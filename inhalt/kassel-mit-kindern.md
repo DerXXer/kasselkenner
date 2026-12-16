@@ -12,6 +12,16 @@ weiter: grimmwelt-kassel, kassel-bei-regen, bergpark-wilhelmshoehe
 
 Kassel ist ein Abenteuer für Kinder: eine echte Ritterburg und tosende Wasserspiele im [Bergpark Wilhelmshöhe](/bergpark-wilhelmshoehe/), sprechende Spiegel in der Grimmwelt, Saurier im Naturkundemuseum und ein Sternenhimmel im Planetarium. Und das Schönste für die Familienkasse: Vieles davon kostet für Kinder wenig oder gar nichts.
 
+:::offen Wie alt ist dein Kind? | 0 | 14 | 5 | Jahre
+Bergpark und Wasserspiele | 0..14 | Kostet nichts. Mit kleinen Kindern reicht die Große Fontäne um 15.45 Uhr unten am Schloss.
+Karlsaue | 0..14 | Viel Platz zum Rennen, frei zugänglich, direkt an der Fulda.
+Naturkundemuseum | 0..14 | Saurier, Haie und Mammuts. Unter 6 Jahren frei, einen Wickeltisch gibt es auch.
+Löwenburg | 0..14 | Die Ritterburg im Wald, nur mit Führung. Unter 18 Jahren frei.
+Planetarium | 3..14 | Licht aus, Sterne an. Die Vorstellung kostet für Kinder 2 Euro.
+Kletterwald | 4..14 | Ab 4 Jahren und 1 Meter Größe. Melde euch vorher an.
+Grimmwelt | 6..14 | Für Kinder ab 6 gedacht. Die Dornenhecke mögen auch Jüngere, sie kommen kostenlos hinein.
+:::
+
 ## Welche Ausflugsziele in Kassel eignen sich für Kinder und was kosten sie?
 
 | Ziel | Was Kinder dort erleben | Eintritt für Kinder | Geöffnet |

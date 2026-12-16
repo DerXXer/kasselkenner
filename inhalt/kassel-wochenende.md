@@ -12,9 +12,28 @@ weiter: kassel-sehenswuerdigkeiten, wasserspiele-kassel, uebernachten-kassel
 
 Zwei Tage reichen für das [Beste von Kassel](/kassel-sehenswuerdigkeiten/), wenn du die Stadt teilst: Samstag die Innenstadt mit Markthalle, Fridericianum, Karlsaue und Grimmwelt, Sonntag den [Bergpark Wilhelmshöhe](/bergpark-wilhelmshoehe/) mit Herkules, Löwenburg und Schloss. Von Mai bis Anfang Oktober planst du den Sonntag rund um die Wasserspiele – das ist der Moment, für den viele überhaupt kommen.
 
-## Was macht man samstags in Kassel?
+:::plan Dein Wochenende, Stunde für Stunde
+= Samstag | grimm-denkmal.jpg
+Morgens | Markthalle | Samstags von 7 bis 14 Uhr. Frühstück auf die Hand, dazu ein Stück Ahle Wurscht.
+11 Uhr | Fridericianum | 9 Minuten zu Fuß. Vor dem Eingang stehen der erste und der letzte Baum der 7000 Eichen.
+Mittags | Karlsaue | Lange Alleen, viel Grün und das Planetarium in der Orangerie.
+14 Uhr | Neue Galerie | Der Raum von Joseph Beuys wartet. Geöffnet bis 17 Uhr.
+16 Uhr | Grimmwelt | Bis 18 Uhr offen. Vom Dach siehst du schon den Herkules.
+Nachts | Laserscape | Samstags leuchten nach Einbruch der Dunkelheit die Laser über der Stadt.
+= Sonntag | kaskaden-besucher.jpg@50% 60%
+10 Uhr | Löwenburg | Mit der Tram 1 zum Park, dann bergauf. Hinein kommst du nur mit Führung.
+12 Uhr | Schloss Wilhelmshöhe | 12 Minuten zu Fuß. Die Gemäldegalerie schaffst du gut vor dem Mittag.
+13.30 | Hinauf zum Herkules | An Wasserspieltagen fährt der Bus 23 ab Wilhelmshöhe (Park).
+14.30 | Wasserspiele | Vom 1. Mai bis 3. Oktober. Du läufst mit dem Wasser den Berg hinunter.
+15.45 | Große Fontäne | Das Finale unten am Schloss. Danach fährt die Tram 1 zurück.
+= Im Winter | gewaechshaus-kamelien.jpg
+10 Uhr | Großes Gewächshaus | Orchideen, Palmen und Kamelien, mitten in der kalten Zeit.
+12 Uhr | Schloss Wilhelmshöhe | Dasselbe Tagesticket gilt auch hier, bis 17 Uhr.
+14 Uhr | Löwenburg | Von November bis März freitags bis sonntags geöffnet.
+Abends | Märchenweihnachtsmarkt | 2026 bis zum 30. Dezember in der Innenstadt.
+:::
 
-![Grimm-Denkmal](grimm-denkmal.jpg)
+## Was macht man samstags in Kassel?
 
 Fünf Stationen, dazwischen jeweils nur 5 bis 9 Minuten zu Fuß: Alles liegt nah beieinander, du schlenderst von Station zu Station.
 

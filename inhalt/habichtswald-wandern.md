@@ -12,6 +12,13 @@ weiter: herkules-kassel, loewenburg-kassel, bergpark-wilhelmshoehe
 
 Bad Wilhelmshöhe mit dem Bergpark liegt am Fuß des Habichtswalds. Von hier aus lohnen sich eine kurze Familienrunde mit Aussichtsturm, eine Runde an der Löwenburg vorbei und zwei größere Touren auf Wegen des Habichtswaldsteigs. Alle vier sind Rundwege, du endest also dort, wo du gestartet bist, und Bus 22 und Tram 4 bringen dich zurück in die Stadt.
 
+:::regler Wie viel Zeit hast du?
+45 Minuten | hohes-gras-baumkronen.jpg | Kleine Hohes-Gras-Runde | 2,05 Kilometer am Waldrand, mit Aussichtsturm und Waldgaststätte gleich am Start. Das richtige Maß mit Kindern.
+1 Stunde | loewenburg-vom-herkules.jpg | Löwenburgrunde | 3,24 Kilometer an der Burg vorbei und hinauf zum Asch, einem stillen Waldsee. | [Zur Löwenburgrunde](#wie-lange-dauert-die-loewenburgrunde)
+4 Stunden | herkules-abendrot.jpg@44% 40% | Extratour H3 | 12 Kilometer vom Herkules durch Buchenwald und über Waldwiesen. Unterwegs kannst du einkehren.
+6 Stunden | sichelbachbecken-wintersonne.jpg@55% 50% | Extratour H10 | Gut 18 Kilometer und 440 Höhenmeter. Ein langer Tag bis zur Teufelsmauer, den du unterwegs abkürzen kannst.
+:::
+
 ## Was ist der Habichtswaldsteig, und passt er für einen Tag ab Kassel?
 
 ![Blick vom Herkules über Kassel](blick-vom-herkules.jpg)

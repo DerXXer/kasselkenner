@@ -12,6 +12,15 @@ weiter: kassel-sehenswuerdigkeiten, kassel-wochenende, bergpark-wilhelmshoehe
 
 [Bergpark](/bergpark-wilhelmshoehe/), [documenta](/documenta-2027/) und [Grimmwelt](/grimmwelt-kassel/) kennst du schon? Dann wird es jetzt spannend: Kassel hat Grabmäler im Wald, einen Bunker im Weinberg und Kunst, die nachts über den Himmel zieht. Genau richtig für einen zweiten Besuch oder einen freien Nachmittag. Die bekannten Orte stehen unter [Kassel Sehenswürdigkeiten](/kassel-sehenswuerdigkeiten/), einen Plan für zwei Tage findest du unter [Kassel am Wochenende](/kassel-wochenende/).
 
+:::karten Kommst du drauf? | raetsel | Lies die Frage, rate kurz und tipp dann auf die Karte.
+Wer baut sich sein eigenes Grab? | =Nekropole | Künstler im Habichtswald | Rund um den Blauen See stehen Grabmäler, die Künstlerinnen und Künstler zu Lebzeiten selbst gebaut haben. Der Weg ist etwa 1,5 Kilometer lang. | [Zur Nekropole](#was-ist-die-kuenstler-nekropole-im-habichtswald)
+Wo wachsen im Winter Bananen? | gewaechshaus-kamelien.jpg | Im Großen Gewächshaus | Von November bis März stehst du im Bergpark zwischen Palmen, Orchideen und Kamelien.
+Wo hängen Totenhemden im Museum? | =8 Euro | Im Museum für Sepulkralkultur | Es zeigt, wie Menschen mit Tod und Trauer umgehen. Jeden ersten Mittwoch im Monat ist der Eintritt ab 17 Uhr frei.
+Von wo siehst du die ganze Innenstadt? | blick-landesmuseum-turm.jpg | Vom Turm des Landesmuseums | Zu jeder vollen und halben Stunde geht es hinauf. Den Herkules kennt jeder, diesen Turm kaum jemand.
+Was zieht samstags über den Himmel? | laserscape-ueber-kassel.jpg@50% 36% | Die Laserscape | Laserstrahlen aus der documenta, jeden Samstag nach Einbruch der Dunkelheit.
+Wo vergisst du, dass du in der Stadt bist? | =Stille | In der Dönche | Ein großes Naturschutzgebiet ganz ohne Straßen, nur mit Wanderwegen.
+:::
+
 ## Welche weniger bekannten Orte in Kassel lohnen sich und was kosten sie?
 
 | Ort | Was dich erwartet | Wann | Eintritt |
@@ -33,11 +42,14 @@ Die Nekropole ist das ganze Jahr zugänglich. Ein etwa 1,5 km langer Wanderweg m
 
 Der Eintritt kostet 8 Euro, jeden 1. Mittwoch im Monat ist er ab 17 Uhr frei. Montags ist zu, mittwochs offen bis 20 Uhr, und mittwochs um 17 Uhr gibt es eine Führung ohne Aufpreis. Klingt düster, ist aber überraschend lebendig: Gleich neben der [Grimmwelt](/grimmwelt-kassel/) zeigt das Museum, wie Menschen mit Tod und Trauer umgehen – mit Totenhemden, Särgen, Kutschen, Bräuchen und Kunst.
 
+:::lampe Hinunter in den Weinbergbunker | weinbergbunker-stollen.jpg | Such dir mit Maus oder Finger deinen Weg durch den Stollen.
+Erst kühlten Brauer hier ihr Bier mit Eis, später lagerte Wein darin. Im Zweiten Weltkrieg suchten bis zu 10.000 Menschen Schutz.
+Der Feuerwehrverein führt dich jeden ersten Montag im Monat hindurch, ab 5 Euro und nur mit Anmeldung.
+:::
+
 ## Wann gibt es Führungen durch den Weinbergbunker?
 
-![Weinbergbunker](weinbergbunker-stollen.jpg)
-
-Der Feuerwehrverein Kassel führt jeden 1. Montag im Monat durch den größten Bunker der Stadt, ab 5 Euro und nur mit Anmeldung. Unter dem Weinberg ziehen sich alte Stollen durch den Fels. Erst kühlten Brauer hier ihr Bier mit Eis, später lagerte Wein darin, und im Zweiten Weltkrieg suchten bis zu 10.000 Menschen Schutz. Empfohlen ist die Führung ab 10 Jahren.
+Der Feuerwehrverein Kassel führt jeden 1. Montag im Monat durch den größten Bunker der Stadt, ab 5 Euro und nur mit Anmeldung. Empfohlen ist die Führung ab 10 Jahren.
 
 ## Wann kann man auf den Turm des Hessischen Landesmuseums?
 

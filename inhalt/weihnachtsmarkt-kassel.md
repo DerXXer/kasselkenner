@@ -5,7 +5,7 @@ slug: weihnachtsmarkt-kassel
 kurz: Weihnachtsmarkt
 bild: maerchen-karussell-detail.jpg
 bildlage: 47% 50%
-sprung: Erleben=#die-highlights-auf-dem-weihnachtsmarkt | Plätze=#wo-ist-der-weihnachtsmarkt-in-kassel | Anreise=#wie-komme-ich-mit-tram-und-bus-zum-weihnachtsmarkt | Parken=#wo-parke-ich-am-weihnachtsmarkt | Fragen=#haeufige-fragen
+sprung: Erleben=#welches-tuerchen-oeffnest-du-zuerst | Plätze=#wo-ist-der-weihnachtsmarkt-in-kassel | Anreise=#wie-komme-ich-mit-tram-und-bus-zum-weihnachtsmarkt | Parken=#wo-parke-ich-am-weihnachtsmarkt | Fragen=#haeufige-fragen
 stand: 2026-12-15
 blick: Termin 2026=23. November bis 30. Dezember | Geöffnet=täglich 11 bis 20 Uhr | Gastronomie=bis 22 Uhr | Geschlossen=24. bis 26. Dezember | Ort=Königsplatz und Friedrichsplatz
 weiter: winterzauber-kassel, kassel-im-winter, kassel-sehenswuerdigkeiten
@@ -14,14 +14,15 @@ weiter: winterzauber-kassel, kassel-im-winter, kassel-sehenswuerdigkeiten
 
 Der Märchenweihnachtsmarkt zieht sich über mehrere Plätze der Kasseler Innenstadt und steht jedes Jahr unter einem Märchen der Brüder Grimm. Am schönsten ist er, wenn es dunkel wird: Lichter, Glühwein, ein Lagerfeuer im Märchenwald, und du bummelst von Platz zu Platz. Am einfachsten kommst du mit Tram und Bus hin.
 
-:::momente Die Highlights auf dem Weihnachtsmarkt
-weihnachtsmarkt-kassel.jpg@42% 0 | Von Platz zu Platz bummeln | Fünf Bereiche zwischen Königsplatz und Friedrichsplatz, alle zu Fuß. Am schönsten, wenn die Lichter an sind. | [Was steht wo?](#wo-ist-der-weihnachtsmarkt-in-kassel)
-=17 Uhr | Den Weihnachtsmann fliegen sehen | Er fliegt täglich bis zum 23. Dezember über Opern- und Friedrichsplatz. Für Kinder der Moment des Abends. | [So läuft der Abend](#ein-abend-auf-dem-markt)
-friedrichsplatz-winterabend.jpg@30% 50% | Am Friedrichsplatz ins Riesenrad steigen | Von oben schaust du über den ganzen Markt. Unten im Märchenwald brennt ein Lagerfeuer.
-=70 Meter | Die Märchenrutsche hinuntersausen | Sogar noch etwas länger ist die Rutsche in der Treppenstraße, zwischen den Plätzen.
-flicflac-friedrichsplatz.jpg@45% 50% | Ins Zirkuszelt schlüpfen | Das schwarz-gelbe Zelt von FlicFlac steht am Friedrichsplatz.
-=22 Meter | Unter der Märchenpyramide stehen | So hoch ragt sie am Königsplatz auf.
-=Sieben auf einen Streich! | Beim Puppentheater mitfiebern | Freitags auf dem Opernplatz mit „Das tapfere Schneiderlein“.
+:::karten Welches Türchen öffnest du zuerst? | tuer | Acht Türchen, acht Gründe für einen Abend auf dem Markt.
+7 | weihnachtsmarkt-kassel.jpg@42% 0 | Von Platz zu Platz bummeln | Fünf Bereiche zwischen Königsplatz und Friedrichsplatz, alle zu Fuß. Am schönsten, wenn die Lichter an sind. | [Was steht wo?](#wo-ist-der-weihnachtsmarkt-in-kassel)
+17 | =17 Uhr | Der Weihnachtsmann fliegt | Er fliegt täglich bis zum 23. Dezember über Opernplatz und Friedrichsplatz.
+3 | friedrichsplatz-winterabend.jpg@30% 50% | Ins Riesenrad steigen | Von oben schaust du über den ganzen Markt. Unten im Märchenwald brennt ein Lagerfeuer.
+22 | =22 Meter | Unter der Pyramide stehen | So hoch ragt die Märchenpyramide am Königsplatz auf.
+11 | =70 Meter | Die Märchenrutsche | Sogar noch etwas länger ist die Rutsche in der Treppenstraße, zwischen den Plätzen.
+19 | flicflac-friedrichsplatz.jpg@45% 50% | Ins Zirkuszelt schlüpfen | Das schwarz-gelbe Zelt von FlicFlac steht am Friedrichsplatz.
+5 | =Sieben auf einen Streich! | Beim Puppentheater mitfiebern | Freitags auf dem Opernplatz mit dem tapferen Schneiderlein.
+24 | =Waffeln | Am Florentiner Platz naschen | Skandinavische Spezialitäten, Waffeln und Glühwein. Am 24. Dezember selbst ist der Markt zu.
 :::
 
 ## Das Märchen 2026
@@ -106,7 +107,6 @@ Täglich vom 23. November bis 23. Dezember um 17 Uhr über Opern- und Friedrichs
 ### Wo parke ich am besten beim Weihnachtsmarkt?
 
 In der Tiefgarage Friedrichsplatz oder in der Kurfürsten Galerie, beide direkt am Markt.
-
 
 ### Was kostet der Eintritt zum Winterzauber in Kassel?
 

@@ -12,6 +12,16 @@ weiter: parken-bahnhof-wilhelmshoehe, parken-bergpark-wilhelmshoehe, weihnachtsm
 
 Wer mit dem Auto in die Kasseler Innenstadt fährt, findet rund um Friedrichsplatz und Königsstraße sieben große Parkhäuser und Parkplätze mit zusammen gut 2.600 Plätzen. Am Straßenrand darfst du im Zentrum höchstens drei Stunden stehen, für einen langen Stadttag ist das Parkhaus deshalb meist die entspanntere Wahl.
 
+:::woche Wann kommst du in die Stadt? | 11
+Tiefgarage Friedrichsplatz | Mo-Do 6-24, Fr-Sa 6-25, So 9-24 | 980 | Die größte, mitten zwischen Fridericianum und Königsstraße. Einfahrt 2,10 Meter hoch.
+Kurfürsten Galerie | immer | 560 | Rund um die Uhr offen, mit 1,95 Metern die niedrigste Einfahrt.
+Wilhelmsstraße | Mo-Sa 7-26, So 11-26 | 322 | Am Kino, auch spät am Abend.
+Parkplatz Rathaus | Mo-Do 17-24, Fr 13-24, So 9-24 | 228 | Einfahrt 3,60 Meter hoch, hier passt auch ein Transporter.
+City Point | Mo-Sa 7-21:15 | 220 | An der Ecke Mauerstraße und Hedwigstraße.
+Galeria | immer | 210 | Rund um die Uhr offen. Zahlen kannst du auch später online.
+Martinskirche | Mo-Sa 6:30-24 | 113 | Das kleinste, in der Obersten Gasse.
+:::
+
 ## Die Parkhäuser in der Innenstadt
 
 Alle liegen wenige Gehminuten von der Fußgängerzone entfernt. Welches gerade Platz hat, zeigt die Stadt Kassel auf ihrer Seite zu Parkhäusern und Parkplätzen mit freien Plätzen je Anlage, fast in Echtzeit.

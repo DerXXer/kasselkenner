@@ -12,19 +12,27 @@ weiter: habichtswald-wandern, kassel-mit-kindern, herkules-kassel
 
 Hoch oben im Habichtswald, auf dem Hohen Gras, kletterst du von Baum zu Baum: über wackelige Brücken, Seile und Plattformen, bis zu 15 Meter über dem Waldboden. Der Kletterwald Kassel ist für Familien mit Kindern ab 4 Jahren genauso gemacht wie für Erwachsene, die es schwer mögen. Plane einen halben Tag ein und reserviere vorher, ohne Termin kommst du nicht hinein.
 
+:::hoehe Wie hoch traust du dich? | klettern | Meter | 5 | Schieb dich nach oben. Fünf Farben zeigen dir, wie schwer der Parcours ist.
+15 | Rot | Schwer, 7 bis 15 Meter hoch. Höher geht es hier nicht.
+11 | Blau | Mittelschwer, 5 bis 11 Meter hoch. Im Teamparcours klettert ihr zu zweit.
+10 | Schwarz | Sehr schwer, obwohl es nur 8 bis 10 Meter hoch ist.
+10 | Gelb | Leicht bis mittel, 4 bis 10 Meter hoch.
+9 | Grün | Leicht, 2 bis 9 Meter hoch. Hier fangen die Jüngsten an.
+:::
+
+:::preis Was kostet es für euch? | Gurt, Helm und Handschuhe sind dabei. Wer nur zuschaut, zahlt nichts.
+Erwachsene | 28 | 2
+Jugendliche von 12 bis 17 | 26 | 0
+Kinder von 6 bis 11 | 24 | 1
+Kinder von 4 bis 5 | 19 | 1
+=Familienticket für zwei | 38 | Erwachsene:1, Kinder von 4 bis 5:1
+:::
+
 ## Wie läuft ein Besuch im Kletterwald ab?
 
 Zuerst gibt es eine Einweisung von 30 bis 45 Minuten, danach hast du zwei Stunden zum Klettern, zusammen also 2,5 bis 3 Stunden. Gurt, Helm und Handschuhe bekommst du gestellt, eigene Klettergurte sind nicht erlaubt. Wer länger bleiben will, zahlt 5 Euro je angefangene halbe Stunde.
 
 Auf 20.000 Quadratmetern warten 10 Parcours mit über 100 Übungen in fünf Farben:
-
-| Farbe | Schwierigkeit | Höhe |
-|---|---|---|
-| Grün | leicht, für die Jüngsten | 2 bis 9 m |
-| Gelb | leicht bis mittel | 4 bis 10 m |
-| Blau | mittelschwer, mit Teamparcours für zwei | 5 bis 11 m |
-| Rot | schwer | 7 bis 15 m |
-| Schwarz | sehr schwer | 8 bis 10 m |
 
 Welche Farbe ab welchem Alter erlaubt ist, steht vor jedem Parcours auf einem Schild. Fang ruhig eine Stufe leichter an als gedacht: Die Arme merken schnell, dass Klettern Arbeit ist.
 
@@ -51,7 +59,7 @@ Regen allein ist kein Grund abzusagen, der Park bleibt offen. Bei Unwetter wird 
 
 ## Wie komme ich zum Kletterwald?
 
-![Wegweiser im Habichtswald](wegweiser-habichtswaldsteig.jpg)
+![Haltestelle Druseltal, hier startet der Bus 22](haltestelle-druseltal.jpg)
 
 Der Kletterwald liegt am Hohen Gras im Habichtswald, mit fast 615 Metern dem höchsten Punkt im Naturpark. Direkt daneben sind kostenlose Parkplätze.
 

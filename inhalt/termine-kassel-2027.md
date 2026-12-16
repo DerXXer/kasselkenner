@@ -12,23 +12,21 @@ weiter: wasserspiele-kassel, documenta-2027, zissel-kassel
 
 2027 wird ein volles Jahr für Kassel: Die Wasserspiele laufen den ganzen Sommer, dazu kommen die documenta 16, der Zissel, das Kulturzelt und der Marathon. Hier stehen alle Termine, die die Veranstalter schon genannt haben, und was noch offen ist. Sobald ein Veranstalter einen neuen Termin nennt, steht er hier.
 
-## Welche großen Veranstaltungen gibt es 2027 in Kassel?
-
-| Veranstaltung | Termin 2027 |
-|---|---|
-| Flic Flac, Festival der Artisten | bis 10. Januar |
-| Ausstellung „Dürer, für hessische Fürsten“ | bis 17. Januar |
-| Frühjahrs-Ausstellung, Messe Kassel | 27. Februar bis 7. März |
-| Wasserspiele im Bergpark | 49 Termine zwischen 1. Mai und 3. Oktober |
-| Beleuchtete Wasserspiele | 14. und 15. Mai |
-| documenta 16 | 12. Juni bis 19. September |
-| Kulturzelt an der Drahtbrücke | 18. Juni bis 17. Juli |
-| Zissel | 30. Juli bis 2. August |
-| Kassel Marathon | 24. bis 26. September |
-| Winterzauber an der Orangerie | 4. bis 7. und 11. bis 13. November |
-| Märchenweihnachtsmarkt | 22. November bis 30. Dezember, geschlossen vom 24. bis 26. Dezember |
-
 Die Museumsnacht macht im documenta-Jahr Pause, die nächste ist am 2. September 2028.
+
+:::offen Wann bist du 2027 hier? | 2027-01-01 | 2027-12-31 | 2027-07-31 | Tag
+Flic Flac | 2027-01-01..2027-01-10 | Das Festival der Artisten im Zirkuszelt.
+Dürer im Schloss | 2027-01-01..2027-01-17 | Die Ausstellung in Wilhelmshöhe läuft nur noch kurz.
+Frühjahrs-Ausstellung | 2027-02-27..2027-03-07 | Auf dem Messegelände.
+Wasserspiele | 2027-05-01..2027-10-03 | Mittwochs, sonntags und an Feiertagen ab 14.30 Uhr, 49 Mal im Jahr.
+Beleuchtete Wasserspiele | 2027-05-14..2027-05-15 | Nur an diesen zwei Abenden im Mai.
+documenta 16 | 2027-06-12..2027-09-19 | 100 Tage Kunst in der ganzen Stadt.
+Kulturzelt | 2027-06-18..2027-07-17 | Konzerte direkt am Ufer der Fulda.
+Zissel | 2027-07-30..2027-08-02 | Das große Fest auf dem Wasser.
+Kassel Marathon | 2027-09-24..2027-09-26 | Am Wochenende nach der documenta.
+Winterzauber | 2027-11-04..2027-11-07, 2027-11-11..2027-11-13 | Lichter und Aussteller an der Orangerie.
+Märchenweihnachtsmarkt | 2027-11-22..2027-12-23, 2027-12-27..2027-12-30 | In der Innenstadt, über Weihnachten ist Pause.
+:::
 
 ## Wasserspiele 2027: alle 49 Termine
 

@@ -12,6 +12,17 @@ weiter: grimmwelt-kassel, kassel-mit-kindern, schloss-wilhelmshoehe
 
 Regen in Kassel? Dann hast du die Wahl: Museen, von Rembrandt im Schloss Wilhelmshöhe bis zu den Sauriern im Ottoneum, oder ein paar warme Stunden im Solewasser der [Kurhessen-Therme](/kurhessen-therme/). Schloss und Therme liegen direkt am [Bergpark Wilhelmshöhe](/bergpark-wilhelmshoehe/), die übrigen Ziele in der Innenstadt.
 
+:::finder Es regnet. Worauf hast du Lust? | Am Bergpark, In der Stadt, Mit Kindern, Montags offen, Bis 8 Euro
+[Kurhessen-Therme](/kurhessen-therme/) | kurhessen-therme-aussen.jpg | Am Bergpark, Montags offen | Täglich 9 bis 22 Uhr, ab 18 Euro | Du liegst im warmen Solewasser, und der Regen prasselt daneben.
+[Schloss Wilhelmshöhe](/schloss-wilhelmshoehe/) | gemaeldegalerie.jpg | Am Bergpark, Bis 8 Euro | Di bis So 10 bis 17 Uhr, 8 Euro, bis 17.1.2027 12 Euro | Rembrandt, Rubens und Dürer, dazu der Blick in den nassen Park.
+[Löwenburg](/loewenburg-kassel/) | loewenburg-burghof.jpg | Am Bergpark, Mit Kindern, Bis 8 Euro | Nur mit Führung, im Winter Fr bis So | Im Tagesticket mit dem Schloss dabei. Reservier vorher.
+Großes Gewächshaus | gewaechshaus-kamelien.jpg | Am Bergpark, Bis 8 Euro | November bis März, Di bis So 10 bis 17 Uhr | Draußen grau, drinnen blüht es. Auch im Tagesticket.
+[Grimmwelt](/grimmwelt-kassel/) | kinder-und-hausmaerchen.jpg | In der Stadt, Mit Kindern | Di bis So 10 bis 18 Uhr, 10 Euro | Märchen zum Anfassen, unter 6 Jahren frei.
+Naturkundemuseum | ottoneum.jpg | In der Stadt, Mit Kindern, Bis 8 Euro | Di bis So, mittwochs bis 20 Uhr, 5 Euro | Saurier, Haie und Mammuts am Steinweg.
+Hessisches Landesmuseum | blick-landesmuseum-turm.jpg | In der Stadt, Bis 8 Euro | Di bis So 10 bis 17 Uhr, 8 Euro | Geschichte unten, Aussicht oben. Zu jeder vollen und halben Stunde geht es auf den Turm.
+[Planetarium](/planetarium-kassel/) | teleskop-orangerie.jpg | In der Stadt, Mit Kindern, Bis 8 Euro | Do bis So 10 bis 17 Uhr, 8 Euro | Über den Wolken scheinen die Sterne, hier siehst du sie trotzdem.
+:::
+
 ## Welche Ziele haben bei Regen offen und was kosten sie?
 
 | Ziel | Geöffnet | Eintritt Erwachsene | Ermäßigt / Kinder |
@@ -28,8 +39,6 @@ Denk an den Montag: Dann haben die Museen zu, außer an den meisten Feiertagen; 
 Zwischen den Jahren gelten Sonderzeiten: Schloss Wilhelmshöhe, Landesmuseum und Planetarium bleiben am 24., 25. und 31. Dezember zu und öffnen an Neujahr von 12 bis 17 Uhr. Das Naturkundemuseum schließt am 24. und 31. Dezember. Die Grimmwelt hat an Heiligabend und Neujahr zu, Silvester nur von 10 bis 14 Uhr offen. Die Therme schließt an Heiligabend, an Silvester ist von 9 bis 16 Uhr und an Neujahr von 12 bis 22 Uhr offen.
 
 ## Was kann man bei Regen am Bergpark machen?
-
-![Kurhessen-Therme](kurhessen-therme-aussen.jpg)
 
 Mit dem Tagesticket Wilhelmshöhe für 8 Euro (während der Ausstellung „DÜRER“ bis 17. Januar 2027 12 Euro, ermäßigt 9 Euro) kommst du ins Schloss und mit Führung in die Löwenburg. Die Kurhessen-Therme ist täglich von 9 bis 22 Uhr offen, nur an Heiligabend nicht. Vom 1. November bis 31. März kommt das Große Gewächshaus dazu, Dienstag bis Sonntag von 10 bis 17 Uhr, ebenfalls im Tagesticket.
 

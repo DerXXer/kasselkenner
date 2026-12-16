@@ -12,6 +12,18 @@ weiter: bergpark-wilhelmshoehe, orangerie-karlsaue, habichtswald-wandern
 
 Kassel ist mit Hund gut zu machen. Die beiden großen Parks, der Bergpark Wilhelmshöhe und die Karlsaue, darf er mit dir erkunden, an der kurzen Leine. In Bus und Tram fährt er kostenlos mit. Schwieriger wird es in Gebäuden: In die Ausstellungshäuser der documenta darf er nicht, für Schloss Wilhelmshöhe und den Herkules sind nach letztem Stand nur Assistenzhunde genannt. Plan deine Tage also mit Blick darauf, wer wann draußen bleibt.
 
+:::ampel Darf er mit?
+Bergpark Wilhelmshöhe | ja | Ja, klar | An der kurzen Leine und auf den Wegen. Baden darf er nicht.
+Karlsaue | ja | Ja, klar | An der kurzen Leine. Bleibt auf den Wegen und vom Wasser weg. | [Regeln in der Karlsaue](#und-in-die-karlsaue)
+Bus und Tram | ja | Gratis | Er fährt im ganzen NVV kostenlos mit, an der Leine. Nur ins Anrufsammeltaxi darf er nicht ohne Box.
+Winterzauber | ja | Ja, klar | Angeleint darf er mit zur Orangerie. | [Zum Winterzauber](/winterzauber-kassel/)
+Weinbergterrassen | aber | Im Sommer | Vom 1. April bis 31. Oktober, an der Leine. Im Winter sind sie geschlossen.
+Schloss und Herkules | aber | Frag nach | In den Gebäuden sind nur Assistenzhunde genannt. Ruf vorher beim Besucherservice an.
+documenta | nein | Nein | In die Ausstellungshäuser dürfen nur Assistenzhunde.
+Kurhessen-Therme | nein | Nein | Hier wartet er besser zu Hause.
+Spielplätze | nein | Nie | Auf Kinderspielplätze darf dein Hund auch an der Leine nicht.
+:::
+
 ## Darf mein Hund in den Bergpark Wilhelmshöhe?
 
 ![Die Große Fontäne im Bergpark Wilhelmshöhe](grosse-fontaene.jpg)

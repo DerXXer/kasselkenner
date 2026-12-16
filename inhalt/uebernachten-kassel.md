@@ -12,17 +12,17 @@ weiter: documenta-uebernachten, kliniken-angehoerige, bergpark-wilhelmshoehe
 
 Wo du in Kassel schläfst, entscheidet, wie sich deine Tage anfühlen: mittendrin zwischen Plätzen, Museen und Abendprogramm, oder ruhig und grün am Bergpark, wo du morgens zu Fuß zum Schloss spazierst. Kommst du mit dem ICE, liegt der richtige Bahnhof gleich im Westen der Stadt.
 
+:::regler Wie grün darf es vor deiner Tür sein?
+Mittendrin | friedrichsplatz-tram-nacht.jpg@30% 50% | Mitte | Rund um Königsplatz und Friedrichsplatz gehst du abends zu Fuß essen und morgens ins Museum.
+Altbau | vorderer-westen-goethestern.jpg | Vorderer Westen | Hohe Gründerzeithäuser und dichte Straßen, nah an der Innenstadt. Hier wohnst du wie die Kasseler selbst.
+Mit Park | =Park Schönfeld | Wehlheiden | Etwas ruhiger, mit Park Schönfeld und dem Botanischen Garten im Süden.
+Am Waldrand | =Tram 8 | Kirchditmold | Ein Wohnviertel direkt neben dem Bergpark. Mit der Tram 8 fährst du zum Friedrichsplatz.
+Im Grünen | blick-bergpark-stadtteile.jpg | Bad Wilhelmshöhe | Der Bergpark beginnt gleich hinter den Häusern. Zum Schloss gehst du von der Lindenstraße 14 Minuten, und der ICE hält im Stadtteil. | [Mehr zum Stadtteil](/bad-wilhelmshoehe/)
+:::
+
 ## Welcher Stadtteil in Kassel passt zu mir?
 
 Kassel hat 23 Stadtteile, für Gäste sind vor allem diese fünf interessant:
-
-| Stadtteil | So fühlt es sich an | Gut für |
-|---|---|---|
-| Mitte | mittendrin, Plätze, Geschäfte, kurze Wege | Stadtbummel, Museen, Abende in der Stadt |
-| Vorderer Westen | Gründerzeitstraßen, nah am Zentrum | Altbauviertel mit Stadtleben |
-| Wehlheiden | Wohnviertel mit Park Schönfeld und Botanischem Garten | ruhig zwischen Zentrum und Westen |
-| Bad Wilhelmshöhe | grün, am Waldrand, Bergpark vor der Tür | Bergpark, Wasserspiele, Bahnreisende |
-| Kirchditmold | Wohnviertel am Habichtswald | ruhig, mit Tram in die Stadt |
 
 ### Mitte: mittendrin
 

@@ -12,6 +12,15 @@ weiter: schloss-arolsen, diemelsee, kassel-mit-kindern
 
 Von den drei großen Seen im Umland ist der Twistesee am schnellsten von Kassel aus erreicht. Er hat einen richtigen Sandstrand, einen flachen Einstieg für Kinder und einen Weg rundherum, auf dem kein Auto fährt. Ein See für einen unkomplizierten Sommertag.
 
+:::offen In welchem Monat willst du hin? | 1 | 12 | 7 | Monat
+Einmal um den See | 1..12 | Rund 7 Kilometer ganz ohne Autos, etwa zwei Stunden zu Fuß.
+Wasservögel beobachten | 1..12 | Am Ende Richtung Braunsen stehen Beobachtungsstände. Nimm ein Fernglas mit.
+Baden im Strandbad | 5..9 | Feiner Sand, flacher Einstieg, freier Eintritt.
+Wasserski lernen | 6..8 | Der Anfängerkurs kostet 35 Euro mit Ski und Weste. Frag vorher, ob die Anlage läuft.
+Frühstück am Strand | 7..8 | Das Café Kleine Reise öffnet dann um 10 Uhr, am Wochenende um 9.30 Uhr.
+Mit dem Bus bis zum See | 4..10 | Die Linie 560 fährt ab Bad Arolsen und nimmt auch Fahrräder mit.
+:::
+
 ## Wie ist das Strandbad am Twistesee?
 
 Der Sand ist fein und reicht bis ins Wasser. Für Kinder gibt es einen abgeteilten Nichtschwimmerbereich, kleine Schwimminseln, einen Kletterspielplatz und eine große Röhrenrutsche. Wer lieber an Land bleibt, spielt auf zwei Beachvolleyballfeldern oder legt sich auf die Wiese.

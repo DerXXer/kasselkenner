@@ -13,12 +13,12 @@ sprung: Ablauf=#mit-dem-wasser-den-berg-hinunter | Termine=#wann-gibt-es-wieder-
 
 Bei den Wasserspielen rauscht Wasser aus dem Habichtswald ohne eine einzige Pumpe durch den [Bergpark Wilhelmshöhe](/bergpark-wilhelmshoehe/), vom Herkules über mehrere Stationen bis zur Großen Fontäne. Wer das ganze Schauspiel erleben will, wandert mit dem Wasser bergab. Wer es gemütlicher mag, wartet unten am Schloss auf das Finale.
 
-:::reise Mit dem Wasser den Berg hinunter
-14.30 | kaskaden-besucher.jpg@50% 70% | Oben am Herkules geht es los. Das Wasser läuft über die Kaskaden, und du läufst nebenher.
-15.05 | steinhoefer-wasserfall.jpg@60% 50% | Am Steinhöfer Wasserfall stürzt es zwischen den Bäumen über die Felsen.
-15.20 | teufelsbruecke.jpg@50% 40% | Unter der Teufelsbrücke rauscht es in die Tiefe. Ein guter Platz für dein Foto.
-15.30 | aquaedukt-wasserfall.jpg@22% 50% | Das Aquädukt sieht aus, als wäre es abgebrochen. Genau dort fällt das Wasser hinunter.
-15.45 | grosse-fontaene.jpg@56% 50% | Das Finale. Die Große Fontäne steigt rund 50 Meter hoch, nur durch das Gefälle.
+:::profil Mit dem Wasser den Berg hinunter | Zieh den Punkt ins Tal. Du gehst neben dem Wasser her, rund 2,3 Kilometer bis zum Schloss.
+5 | 14.30 Uhr | kaskaden-besucher.jpg@50% 70% | Oben am Herkules geht es los. Das Wasser läuft über die Kaskaden, und du läufst nebenher.
+34 | 15.05 Uhr | steinhoefer-wasserfall.jpg@60% 50% | Am Steinhöfer Wasserfall stürzt es zwischen den Bäumen über die Felsen.
+54 | 15.20 Uhr | teufelsbruecke.jpg@50% 40% | Unter der Teufelsbrücke rauscht es in die Tiefe. Ein guter Platz für dein Foto.
+70 | 15.30 Uhr | aquaedukt-wasserfall.jpg@22% 50% | Das Aquädukt sieht aus, als wäre es abgebrochen. Genau dort fällt das Wasser hinunter.
+93 | 15.45 Uhr | grosse-fontaene.jpg@56% 50% | Das Finale. Die Große Fontäne steigt rund 50 Meter hoch, nur durch das Gefälle.
 :::
 
 :::wahl Wie willst du die Wasserspiele sehen?

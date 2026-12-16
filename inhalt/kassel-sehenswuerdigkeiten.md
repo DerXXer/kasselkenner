@@ -12,6 +12,17 @@ weiter: bergpark-wilhelmshoehe, kassel-wochenende, kassel-geheimtipps
 
 Kassel hat zwei Herzen: im Westen den [Bergpark Wilhelmshöhe](/bergpark-wilhelmshoehe/) mit Herkules, Löwenburg und Schloss, UNESCO-Welterbe und eine ganze Landschaft für sich, und die Innenstadt mit Fridericianum, Karlsaue und Grimmwelt. Nimm dir für jede Gegend einen eigenen Tag, dann wird es entspannt statt gehetzt.
 
+:::test Welches Kassel passt zu dir?
+? Womit startest du in den Tag? | Mit frischer Luft=Berg+Aue | Mit Geschichten=Burg+Grimm | Mit Kunst=Kunst+Aue
+? Wie viel willst du laufen? | Den ganzen Hang=Berg | Eine kleine Runde=Aue+Burg | Am liebsten kaum=Grimm+Kunst
+? Was soll auf dein Foto? | Wasser und Weite=Berg+Aue | Türme und Zinnen=Burg | Etwas Verrücktes=Kunst+Grimm
+! Berg | kaskaden-morgenlicht.jpg@50% 60% | Der Bergpark | Fahr hinauf zum Herkules und lauf bergab bis zum Schloss. Der Park kostet keinen Eintritt. | [Zum Bergpark](/bergpark-wilhelmshoehe/)
+! Burg | loewenburg-burghof.jpg@60% 50% | Die Löwenburg | Eine Ritterburg mitten im Wald. Hinein kommst du mit Führung zur vollen Stunde. | [Zur Löwenburg](/loewenburg-kassel/)
+! Grimm | grimmwelt.jpg | Die Grimmwelt | Märchen zum Mitmachen, und oben eine Dachterrasse mit Blick bis zum Herkules. | [Zur Grimmwelt](/grimmwelt-kassel/)
+! Kunst | spitzhacke-fulda.jpg@40% 50% | Kunst unter freiem Himmel | 22 Werke früherer documenta-Ausstellungen stehen noch in der Stadt. Du kannst sie alle suchen. | [Zu den Kunstwerken](/documenta-kunstwerke-kassel/)
+! Aue | karlsaue-wasserachse.jpg | Die Karlsaue | Lange Alleen, viel Wasser und ein Planetarium. Der Park liegt gleich neben der Innenstadt. | [Zur Karlsaue](/orangerie-karlsaue/)
+:::
+
 ## Was sind die wichtigsten Sehenswürdigkeiten in Kassel?
 
 | Sehenswürdigkeit | Lage | Eintritt Erwachsene | Geöffnet | Mehr dazu |

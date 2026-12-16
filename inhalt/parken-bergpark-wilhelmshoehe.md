@@ -12,6 +12,30 @@ weiter: wasserspiele-kassel, herkules-kassel, bergpark-wilhelmshoehe
 
 Mit dem Auto zum [Bergpark Wilhelmshöhe](/bergpark-wilhelmshoehe/) parkst du entweder oben am Herkules oder unten am Schloss, in den Park selbst fährt kein Auto. Welcher Platz besser passt, hängt davon ab, wo du starten willst.
 
+:::tarif Wie lange bleibst du? | Der Preis gilt für ein Auto, am Herkules und am Schloss.
+ | 30 Minuten | 2 Stunden | 4 Stunden | Ganzer Tag
+Normaler Tag | frei | 2 Euro | 3 Euro | 5 Euro
+Wasserspieltag, 9.30 bis 15 Uhr | 8,50 Euro | 8,50 Euro | 8,50 Euro | 8,50 Euro
+:::
+
+:::linie Oben oder unten parken?
+= Unten am Schloss | Bergab zurück zum Auto | Der bequemste Plan an Wasserspieltagen. Dein Parkschein gilt im Bus 23 als Fahrkarte für bis zu 7 Personen.
+ | Auto am Parkplatz Schloss abstellen | 390 Plätze
+Bus 23 | Hinauf zum Herkules | nur an Wasserspieltagen
+Fuß | Mit dem Wasser hinunter | rund 2,3 Kilometer
+ | Große Fontäne, dein Auto steht gleich daneben | 15.45 Uhr
+= Oben am Herkules | Du bist sofort am Start | Gut für den Blick, das Oktogon und die Kaskaden.
+ | Auto am Parkplatz Herkules abstellen | 280 Plätze
+Fuß | Mit dem Wasser hinunter | rund 2,3 Kilometer
+ | Große Fontäne vor dem Schloss | 15.45 Uhr
+Bus 23 | Wieder hinauf zum Auto | nur an Wasserspieltagen
+= Ganz ohne Auto | Tram und Bus ab Bahnhof Wilhelmshöhe | So musst du gar keinen Platz suchen.
+Tram 4 | Bis Druseltal | Endhaltestelle
+Bus 22 | Hinauf zum Herkules | jede halbe Stunde
+Fuß | Bergab durch den Park | rund 2,3 Kilometer
+Tram 1 | Vom Park zurück zum Bahnhof | ab Wilhelmshöhe (Park)
+:::
+
 ## Wie viele Parkplätze gibt es am Bergpark?
 
 Es gibt zwei Parkplätze: Am Herkules sind es 280 Plätze, am Schloss 390.

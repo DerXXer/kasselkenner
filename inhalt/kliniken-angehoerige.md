@@ -12,17 +12,32 @@ weiter: bergpark-wilhelmshoehe, parken-bergpark-wilhelmshoehe, uebernachten-kass
 
 Wenn ein Mensch, der dir wichtig ist, in einer Klinik am Bergpark liegt, hast du genug im Kopf. Hier steht, wie du hinkommst, wo du das Auto abstellst, was die Kliniken zu Besuchen sagen und wo du zwischendurch durchatmen kannst. Feste Besuchszeiten veröffentlichen die meisten Häuser nicht, ein kurzer Anruf vorher spart dir einen vergeblichen Weg.
 
+:::linie Zu welcher Klinik möchtest du? | Jeder Weg beginnt am Bahnhof Wilhelmshöhe. Die Gehzeiten gelten ohne Steigung. | ruhig
+= Vitos Orthopädische Klinik | Wilhelmshöher Allee 345 | Ruf vorher kurz an, 0561 3 08 40. Parkplätze für Besucher gibt es am Haus.
+ | Bahnhof Wilhelmshöhe | zu Fuß wären es rund 18 Minuten
+Tram 1 | Bis Hessischer Rundfunk | Richtung Wilhelmshöhe (Park)
+Fuß | Zur Klinik | 4 Minuten
+= Vitos Klinik für Psychiatrie | Wilhelmshöher Allee 345A | Ruf vorher kurz an, 05 61 3 10 99 90. Die Nummer ist im Notfall rund um die Uhr erreichbar.
+ | Bahnhof Wilhelmshöhe |
+Tram 1 | Bis Hessischer Rundfunk | Richtung Wilhelmshöhe (Park)
+Fuß | Zum Haupteingang hinter der Orthopädischen Klinik | 5 Minuten
+= Habichtswald Privat-Klinik | Wigandstraße 1 | Ruf vorher kurz an, 0561 3108-100. In der Tiefgarage sind Plätze für Besucher frei gehalten.
+ | Bahnhof Wilhelmshöhe |
+Tram 1 | Bis Wilhelmshöhe (Park) | Endhaltestelle
+Fuß | Zur Klinik | 6 Minuten
+= Habichtswald Reha-Klinik | Wigandstraße 3a | Ruf vorher kurz an, 0561 3108-200. In der Tiefgarage sind Plätze für Besucher frei gehalten.
+ | Bahnhof Wilhelmshöhe |
+Tram 4 | Bis Wigandstraße | Richtung Druseltal
+Fuß | Zur Klinik | 6 Minuten
+= Psychosomatische Akut-Klinik | Wigandstraße 3-5 | Ruf vorher kurz an, 0561 929960.
+ | Bahnhof Wilhelmshöhe |
+Tram 4 | Bis Wigandstraße | Richtung Druseltal
+Fuß | Zur Klinik | neben den Habichtswald-Kliniken
+:::
+
 ## Welche Kliniken liegen in Bad Wilhelmshöhe?
 
-Fünf Kliniken liegen an der Wilhelmshöher Allee und an der Wigandstraße, jeweils nur 0,4 bis 0,5 Kilometer von einer Tramhaltestelle entfernt. Die Gehzeiten in der Tabelle sind reine Laufzeiten ohne Steigung.
-
-| Klinik | Adresse | Nächste Haltestelle | Parken laut Klinik |
-|---|---|---|---|
-| Vitos Orthopädische Klinik | Wilhelmshöher Allee 345 | Hessischer Rundfunk (Tram 1), 4 Min. zu Fuß | Parkplätze für Patienten und Besucher, Gebühren nicht genannt |
-| Vitos Klinik für Psychiatrie und Psychotherapie | Wilhelmshöher Allee 345A, Haupteingang hinter der Orthopädischen Klinik | Hessischer Rundfunk (Tram 1), 5 Min. zu Fuß | keine Angabe |
-| Habichtswald Privat-Klinik | Wigandstraße 1 | Wilhelmshöhe (Park) (Tram 1), 6 Min. zu Fuß | Tiefgarage mit freigehaltenen Plätzen für Besucher |
-| Habichtswald Reha-Klinik | Wigandstraße 3a | Wigandstraße (Tram 4), 6 Min. zu Fuß | Tiefgarage mit freigehaltenen Plätzen für Besucher |
-| Psychosomatische Akut-Klinik | Wigandstraße 3-5 | Wigandstraße (Tram 4), Nachbarschaft der Habichtswald-Kliniken | keine Angabe |
+Fünf Kliniken liegen an der Wilhelmshöher Allee und an der Wigandstraße, jeweils nur 0,4 bis 0,5 Kilometer von einer Tramhaltestelle entfernt.
 
 Alle liegen im Stadtteil, in dem auch der Bergpark Wilhelmshöhe beginnt. Das macht die Wege kurz und die Pausen leicht.
 

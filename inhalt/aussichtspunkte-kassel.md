@@ -3,7 +3,7 @@ titel: Aussichtspunkte Kassel: die schönsten Blicke über die Stadt
 beschreibung: Aussichtspunkte in Kassel: Herkules, Löwenburg, Grimmwelt-Dach, Schöne Aussicht, Landesmuseum und Hohes Gras. Wann sie offen sind und was du siehst.
 slug: aussichtspunkte-kassel
 kurz: Aussichtspunkte
-bild: blick-vom-herkules.jpg
+bild: blick-bergpark-stadtteile.jpg
 stand: 2026-11-17
 blick: Herkules-Plattform=1. April bis 31. Oktober | Grimmwelt-Dach=ganzjährig, ohne Eintritt | Löwenburg-Turm=2 Euro zusätzlich | Landesmuseum=Turm zur vollen und halben Stunde | Hohes Gras=Turm, rund 31 m hoch
 weiter: herkules-kassel, loewenburg-kassel, grimmwelt-kassel
@@ -11,6 +11,13 @@ weiter: herkules-kassel, loewenburg-kassel, grimmwelt-kassel
 # Aussichtspunkte in Kassel: wo du am weitesten schaust
 
 Kassel liegt im Kasseler Becken, mit dem Habichtswald im Westen, und das macht die Stadt zu einem guten Ziel für Aussichten. Der bekannteste Blick ist der vom Herkules hinunter über den Bergpark, aber auch mitten in der Stadt gibt es Plätze, an denen du über Dächer und Parks schaust, manche davon ohne Eintritt.
+
+:::panorama Das siehst du vom Herkules | blick-vom-herkules.jpg@62% 40% | Vier Punkte, vier Ziele. Tipp sie an.
+64 | 37 | Schloss Wilhelmshöhe | Es liegt genau auf der Achse. Zu Fuß bergab sind es rund 2,3 Kilometer bis dorthin. | [Zum Schloss](/schloss-wilhelmshoehe/)
+62.5 | 62 | Fontänenteich | Hier steigt an Wasserspieltagen um 15.45 Uhr die Große Fontäne. | [Zu den Wasserspielen](/wasserspiele-kassel/)
+64.8 | 14 | Wilhelmshöher Allee | Schnurgerade läuft sie hinunter bis in die Innenstadt.
+35 | 8 | Bad Wilhelmshöhe | Der Stadtteil gleich unter dem Park. Bei Inversionswetter liegt hier alles in den Wolken.
+:::
 
 ## Herkules: der große Blick über die Achse
 

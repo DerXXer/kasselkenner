@@ -12,20 +12,22 @@ weiter: twistesee, schloss-wilhelmsthal, ausflugsziele-nordhessen
 
 Das Residenzschloss Arolsen ist ein leuchtend gelber Barockbau und war die Residenz der Fürsten zu Waldeck und Pyrmont. Die Familie wohnt bis heute hier. Für Schloss, Park und Altstadt passt ein halber Tag, mit dem See nebenan ein ganzer.
 
+:::test Welche Führung passt zu euch?
+? Wer kommt mit? | Nur wir zwei=Nacht+Klassik | Kinder von 8 bis 12=Kinder | Freunde=Nacht+Grand | Ich allein=Klassik+Grand
+? Wie genau wollt ihr es wissen? | Erst einmal ansehen=Klassik | Jede Einzelheit=Grand | Wir wollen mitmachen=Kinder | Lieber Gänsehaut=Nacht
+! Klassik | =Prunk | Die klassische Führung | Ihr geht durch die Prunkräume, hört die Geschichte der Familie und seht die Waffenkammer. Das Richtige für den ersten Besuch.
+! Kinder | =Mitmachen | Ich sehe was, was du nicht siehst | Ihr erfahrt, wie Prinzen und Prinzessinnen erzogen wurden, und macht selbst mit. Für Kinder von 8 bis 12 Jahren.
+! Grand | =2 Stunden | Die Grand Tour | Baugeschichte und Kunst für Kenner, mit der Schlosskapelle.
+! Nacht | =Kerzenlicht | Nachts im Schloss | Nur Kerzen und Taschenlampen, dazu plaudert eine Kammerzofe aus ihrem Alltag.
+:::
+
 ## Was sieht man im Schloss Arolsen?
 
 Säle mit Stuck und Deckengemälden und den Roten Salon, ein Glanzstück des Rokoko. Am Schloss wurde rund hundert Jahre lang gebaut, weil immer wieder das Geld fehlte.
 
 Eine Bewohnerin kennen vor allem Gäste aus den Niederlanden: Prinzessin Emma, die 1858 hier geboren wurde und später ihre Königin war.
 
-## Welche Führung im Schloss Arolsen passt zu dir?
-
-| Führung | Das erwartet dich | Für wen |
-|---|---|---|
-| Klassische Führung mit Waffenkammer | die Prunkräume und die Geschichte der Familie | der erste Besuch |
-| „Ich sehe was, was du nicht siehst“ | wie Prinzen und Prinzessinnen erzogen wurden, zum Mitmachen | Kinder von 8 bis 12 Jahren |
-| „Grand Tour“ mit Schlosskapelle | 2 Stunden Baugeschichte und Kunst | Kenner |
-| „Nachts im Schloss“ | Prunkräume bei Kerzen- und Taschenlampenlicht, eine Kammerzofe plaudert | Paare, Freunde |
+## Wie buchst du eine Führung?
 
 Die Waffenkammer kannst du auch einzeln besuchen. Termine und Preise stehen im Buchungsportal auf der Seite des Schlosses. Einen Platz reservierst du auch unter 05691 895526.
 

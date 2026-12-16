@@ -12,6 +12,23 @@ weiter: skywalk-willingen, kassel-mit-kindern, diemelsee
 
 Am Ritzhagen in Willingen rodelst du ohne Schnee ins Tal. Es gibt zwei Bahnen nebeneinander: die klassische Wanne und den Ritz Racer auf Schienen, der auch bei Regen und im Winter fährt. Mit Kindern ist das ein sicherer Treffer.
 
+:::pfad 950 Meter mit dem Ritz Racer | rodel | Scroll, und der Schlitten fährt los.
+Einsteigen | Unten setzt du dich in den Schlitten und wirst bequem den Berg hinaufgezogen. Ab 8 Jahren darfst du allein fahren. | | Es ruckt, und es geht los
+Die erste Kurve | Wie auf einer kleinen Achterbahn gleitest du auf Schienen ins Tal. | willingen-ausblick.jpg | Jetzt wird es schneller
+Der erste Kreisel | Du drehst dich hoch über der Wiese im Kreis. | | Gleich noch einmal
+Der zweite Kreisel | Es regnet? Egal, der Schlitten hat eine Haube. In der Dämmerung leuchten Scheinwerfer. | | Das letzte Stück
+Unten | Noch eine Runde? Mit der Sechserkarte wird es billiger.
+:::
+
+:::preis Wie oft rodelt ihr? | Das Ticket gilt für beide Bahnen. Kinder bis 4 Jahre fahren kostenlos mit.
+Fahrten ab 15 Jahren | 4,50 | 3
+Fahrten für Kinder von 5 bis 14 | 3,50 | 3
+Zu zweit auf einem Schlitten | 6,50 | 0
+=Sechserkarte ab 15 | 24 | Fahrten ab 15 Jahren:6
+=Sechserkarte für Kinder | 19 | Fahrten für Kinder von 5 bis 14:6
+=Sechserkarte zu zweit | 34 | Zu zweit auf einem Schlitten:6
+:::
+
 ## Welche Rodelbahn ist die richtige?
 
 | | Wannen-Rodelbahn | Ritz Racer |

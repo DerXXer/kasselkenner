@@ -4,6 +4,7 @@ beschreibung: Orangerie Kassel in der Karlsaue: Park frei zugänglich, Planetari
 slug: orangerie-karlsaue
 kurz: Orangerie
 bild: orangerie-karlsaue.jpg
+vergleich: orangerie-nacht.jpg | Tag | Nacht
 stand: 2026-12-01
 blick: Park=ganzjährig, Eintritt frei | Planetarium=Do bis So 10 bis 17 Uhr | Vorstellung=8 Euro, ermäßigt 5 Euro | Marmorbad=Eintritt frei, im Winter zu | Adresse=An der Karlsaue 20a
 weiter: zissel-kassel, documenta-2027, bergpark-wilhelmshoehe
@@ -11,6 +12,14 @@ weiter: zissel-kassel, documenta-2027, bergpark-wilhelmshoehe
 # Orangerie Kassel und Karlsaue: was dich erwartet
 
 Die Orangerie ist das lang gestreckte Barockschloss am Rand der Karlsaue, eines weiten Parks an der Fulda direkt neben der Kasseler Innenstadt. Hier verbindest du einen Spaziergang unter alten Bäumen mit einem Abstecher unter den Sternenhimmel im Planetarium oder in das prachtvolle Marmorbad.
+
+:::regler Wann gehst du durch die Karlsaue?
+Morgens | karlsaue-wasserachse.jpg | Der Park gehört dir | Er ist immer offen und kostet nichts. Von der Orangerie schaust du über die alten Achsen und Kanäle in die Weite.
+Mittags | teleskop-orangerie.jpg | Sterne am helllichten Tag | Im Planetarium leuchten bis zu 7.000 Sterne über dir, donnerstags bis sonntags. | [Zum Planetarium](/planetarium-kassel/)
+Nachmittags | siebenbergen-vorfruehling.jpg | Hinüber auf die Insel | Siebenbergen liegt am Südende des Parks. Von April bis Oktober kommst du für 8 Euro hinein.
+Abends | karlsaue-abend.jpg | Wenn das Licht tief steht | Geh zum Aueteich. Auf der Schwaneninsel steht ein kleiner Tempel.
+Samstagnacht | laserscape-karlsaue.jpg@50% 50% | Der Laser geht an | Nach Einbruch der Dunkelheit ziehen die Strahlen der Laserscape über den Park.
+:::
 
 ## Wer hat die Orangerie in Kassel gebaut?
 

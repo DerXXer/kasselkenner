@@ -12,26 +12,24 @@ weiter: wildpark-edersee, ausflugsziele-nordhessen, diemelsee
 
 Sinkt der Edersee, taucht eine versunkene Welt auf: eine steinerne Brücke, Grundmauern, alte Gräber. Es sind die Reste von drei Dörfern, die für den Stausee aufgegeben wurden. Ob sich der Weg gerade lohnt, hängt allein vom Wasserstand ab.
 
+:::hoehe Bei welchem Wasserstand ist was zu sehen? | wasser | m | pegel | Der Regler startet beim Wasserstand von heute. Zieh ihn nach links, und das alte Tal taucht auf.
+235,10 | Aseler Brücke | Eine 60 Meter lange Steinbrücke mit 4 Bögen. Ist der Weg trocken, gehst du hinüber.
+232,00 | Dorfstelle Berich | Mauerreste auf einer schmalen Felsterrasse.
+231,75 | Friedhof Alt-Bringhausen | Alte Gräber unter Steinplatten und Mauerreste.
+231,00 | Friedhof Berich | Alte Gräber unter Steinplatten.
+225,00 | Bringhäuser Brücke | Teile der alten Ederbrücke.
+223,00 | Bericher Hütte | Reste eines Hüttenwerks.
+221,05 | Sperrmauermodell | Die Mauer im Maßstab 1:40, erstaunlich gut erhalten.
+218,90 | Gut Vornhagen | Mauern eines alten Gutshofs.
+216,95 | Bericher Brücke | Reste, die nur sehr selten herauskommen.
+214,00 | Stollmühle | Reste einer alten Mühle.
+:::
+
 ## Wie hoch steht der Edersee gerade?
 
 ?pegel
 
 Die Zahl kommt vom amtlichen Pegel an der Sperrmauer und wird auf dieser Seite täglich erneuert. Es sind ungeprüfte Messwerte, für einen Ausflug reichen sie gut. Je weiter der See unter dem Vollstau liegt, desto mehr vom alten Edertal kommt heraus.
-
-## Bei welchem Wasserstand ist was zu sehen?
-
-| Ruine | Zu sehen unter | Das erwartet dich |
-|---|---|---|
-| Aseler Brücke | 235,10 Metern | 60 Meter lange Steinbrücke mit 4 Bögen |
-| Dorfstelle Berich | 232,00 Metern | Mauerreste auf einer schmalen Felsterrasse |
-| Friedhof Alt-Bringhausen | 231,75 Metern | alte Gräber unter Steinplatten, Mauerreste |
-| Friedhof Berich | 231,00 Metern | alte Gräber unter Steinplatten |
-| Bringhäuser Brücke | 225,00 Metern | Teile der alten Ederbrücke |
-| Bericher Hütte | 223,00 Metern | Reste eines Hüttenwerks |
-| Sperrmauermodell | 221,05 Metern | die Mauer im Maßstab 1:40, erstaunlich gut erhalten |
-| Gut Vornhagen | 218,90 Metern | Mauern eines alten Gutshofs |
-| Bericher Brücke | 216,95 Metern | Reste, nur sehr selten |
-| Stollmühle | 214,00 Metern | Reste einer alten Mühle |
 
 > Liegt der See nur knapp unter einer Marke, ist der Boden dort noch nass und weich. Warte lieber ein paar Tage und zieh feste Schuhe an.
 

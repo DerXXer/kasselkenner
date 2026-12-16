@@ -13,6 +13,20 @@ weiter: ausflugsziele-nordhessen, wildpark-edersee, kassel-mit-hund
 
 Der Tierpark Sababurg ist ein Ausflug für den ganzen Tag: ein weiter Park mitten im Reinhardswald nördlich von Kassel, mit alten Eichen, großen Gehegen und dem Dornröschenschloss in Sichtweite. Er lohnt sich mit Kindern, mit Hund und auch, wenn du einfach lange draußen sein willst.
 
+:::uhr Wann kommst du an? | 8 | 17 | 10.5
+10.30, 15.00 | Pinguine | Fütterung im Kinderzoo, gleich am Eingang.
+11.00, 15.30 | Erdmännchen und Kattas | Fütterung im Kinderzoo.
+11.30, 14.00, 16.15 | Flugschau | Falken, Eulen und Adler, rund 30 Minuten. Von März bis Oktober, außer montags.
+15.15 | Waschbären | Fütterung von April bis Oktober.
+:::
+
+:::preis Was kostet es für euch? | Parken und Hund sind frei.
+Erwachsene | 12 | 2
+Kinder von 4 bis 15 | 7,50 | 2
+Kinder unter 4 | 0 | 0
+=Familienkarte | 31 | Erwachsene:2, Kinder von 4 bis 15:99
+:::
+
 ## Welche Tiere gibt es im Tierpark Sababurg?
 
 Rund 80 Arten mit mehr als 1.000 Tieren leben auf 130 Hektar. Im Urwildpark ziehen Wisente, Heckrinder und Przewalskipferde über große Flächen. Dazu kommen Wölfe, Luchse, Elche, Rentiere, Vielfraße und Fischotter.

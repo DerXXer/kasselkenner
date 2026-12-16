@@ -12,6 +12,15 @@ weiter: kassel-sehenswuerdigkeiten, kassel-bei-regen, kassel-wochenende
 
 Eine geschlossene Fachwerk-Altstadt findest du in Kassel nicht mehr, sie ging 1943 im Bombenkrieg fast vollständig unter. Was an das alte Kassel erinnert, liegt aber nah beieinander: zwei mittelalterliche Türme, die große Kirche, eine wieder aufgebaute Klosterkirche mit den Resten des Klosters daneben und die Gassen um den Altmarkt. Die Wege dazwischen sind kurz, du kannst also an jeder Station so lange bleiben, wie du magst.
 
+:::pfad Zu Fuß durch 700 Jahre Kassel | weg | Rund 25 Minuten reine Gehzeit. Der Weg zeichnet sich mit, während du scrollst.
+Zwehrenturm, 1330 | Ein gotischer Torturm am Ende des Steinwegs, vom Friedrichsplatz nur ein paar Schritte. Schau nach der bemalten Sonnenuhr. | | 6 Minuten zu Fuß
+Druselturm, 1415 | Er verstärkte die Stadtmauer und war später Gefängnis. Hinein kam man nur durch ein rundes Loch. Am farbigen Pflaster siehst du, wo die Mauer stand. | druselturm.jpg | 3 Minuten zu Fuß
+Martinskirche, 1462 | Die größte Kirche der Stadt. Ihre beiden Türme sind 73 Meter hoch, drinnen steht ein 12 Meter hohes Grabmal. | | 5 Minuten zu Fuß
+Altmarkt | Im alten Marstall kaufst du in der Markthalle ein, donnerstags bis samstags. Hier bekommst du auch Ahle Wurscht. | | 3 Minuten zu Fuß
+Renthof und Brüderkirche | Reste eines Klosters mit einem Portal von 1617 und einem alten Brunnen. Heute ist hier ein Hotel mit Bar. | | 7 Minuten zu Fuß
+Unterneustadt, 1994 | Jenseits der Fulda. Der Stadtteil wurde 1943 fast völlig zerstört und nach dem alten Grundriss neu gebaut.
+:::
+
 ## Warum hat Kassel kaum noch eine Altstadt?
 
 In der Nacht vom 22. auf den 23. Oktober 1943 traf der schwerste Luftangriff die Stadt. Rund 80 Prozent der Gebäude wurden zerstört, darunter nahezu die gesamte Altstadt mit ihren Fachwerkhäusern, bis zu 10.000 Menschen kamen ums Leben. Beim Wiederaufbau entschied sich Kassel bewusst gegen eine Rekonstruktion und für moderne Architektur, nach einem Plan von 1951.
@@ -28,19 +37,7 @@ Darum wirkt die Innenstadt heute so, wie sie wirkt: breite Straßen, viel Fünfz
 
 ## Wie sieht ein Rundgang durch die Altstadt aus?
 
-![Der Druselturm zwischen Neubauten](druselturm.jpg)
-
-Die Stationen liegen so dicht, dass du kaum Gehzeit brauchst. Ein Weg, der ohne Umwege durchkommt:
-
-| Von | Nach | Zu Fuß |
-|---|---|---|
-| Zwehrenturm | Druselturm | rund 6 Min. |
-| Druselturm | Martinskirche | rund 3 Min. |
-| Martinskirche | Altmarkt | rund 5 Min. |
-| Altmarkt | Renthof und Brüderkirche | rund 3 Min. |
-| Renthof | Unterneustädter Kirchplatz | rund 7 Min. |
-
-Zusammen sind das rund 25 Minuten reine Gehzeit. Start am Zwehrenturm ist praktisch, weil du vom Friedrichsplatz aus nur ein paar Schritte hast. Vom Bahnhof Wilhelmshöhe fahren die Trams 1, 3 und 4 dorthin.
+Die Stationen liegen so dicht, dass du in rund 25 Minuten reiner Gehzeit herumkommst. Der Start am Zwehrenturm ist praktisch, weil du vom Friedrichsplatz aus nur ein paar Schritte hast. Vom Bahnhof Wilhelmshöhe fahren die Trams 1, 3 und 4 dorthin.
 
 Am Ende stehst du jenseits der Fulda in der **Unterneustadt**. Sie entstand Ende des 13. Jahrhunderts als ummauerter Brückenkopf und wurde 1943 ebenfalls fast völlig zerstört. 1994 beschlossen die Stadtverordneten ihren Neuaufbau unter dem Motto „Stadt am Fluss“, mit dem alten Grundriss als Vorlage. Das ist der Unterschied zum Wiederaufbau der Fünfziger, der den alten Stadtgrundriss nicht wiederhergestellt hat.
 

@@ -12,6 +12,21 @@ weiter: habichtswald-wandern, herkules-kassel, mit-bus-und-bahn-zum-bergpark
 
 Der Kassel-Steig führt in zwölf Etappen einmal rund um Kassel, vom Herkules über die Dörfer im Norden, Osten und Süden zurück zum Herkules. Jede Etappe beginnt und endet an einer Haltestelle, du brauchst also kein Auto und musst nicht im Kreis zurücklaufen. Hier steht für jede Etappe, welche Linie dich hinbringt und welche dich zurück nach Kassel fährt.
 
+:::ring Dreh dich einmal um Kassel | 160 km
+Herkules | Ahnatal-Weimar | 15,0 | 4 Stunden | Tram 4 bis Druseltal, dann Bus 22 | RegioTram RT4 oder Regionalbahn RB4 | Eine der anspruchsvollsten, mit mehreren hundert Höhenmetern.
+Ahnatal-Weimar | Espenau-Mönchehof | 13,6 | 3½ Stunden | RegioTram RT4 oder Regionalbahn RB4 | RegioTram RT1 |
+Espenau-Mönchehof | Rothwesten | 12,8 | 3¼ Stunden | RegioTram RT1 | Bus 40 |
+Rothwesten | Landwehrhagen | 12,1 | 3 Stunden | Bus 40 | Bus 30 |
+Landwehrhagen | Heiligenrode | 11,5 | 3 Stunden | Bus 30 | Bus 30, werktags auch Bus 32 |
+Heiligenrode | Oberkaufungen | 20,6 | 5 Stunden | Bus 30, werktags auch Bus 32 | Tram 4 | Die längste Etappe. Nimm genug zu essen mit.
+Oberkaufungen | Wellerode | 11,3 | 3 Stunden | Tram 4 | Bus 37 | Die beste für den Anfang. Sie ist leicht, und an beiden Enden fährt es oft.
+Wellerode | Dörnhagen | 14,3 | 3½ Stunden | Bus 37 | Bus 17 |
+Dörnhagen | Großenritte | 16,0 | 4 Stunden | Bus 17 | Tram 5 |
+Großenritte | Hoof | 12,5 | 3 Stunden | Tram 5 | Sonntags Bus 53, werktags Bus 52 |
+Hoof | Brasselsberg | 12,0 | 3½ Stunden | Sonntags Bus 53, werktags Bus 52 | Bus 51 oder 53 | Anspruchsvoll, mit mehreren hundert Höhenmetern am Habichtswald.
+Brasselsberg | Herkules | 8,0 | 2 Stunden | Bus 51 oder 53 | Bus 22 bis Druseltal, dann Tram 4 | Die kürzeste. Am Ende stehst du am Herkules und schaust über die Stadt.
+:::
+
 ## Die zwölf Etappen auf einen Blick
 
 Die Gehzeit ist eine Faustregel mit vier Kilometern in der Stunde, ohne Pausen. Auf den beiden anspruchsvollen Etappen am Habichtswald rechnest du mehr.

@@ -12,6 +12,17 @@ weiter: wasserspiele-kassel, parken-bergpark-wilhelmshoehe, bergpark-wilhelmshoe
 
 Die Beleuchteten Wasserspiele sind die Abendausgabe der Wasserspiele im [Bergpark Wilhelmshöhe](/bergpark-wilhelmshoehe/): Wenn es dunkel wird, sind die Stationen zwischen dem [Herkules](/herkules-kassel/) und der Großen Fontäne angestrahlt, und das Wasser leuchtet durch den nächtlichen Park. Weil es sie nur an wenigen Abenden im Jahr gibt, lohnt es sich, den Besuch um diese Termine herum zu planen.
 
+:::vergleich Ein Ort, zwei Welten | Am Tag | In der Nacht
+aquaedukt-wasserfall.jpg@26% 50% | aquaedukt-beleuchtet.jpg@30% 50% | Das Aquädukt im Bergpark. Zieh die Kante hinüber und schalte das Licht an.
+:::
+
+:::abend So lief ein Abend im Juni 2026 | herkules-achse-daemmerung.jpg@50% 60%
+21 Uhr | Oben am Herkules geht es los. Das Wasser läuft angestrahlt über die Kaskaden.
+21.35 | An der Teufelsbrücke leuchtet es aus der Tiefe. Auf dem Weg dorthin hilft dir deine Taschenlampe.
+21.45 | Am Aquädukt fällt das Wasser vor dem dunklen Wald hinunter.
+22.15 | Die Große Fontäne steigt in den Nachthimmel. Danach gehst du langsam zurück.
+:::
+
 ## Wann beginnen die Beleuchteten Wasserspiele?
 
 2026 begannen sie im Juni um 21.00 Uhr, im September um 20.00 Uhr am Herkules. Von dort bis zur Großen Fontäne vergeht gut eine Stunde. Angestrahlt werden Kaskaden, Teufelsbrücke, Aquädukt und Jussowtempel. Der Steinhöfer Wasserfall bleibt am Abend außen vor.
@@ -33,8 +44,6 @@ Im September ging es eine Stunde früher los als im Juni. Prüf die Startzeit de
 | Beginn | 14.30 Uhr | 2026: 21.00 Uhr (Juni) bzw. 20.00 Uhr (September) |
 | Stationen | mit Steinhöfer Wasserfall | ohne Steinhöfer Wasserfall, dafür beleuchteter Jussowtempel |
 | Wege | bei Tageslicht | teils unbeleuchtet |
-
-![Aquädukt bei Nacht](aquaedukt-beleuchtet.jpg)
 
 Zwischen den Stationen sind manche Wege dunkel, eine Taschenlampe gehört also ins Gepäck. An den Kaskaden kommen Treppen ohne Geländer dazu, feste Schuhe helfen auch hier.
 

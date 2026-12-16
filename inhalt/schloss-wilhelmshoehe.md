@@ -4,6 +4,7 @@ beschreibung: Schloss Wilhelmshöhe in Kassel: welche Sammlungen du siehst, wann
 slug: schloss-wilhelmshoehe
 kurz: Schloss Wilhelmshöhe
 bild: schloss-wilhelmshoehe.jpg
+vergleich: schloss-wilhelmshoehe-nacht.jpg | Tag | Nacht
 stand: 2026-12-01
 blick: Geöffnet=Di bis So 10 bis 17 Uhr | Länger=1. und 3. Freitag bis 19 Uhr | Winter=geöffnet | Eintritt=8 Euro, bis 17.1.2027 12 Euro (Tagesticket Wilhelmshöhe), unter 18 frei | Anreise=Tram 1 oder Linie 24 | Parken=390 Plätze, Tag 5 Euro, an Wasserspieltagen 8,50 Euro
 weiter: loewenburg-kassel, herkules-kassel, bergpark-wilhelmshoehe
@@ -11,6 +12,13 @@ weiter: loewenburg-kassel, herkules-kassel, bergpark-wilhelmshoehe
 # Schloss Wilhelmshöhe: Öffnungszeiten, Eintritt und Sammlungen
 
 Schloss Wilhelmshöhe liegt am unteren Ende des [Bergparks Wilhelmshöhe](/bergpark-wilhelmshoehe/), mit dem Herkules im Rücken und der Stadt zu Füßen. Heute ist es ein Museum mit der Gemäldegalerie Alte Meister und der Antikensammlung. Wer Kunst liebt, kommt hier voll auf seine Kosten, und weil das Schloss das ganze Jahr offen ist, lohnt es sich auch an einem Regentag.
+
+:::offen Ein Ticket, vier Häuser | 1 | 12 | 4 | Monat
+Schloss Wilhelmshöhe | 1..12 | Dienstags bis sonntags von 10 bis 17 Uhr, mit Gemäldegalerie und Antikensammlung.
+Löwenburg mit Führung | 1..12 | Im Sommer dienstags bis sonntags, von November bis März nur freitags bis sonntags.
+Herkules | 4..10 | Das Oktogon mit der Aussichtsplattform öffnet am 1. April.
+Großes Gewächshaus | 1..3, 11..12 | Wenn es draußen kalt ist, blühen hier die Pflanzen.
+:::
 
 ## Was zeigt das Museum in Kassel-Wilhelmshöhe?
 

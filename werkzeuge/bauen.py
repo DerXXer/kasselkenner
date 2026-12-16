@@ -14,6 +14,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pegel  # Wasserstand Edersee (16.12.2026)
+import spiele  # interaktive Bausteine der Guides (16.12.2026)
 import kalender  # Kalender zum Abonnieren (Linkplan 17.11.2026)
 
 WURZEL = Path(__file__).resolve().parent.parent
@@ -211,7 +212,8 @@ GROSS = set()  # Bilder, die randlos stehen und auch in 1800 Pixeln gebraucht we
 
 
 def block_bilder(rumpf):
-    return {a or b for a, b in BLOCK_BILD.findall(rumpf)}
+    neu = {b for x in re.findall(rf"(?ms)^:::(?:{'|'.join(spiele.ARTEN)}) .*?^:::$", rumpf) for b in re.findall(r"(?m)\|\s*([\w.-]+\.jpg)|^([\w.-]+\.jpg)", x) for b in b if b}
+    return {a or b for a, b in BLOCK_BILD.findall(rumpf)} | neu
 
 
 def guide_foto(bild, tiefe, sizes, attr=' loading="lazy" decoding="async"'):
@@ -288,7 +290,8 @@ def wahl_block(kopf, block):
             f'<div class="g-knoepfe">{knoepfe}</div><ul aria-live="polite">{tafeln}</ul></section>')
 
 
-BLOECKE = {"momente": momente_block, "abend": abend_block, "reise": reise_block, "wahl": wahl_block}
+spiele.B = sys.modules[__name__]
+BLOECKE = {"momente": momente_block, "abend": abend_block, "reise": reise_block, "wahl": wahl_block, **spiele.ARTEN}
 SPRUNG = [("Zeiten", r"\bwann\b|öffnungszeit|geöffnet|uhrzeit|termin"), ("Preise", r"preis|koste|eintritt|ticket"),
           ("Anreise", r"komme? ich|kommst du|anreise|\bbus\b|\btram\b|hinkomm"), ("Parken", r"\bpark(e|en|platz|plätze|haus|häuser|st)\b")]
 
@@ -382,12 +385,17 @@ def guide_seite(meta, h1_text, lede, rest, alle, tiefe, stand):
     marken = (f'<p data-jetzt="{jetzt}" hidden></p>' if jetzt else "") + \
         (f'<p class="jetzt" data-noch="{EVENTS[slug][1]}" hidden></p>' if slug in EVENTS else "")
     lage = f'@{meta["bildlage"]}' if meta.get("bildlage") else ""
-    held = f"""<section class="g-titel{'' if bild else ' ohne-bild'}">{guide_foto(bild + lage, tiefe, '(max-width:760px) 180vw, 100vw', ' fetchpriority="high"') if bild else ''}
+    doppel = ""
+    if meta.get("vergleich"):  # zweites Foto im Titel, die Kante dazwischen lässt sich ziehen
+        zweit, wort_a, wort_b = [x.strip() for x in meta["vergleich"].split("|")]
+        doppel = (f'<div class="t2">{guide_foto(zweit, tiefe, "(max-width:760px) 180vw, 100vw")}</div><span class="t2-griff" aria-hidden="true"></span>'
+                  f'<div class="t2-wahl" hidden><button type="button" aria-pressed="true">{html.escape(wort_a)}</button><button type="button" aria-pressed="false">{html.escape(wort_b)}</button></div>')
+    held = f"""<section class="g-titel{'' if bild else ' ohne-bild'}{' doppel' if doppel else ''}">{guide_foto(bild + lage, tiefe, '(max-width:760px) 180vw, 100vw', ' fetchpriority="high"') if bild else ''}{doppel}
 <div class="g-text"><div class="krumen"><a href="{tiefe}">Start</a> / {html.escape(meta.get("kurz", ""))}</div>{h1}<div class="marken">{kern}{marken}</div></div>
 </section>"""
-    fakten = (f'<section class="g-fakten{ton(slug)}" id="blick" aria-label="Auf einen Blick"><dl>' +
+    fakten = (f'<section class="g-fakten{ton(slug)}" id="blick" aria-label="Auf einen Blick"><dl style="--n:{len(blick)}">' +
               "".join(f"<div><dt>{html.escape(k)}</dt><dd>{inline(v)}</dd></div>" for k, v in blick) + "</dl></section>") if blick else ""
-    autor = (f'<div class="autor"><img class="kreis" src="{tiefe}aaron-160.webp" alt="" width="42" height="42"><div><a href="{tiefe}ueber-uns/"><strong>Aaron Schiele</strong></a><br>'
+    autor = (f'<div class="autor"><img class="kreis" src="{tiefe}aaron-160.webp" alt="" width="72" height="72"><div><a href="{tiefe}ueber-uns/"><strong>Aaron Schiele</strong></a><br>'
              f'geprüft am <time datetime="{stand}">{date.fromisoformat(stand).strftime("%d.%m.%Y")}</time></div></div>')
     kacheln = ""
     for s in [x.strip() for x in meta.get("weiter", "").split(",")]:
@@ -403,8 +411,8 @@ def guide_seite(meta, h1_text, lede, rest, alle, tiefe, stand):
     return f"""{held}
 {sprungleiste(meta, rest, fakten)}
 <main id="inhalt">
-<div class="g-auftakt">{fakten}
-<section class="g-start"><div class="g-einstieg">{f'<p class="lede">{lede}</p>' if lede else ''}{autor}</div></section></div>
+<section class="g-start"><div class="g-einstieg">{f'<p class="lede">{lede}</p>' if lede else ''}{autor}</div></section>
+{fakten}
 {teile}
 {weiter}
 {f'<div class="g-quellen">{quellen.group(0)}</div>' if quellen else ''}
@@ -414,9 +422,10 @@ def guide_seite(meta, h1_text, lede, rest, alle, tiefe, stand):
 # Farbe von Faktenfeld und Kasten nach dem Thema, sonst Weinrot (Aaron, 16.12.2026)
 TON = {s: f" {f}" for f, seiten_ in {
     "nacht": "kassel-im-winter weihnachtsmarkt-kassel winterzauber-kassel planetarium-kassel beleuchtete-wasserspiele wasserspiele-kassel "
-             "steinhoefer-wasserfall kurhessen-therme zissel-kassel kassel-bei-regen",
+             "steinhoefer-wasserfall kurhessen-therme zissel-kassel kassel-bei-regen edersee-atlantis diemelsee twistesee schloss-arolsen",
     "wald": "bergpark-wilhelmshoehe herkules-kassel habichtswald-wandern kassel-im-fruehling kassel-mit-hund kassel-steig-bus-tram "
-            "kletterwald-kassel tierpark-sababurg aussichtspunkte-kassel orangerie-karlsaue bad-wilhelmshoehe parken-bergpark-wilhelmshoehe"}.items() for s in seiten_.split()}
+            "kletterwald-kassel tierpark-sababurg aussichtspunkte-kassel orangerie-karlsaue bad-wilhelmshoehe parken-bergpark-wilhelmshoehe "
+            "ausflugsziele-nordhessen doernberg hoher-meissner skywalk-willingen sommerrodelbahn-willingen wildpark-edersee wildpark-knuell"}.items() for s in seiten_.split()}
 
 
 def ton(slug):
@@ -426,7 +435,10 @@ def ton(slug):
 def guide_werbung(slug, tiefe):
     _, titel, satz, tipp, _, _, seite_, bild, unterschrift = empfehlung(slug)
     href, rel = eigen_link(slug, tiefe, "kasten")
-    return (f'<aside class="g-eigen{ton(slug)}" aria-label="In eigener Sache">{guide_foto(KASTEN_FOTO.get(slug, bild), tiefe, "(max-width:899px) 110vw, 60vw")}<div class="k"><p class="etikett">In eigener Sache, Wohnen am Bergpark</p>'
+    foto = KASTEN_FOTO.get(slug, bild)
+    if foto in KASTEN_GESPERRT:
+        raise SystemExit(f"{slug}: {foto} ist für die Anzeige gesperrt")
+    return (f'<aside class="g-eigen{ton(slug)}" aria-label="In eigener Sache">{guide_foto(foto, tiefe, "(max-width:899px) 110vw, 60vw")}<div class="k"><p class="etikett">In eigener Sache, Wohnen am Bergpark</p>'
             f'<h2>{titel}</h2><p>{satz}</p><p>{tipp}</p><a class="knopf" href="{href}"{rel}>{"Wohnung ansehen" if seite_ else "Wohnungen ansehen"}</a></div></aside>')
 
 
@@ -467,7 +479,7 @@ def markdown(rumpf):
                 aus.append(f'<h{ebene} id="{anker(text)}">{inline(text)}</h{ebene}>')
             i += 1
             continue
-        m = re.match(r":::(momente|abend|reise|wahl) (.+)", z)
+        m = re.match(rf":::({"|".join(BLOECKE)}) (.+)", z)
         if m:
             block = []
             i += 1
@@ -585,32 +597,30 @@ UEBERSICHT_FOTO = {"hund": ("wohnung-herkules.jpg", "Wohnung Herkules"), "klinik
                    "start": ("wohnung-schlossteich.jpg", "Wohnung Schlossteich")}
 # Foto im Kasten der Guides, je Seite gewählt: passend zum Text und abwechselnd, verlinkte Seiten zeigen nie dasselbe (Aaron, 16.12.2026).
 # Ein Wohnungsfoto nur, wenn eine bestimmte Wohnung empfohlen wird, sonst ein Bild aus Kassel.
-KASTEN_FOTO = {s: f"{b}.jpg" for b, seiten_ in {
+KASTEN_FOTO = {s: f + ".jpg" for f, seiten_ in {
     "wohnung-loewenburg-schlafzimmer-hell": "bergpark-wilhelmshoehe",
-    "wohnung-loewenburg-bett": "kurhessen-therme grimmwelt-kassel",
-    "wohnung-loewenburg-kueche": "bad-wilhelmshoehe documenta-uebernachten orangerie-karlsaue",
-    "wohnung-loewenburg-sessel": "aussichtspunkte-kassel wasserspiele-kassel",
-    "wohnung-loewenburg-abend": "herkules-kassel beleuchtete-wasserspiele planetarium-kassel",
-    "wohnung-loewenburg-tisch-detail": "kassel-im-fruehling schloss-wilhelmshoehe",
-    "wohnung-loewenburg-zimmer": "loewenburg-kassel kletterwald-kassel steinhoefer-wasserfall",
-    "wohnung-loewenburg-esstisch": "documenta-2027 kassel-mit-kindern",
-    "wohnung-loewenburg-sofa": "habichtswald-wandern kassel-bei-regen",
-    "wohnung-herkules-garten": "parken-bergpark-wilhelmshoehe",
-    "wohnung-herkules-terrasse": "parken-bahnhof-wilhelmshoehe",
-    "wohnung-herkules-gartenblick": "parken-kassel-innenstadt",
-    "wohnung-herkules-regal": "mit-bus-und-bahn-zum-bergpark",
-    "wohnung-herkules-wohnzimmer": "kassel-im-winter",
-    "wohnung-herkules-esstisch": "weihnachtsmarkt-kassel",
-    "wohnung-herkules-kueche": "winterzauber-kassel",
-    "kaskaden-morgenlicht": "kassel-sehenswuerdigkeiten kassel-steig-bus-tram",
-    "loewenburg-sternenhimmel": "kassel-wochenende tierpark-sababurg",
-    "herkules-abendhimmel-teich": "kassel-altstadt",
-    "schloss-wilhelmshoehe-nacht": "documenta-kunstwerke-kassel",
-    "orangerie-nacht": "documenta-gruppe",
-    "merkurtempel": "kassel-geheimtipps kassel-mit-hund",
-    "grosse-fontaene": "termine-kassel-2027",
-    "fontaene-himmel": "zissel-kassel",
+    "wohnung-loewenburg-bett": "kurhessen-therme grimmwelt-kassel loewenburg-kassel",
+    "wohnung-loewenburg-sessel": "aussichtspunkte-kassel wasserspiele-kassel documenta-uebernachten kletterwald-kassel",
+    "wohnung-loewenburg-abend": "herkules-kassel beleuchtete-wasserspiele planetarium-kassel orangerie-karlsaue",
+    "wohnung-loewenburg-tisch-detail": "kassel-im-fruehling",
+    "wohnung-loewenburg-esstisch": "documenta-2027 kassel-mit-kindern schloss-wilhelmshoehe",
+    "wohnung-loewenburg-sofa": "habichtswald-wandern kassel-bei-regen steinhoefer-wasserfall bad-wilhelmshoehe",
+    "wohnung-herkules-garten": "parken-bergpark-wilhelmshoehe winterzauber-kassel",
+    "wohnung-herkules-regal": "mit-bus-und-bahn-zum-bergpark parken-kassel-innenstadt",
+    "wohnung-herkules-wohnzimmer": "kassel-im-winter parken-bahnhof-wilhelmshoehe",
+    "wohnung-herkules": "weihnachtsmarkt-kassel",
+    "kaskaden-morgenlicht": "kassel-sehenswuerdigkeiten kassel-steig-bus-tram hoher-meissner",
+    "loewenburg-sternenhimmel": "kassel-wochenende tierpark-sababurg sommerrodelbahn-willingen",
+    "herkules-abendhimmel-teich": "kassel-altstadt diemelsee wildpark-edersee",
+    "schloss-wilhelmshoehe-nacht": "documenta-kunstwerke-kassel schloss-arolsen",
+    "orangerie-nacht": "documenta-gruppe schloss-wilhelmsthal",
+    "merkurtempel": "kassel-geheimtipps kassel-mit-hund doernberg",
+    "grosse-fontaene": "termine-kassel-2027 edersee-atlantis",
+    "fontaene-himmel": "zissel-kassel skywalk-willingen wildpark-knuell",
+    "herkules-abendrot": "ausflugsziele-nordhessen twistesee",
     "kaskaden-besucher": "uebernachten-kassel"}.items() for s in seiten_.split()}
+# Wirken in der Anzeige schwach, nie wieder dort verwenden (Aaron, 16.12.2026)
+KASTEN_GESPERRT = {f"wohnung-{x}.jpg" for x in ("herkules-kueche", "herkules-esstisch", "herkules-gartenblick", "herkules-terrasse", "loewenburg-kueche", "loewenburg-zimmer")}
 EMPFEHLUNG["startseite"] = ("Dein Zuhause am Bergpark",  # Wortlaut der Startseite, dort gepflegt; die Guides nutzen „start“
                             "Zehn Ferienwohnungen in Bad Wilhelmshöhe, vom Apartment für zwei bis zur Wohnung mit Garten für sechs.",
                             "Kostenlos parken an der Straße, die Linie 4 ganz in der Nähe.", "", "")
@@ -1321,6 +1331,11 @@ def main():
             text = text.replace("</body>", MENUE_JS + "\n</body>", 1)
         if "data-jetzt=" in text:
             text = text.replace("</body>", f"<script>window.KK_WASSER={wasser_js()};{(WURZEL / 'vorlage' / 'heute.js').read_text()}</script>\n</body>", 1)
+        if "g-spiel" in text or "g-titel doppel" in text:
+            for art, zeile in (("css", '<link rel="stylesheet" href="../spiele.css?v={}">\n</head>'), ("js", '<script src="../spiele.js?v={}" defer></script>\n</head>')):
+                inhalt_ = (WURZEL / "vorlage" / f"spiele.{art}").read_text()
+                (AUS / f"spiele.{art}").write_text(inhalt_)
+                text = text.replace("</head>", zeile.format(hashlib.md5(inhalt_.encode()).hexdigest()[:8]), 1)
         if 'class="guide"' in text:
             text = text.replace("</body>", f"<script>{(WURZEL / 'vorlage' / 'guides.js').read_text()}</script>\n</body>", 1)
         if 'class="strecke"' in text:

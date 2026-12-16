@@ -22,14 +22,6 @@ merkurtempel.jpg@50% 50% | Kleine Tempel im Wald finden | Abseits der großen We
 =200 Jahre | Unter alten Bäumen sitzen | So alt sind manche Bäume im Park. Und schattig ist es darunter auch noch.
 :::
 
-:::abend Ein Wasserspieltag von oben nach unten | peneuskaskaden.jpg@50% 55%
-10 Uhr | Das Oktogon am Herkules öffnet. Du bist mit Tram 4 und Bus 22 hochgefahren und schaust erst einmal über die ganze Stadt.
-12 Uhr | Mittagspause am Herkules. Danach suchst du dir einen Platz an den Kaskaden.
-14.30 Uhr | Das Wasser läuft los, und du gehst mit. Das gibt es vom 1. Mai bis 3. Oktober immer mittwochs, sonntags und feiertags.
-15.45 Uhr | Unten steigt die Große Fontäne. Bis 17 Uhr bekommst du danach noch Kaffee im Café Jérôme im Schloss.
-Danach | Schuhe aus, Füße hoch. Vom Schloss bist du zu Fuß in 14 Minuten in der Wohnung Löwenburg. | EIGEN
-:::
-
 :::wahl Worauf hast du heute Lust?
 Nur kurz raus | =30 Minuten | Vom Herkules zum Schloss | So lange gehst du bergab, wenn du nicht stehen bleibst. Rechne lieber mit mehr, du wirst stehen bleiben. | [Zum Weg](#wie-laeuft-man-den-bergpark-an-einem-tag-ab)
 Burg und Ritter | loewenburg-burghof.jpg@60% 50% | Einmal durchs Burgtor | Der Rundgang dauert eine Stunde. Buch deinen Platz am besten vorher. | [Zur Löwenburg](/loewenburg-kassel/)

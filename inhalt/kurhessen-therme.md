@@ -12,6 +12,21 @@ weiter: bergpark-wilhelmshoehe, kassel-bei-regen, kassel-wochenende
 
 Die Kurhessen-Therme ist das Solebad am Rand des Bergparks: warme Becken drinnen und draußen, eine große Saunawelt und gleich nebenan das Welterbe zum Spazierengehen. Für einen Tagesgast lohnt sie sich als Block von drei bis vier Stunden, am besten nach einem Vormittag im Park. Hier steht, was du vorher wissen solltest: Regeln, Wege und wie du den Tag mit dem Bergpark verbindest.
 
+:::tarif Was kostet deine Auszeit? | Stand 14.10.2026. An Feiertagen gilt der Preis für Freitag bis Sonntag.
+ | 2 Stunden | 3 Stunden | 4 Stunden | Ganzer Tag
+Mo bis Do + Thermalbad | 18 Euro | 20,50 Euro | 22,50 Euro | 26 Euro
+Mo bis Do + Mit Sauna | 23 Euro | 26,50 Euro | 28,50 Euro | 32 Euro
+Fr bis So + Thermalbad | 19,50 Euro | 22 Euro | 24 Euro | 28 Euro
+Fr bis So + Mit Sauna | 24,50 Euro | 28 Euro | 30 Euro | 34 Euro
+:::
+
+:::hoehe Wie warm hättest du es gern? | warm | Grad | 37
+45 | Römisches Dampfbad | In der Saunawelt, neben acht Saunen.
+37 | Whirlpools | Heißes Wasser ohne Sole.
+31 | Becken drinnen und draußen | Reine Thermalsole, auch auf den Sprudelliegen.
+20 | Saunasee | Über 200 Quadratmeter zum Abkühlen nach der Sauna.
+:::
+
 ## Was erwartet dich in der Kurhessen-Therme?
 
 Die Thermalwelt hat rund 1.200 Quadratmeter Wasserfläche, innen und außen, mit 31 bis 37 Grad warmem Wasser. Außen- und Innenbecken sind mit reiner Thermalsole gefüllt und haben 31 Grad, genauso die Sprudelliegen. Wer es heißer mag, steigt in die Whirlpools mit 37 Grad, die ohne Sole auskommen. Die Außenrutsche ist seit dem 1. November 2026 in der Winterpause. Dienstags um 12 Uhr gibt es im Innenbecken kostenlos Aqua-Fitness.
@@ -27,13 +42,6 @@ Wichtig für Tagesgäste: Der Saunabereich ist textilfrei. Montags ist laut Prei
 ## Was kostet die Kurhessen-Therme?
 
 Die Preise gelten im Thermalbad und mit Sauna, Stand 14.10.2026. Die Zeit läuft ab dem Eintritt, auch das Umziehen zählt mit. An Feiertagen gilt der Preis für Freitag bis Sonntag.
-
-| Aufenthalt | Thermalbad Mo bis Do | Thermalbad Fr bis So | Mit Sauna Mo bis Do | Mit Sauna Fr bis So |
-|---|---|---|---|---|
-| 2 Stunden | 18,00 Euro | 19,50 Euro | 23,00 Euro | 24,50 Euro |
-| 3 Stunden | 20,50 Euro | 22,00 Euro | 26,50 Euro | 28,00 Euro |
-| 4 Stunden | 22,50 Euro | 24,00 Euro | 28,50 Euro | 30,00 Euro |
-| Tageskarte | 26,00 Euro | 28,00 Euro | 32,00 Euro | 34,00 Euro |
 
 Wer länger bleibt, zahlt 1,50 Euro je angefangene 15 Minuten nach. Von Montag bis Donnerstag sparst du je nach Tarif 1,50 bis 2 Euro gegenüber dem Wochenende. Ein Bademantel kostet 8,00 Euro Leihgebühr plus 25,00 Euro Pfand, ein Badetuch 7,00 Euro plus 10,00 Euro Pfand; das Pfand bekommst du beim Gehen zurück. Eigene Mäntel und Tücher darfst du mitbringen, dann entfallen Leihgebühr und Pfand. Kinder bis zum 3. Geburtstag sind frei. Schwerbehinderte mit Merkzeichen „B“ zahlen den regulären Preis, die Begleitperson ist für dieselbe Zeit frei.
 
