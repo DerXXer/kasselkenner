@@ -141,9 +141,9 @@ tr:nth-child(even) td{background:var(--grund)}
 .monat{margin:0;padding:8px 8px 6px;background:#fff;border:1px solid var(--linie);border-top:3px solid var(--wein);border-radius:4px}
 .monat figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:6px;font:800 12px Archivo,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--wein);margin:0 0 5px}
 .monat figcaption span{font:600 11px "Instrument Sans",sans-serif;text-transform:none;letter-spacing:0;color:var(--leise)}
-.monat .tage{display:grid;grid-template-columns:repeat(7,1fr);gap:1px;text-align:center;font:500 11px/1 "Instrument Sans",sans-serif;font-variant-numeric:tabular-nums}
+.monat .tage{display:grid;grid-template-columns:repeat(7,1fr);gap:1px;text-align:center;color:var(--text);font:500 13px/1 "Instrument Sans",sans-serif;font-variant-numeric:tabular-nums}
 .monat .tage b{font:700 9px/1 Archivo,sans-serif;color:var(--leise);padding:0 0 3px}
-.monat .tage i{font-style:normal;display:grid;place-items:center;aspect-ratio:1;border-radius:50%;color:#8a827b}
+.monat .tage i{font-style:normal;display:grid;place-items:center;aspect-ratio:1;border-radius:50%;color:var(--leise)}
 .monat .tage i.an{background:var(--wein);color:#fff;font-weight:700}
 .monat .tage i.fest{background:var(--sonne);color:#fff;font-weight:700}
 .nur-lesen{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -407,12 +407,13 @@ tr:nth-child(even) td{background:var(--grund)}
 .lesefortschritt span{display:block;height:100%;background:var(--sonne);transform:scaleX(0);transform-origin:0 50%}
 
 /* Kalender zum Abonnieren (Linkplan 17.11.2026) */
+#verbraucherstreitbeilegung{hyphens:auto}
 .kalender-abo{margin:36px 0;padding:20px 22px;background:var(--zettel2);border-radius:6px}
 .kalender-abo p{margin:0 0 10px}
 .kalender-abo .dach{margin:0 0 6px}
 .kalender-abo .knoepfe{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
 .kalender-abo .knoepfe a:not(.knopf){color:var(--wein);font-weight:700}
-.kalender-abo .klein{font-size:14px;color:var(--leise);margin:0;overflow-wrap:anywhere}
+.kalender-abo .klein{font-size:14px;color:var(--text);margin:0;overflow-wrap:anywhere}
 tr[id^="etappe-"]{scroll-margin-top:120px}
 tr[id^="etappe-"]:target td{background:var(--zettel)}
 /* Titelbild wächst mit der Überschrift und rutscht nie unter den Kopf (Aaron, 18.11.2026) */
@@ -774,7 +775,7 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
  .g-momente li,.g-momente li:last-child{width:auto;height:clamp(320px,32vw,440px);grid-column:span 5;color:#fff}
  .g-momente li:nth-child(4n+1),.g-momente li:nth-child(4n){grid-column:span 7}
  .g-momente li:nth-child(3):nth-last-child(5),.g-momente li:nth-child(4):nth-last-child(4),.g-momente li:nth-child(5):nth-last-child(3){grid-column:span 4}
- .g-momente li:nth-child(6):nth-last-child(2){grid-column:span 5}.g-momente li:nth-child(7):last-child{grid-column:span 7}
+ .g-momente li:nth-child(6):nth-last-child(2){grid-column:span 5}.g-momente li:nth-child(7):last-child{grid-column:span 7}.g-momente li:nth-child(5):last-child{grid-column:1/-1}
  .g-momente .txt{left:28px;right:28px;bottom:24px}.g-momente h3{font-size:min(44px,calc(25vw/(var(--l)*.53)));margin-bottom:8px}.g-momente .txt p{font-size:17px;max-width:30em}.g-momente .ziel{padding-top:2px}
  .g-momente .wort{left:28px;right:28px;top:28px;font-size:min(calc(25vw/(var(--l)*.53)),8.6vw,108px)}.g-momente .wort.kurz{white-space:nowrap;font-size:min(calc(23vw/(var(--g)*.5)),calc(330px/(var(--g)*.5)),108px)}
 }

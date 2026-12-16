@@ -13,7 +13,7 @@ weiter: habichtswald-wandern, aussichtspunkte-kassel, schloss-wilhelmsthal
 Der Dörnberg bei Zierenberg sieht aus, als hätte jemand ein Stück Alpen vor die Tore von Kassel gestellt: offene Wiesen, Wacholder und oben drauf ein Fels mit Rundblick. Die Wege sind kurz und lohnen sich auch nach Feierabend. Wenn du nur eine Wanderung im Umland machst, nimm diese.
 
 :::test Welcher Weg am Dörnberg passt zu dir?
-? Wie lange willst du gehen? | Eineinhalb Stunden=Alpen | Zwei Stunden=See+Rund+Jagd
+? Wie lange willst du gehen? | Eineinhalb Stunden=Alpen+Alpen | Zwei Stunden=See+Rund+Jagd
 ? Was willst du sehen? | Felsen und offene Wiesen=Alpen | Wald und Wasser=See | Den Berg von allen Seiten=Rund+Jagd
 ? Wie viel darf es bergauf gehen? | So wenig wie möglich=See+Alpen | Gern ein bisschen=Rund | Ich will schwitzen=Jagd
 ! Alpen | doernberg-helfensteine-rinder.jpg | Alpenpfad | 5 Kilometer, 1,5 Stunden und nur 63 Meter Anstieg. Der beste Einstieg, auch mit Kindern. Folg der Nummer 1.

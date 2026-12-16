@@ -506,7 +506,7 @@ def markdown(rumpf):
             kopf = "".join(f"<th>{inline(c)}</th>" for c in reihen[0])
             namen = [html.escape(re.sub(r"[*_`]", "", c).strip()) for c in reihen[0]]
             etappen = reihen[0][0].lower() == "etappe"
-            koerper = "".join((f'<tr id="etappe-{r[0]}">' if etappen and r[0].isdigit() else "<tr>") + "".join(f'<td data-k="{namen[i] if i < len(namen) else ""}">{inline(c)}</td>' for i, c in enumerate(r)) + "</tr>" for r in reihen[1:])
+            koerper = "".join((f'<tr id="etappe-{r[0]}">' if etappen and r[0].isdigit() else "<tr>") + "".join(f'<td data-k="{namen[i] if i < len(namen) else ""}">{zelle(inline(c))}</td>' for i, c in enumerate(r)) + "</tr>" for r in reihen[1:])
             aus.append(f'<div class="tabelle{" breit" if len(reihen[0]) >= 3 else ""}"><table><thead><tr>{kopf}</tr></thead><tbody>{koerper}</tbody></table></div>')
             continue
         if re.match(r"(- |\d+\. )", z):
@@ -810,6 +810,11 @@ def blick_lesen(text):
             k, v = teil.split("=", 1)
             paare.append((k.strip(), v.strip()))
     return paare
+
+
+def zelle(h):
+    """Link und Text in einer Zelle gehören am Handy in eine Spalte, sonst zerfällt die Zelle."""
+    return f"<span>{h}</span>" if "<" in h and not re.fullmatch(r"<(a|strong)\b[^<]*</\1>", h) else h
 
 
 def blick_wert(v):

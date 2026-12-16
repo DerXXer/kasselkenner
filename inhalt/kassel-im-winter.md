@@ -7,7 +7,7 @@ bild: karlsaue-winter-schnee.jpg
 stand: 2026-11-20
 blick: Weihnachtsmarkt=bis 30. Dezember ~ 24. bis 26. Dezember zu | Therme=täglich 9 bis 22 Uhr | Bergpark=frei ~ das ganze Jahr offen | Gewächshaus=bis 31. März ~ seit 1. November | Herkules=geschlossen ~ im Winter
 weiter: weihnachtsmarkt-kassel, winterzauber-kassel, bergpark-wilhelmshoehe
-sprung: Erleben=#was-du-im-winter-alles-machen-kannst | Bergpark=#was-kannst-du-im-winter-im-bergpark-machen | Therme=#wo-waermst-du-dich-nach-einem-kalten-tag-auf | Geschlossen=#was-ist-in-kassel-im-winter-geschlossen | Fragen=#haeufige-fragen
+sprung: Erleben=#was-du-im-winter-alles-machen-kannst | Bergpark=#was-kannst-du-im-winter-im-bergpark-machen | Therme=#wo-waermst-du-dich-nach-einem-kalten-tag-auf | Pause=#was-ist-in-kassel-im-winter-geschlossen | Fragen=#haeufige-fragen
 ---
 # Kassel im Winter: was offen ist und sich lohnt
 

@@ -13,7 +13,7 @@ weiter: bergpark-wilhelmshoehe, schloss-wilhelmshoehe, herkules-kassel
 Die Löwenburg ist eine Ritterburg im [Bergpark Wilhelmshöhe](/bergpark-wilhelmshoehe/), die von Anfang an als romantische Ruine gebaut wurde. Von außen kannst du sie beim Spaziergang durch den Park bestaunen, hinein geht es nur mit Führung, also plan einen festen Termin ein.
 
 :::uhr Wann kommst du an? | 9.5 | 16 | 10.5
-10.30, 11.30, 12.30, 13.30, 14.30 | Führung durch die Burg | Sie dauert eine Stunde. Reservier deinen Platz vorher online.
+10.30, 11.30, 12.30, 13.30, 14.30 | Führung durch die Burg | Sie dauert eine Stunde, Platz vorher online reservieren. Im Sommer dienstags bis sonntags, im Winter freitags bis sonntags.
 15.30 | Letzte Führung | Nur von April bis Oktober. Im Winter beginnt die letzte um 14.30 Uhr.
 :::
 

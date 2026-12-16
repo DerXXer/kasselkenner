@@ -13,7 +13,7 @@ weiter: schloss-wilhelmshoehe, schloss-arolsen, doernberg
 Schloss Wilhelmsthal bei Calden war das Lust- und Jagdschloss der Landgrafen, und ihre Räume sind fast vollständig erhalten. Draußen wartet ein weiter Park mit Grotte und Aussichtsturm. Von unseren Ausflugszielen im Umland liegt es Kassel am nächsten und passt gut in einen Nachmittag.
 
 :::uhr Wann kommst du an? | 10 | 15.5 | 11
-10.30, 11.30, 12.30, 13.30, 14.30 | Führung durchs Schloss | Sie dauert rund eine Stunde. Davor passt ein Gang durch den Park.
+10.30, 11.30, 12.30, 13.30, 14.30 | Führung durchs Schloss | Sie dauert rund eine Stunde. Im Sommer dienstags bis sonntags, im Winter freitags bis sonntags.
 15.30 | Letzte Führung | Nur von April bis Oktober. Im Winter ist um 14.30 Uhr Schluss.
 :::
 

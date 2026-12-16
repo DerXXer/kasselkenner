@@ -109,7 +109,7 @@ Im Dezember 2026 nicht, sie wird seit dem 30. November repariert. Wann sie wiede
 
 ### Kann man mit Kinderwagen oder Rollstuhl durch den Park?
 
-Die Hauptallee ist asphaltiert, die übrigen Wege sind geschottert und haben teils Steigungen. Einen Elektro-Scooter leihst du ohne Gebühr gegen 30 Euro Kaution, wenn du dich vorher unter 0561 997979-800 anmeldest.
+Die Hauptallee ist asphaltiert, die übrigen Wege sind geschottert und haben teils Steigungen. Einen Elektro-Scooter leihst du ohne Gebühr, wenn du dich vorher unter 0561 997979-800 anmeldest.
 
 ### Lohnt sich der Tierpark im Winter?
 

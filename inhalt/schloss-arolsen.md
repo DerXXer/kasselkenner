@@ -13,8 +13,8 @@ weiter: twistesee, schloss-wilhelmsthal, ausflugsziele-nordhessen
 Das Residenzschloss Arolsen ist ein leuchtend gelber Barockbau und war die Residenz der Fürsten zu Waldeck und Pyrmont. Die Familie wohnt bis heute hier. Für Schloss, Park und Altstadt passt ein halber Tag, mit dem See nebenan ein ganzer.
 
 :::test Welche Führung passt zu euch?
-? Wer kommt mit? | Nur wir zwei=Nacht+Klassik | Kinder von 8 bis 12=Kinder | Freunde=Nacht+Grand | Ich allein=Klassik+Grand
-? Wie genau wollt ihr es wissen? | Erst einmal ansehen=Klassik | Jede Einzelheit=Grand | Wir wollen mitmachen=Kinder | Lieber Gänsehaut=Nacht
+? Wer kommt mit? | Nur wir zwei=Nacht+Klassik | Kinder von 8 bis 12=Kinder+Kinder | Freunde=Nacht+Grand | Ich allein=Klassik+Grand
+? Wie genau wollt ihr es wissen? | Erst einmal ansehen=Klassik | Jede Einzelheit=Grand | Wir wollen mitmachen=Kinder | Lieber Gänsehaut=Nacht+Nacht
 ! Klassik | =Prunk | Die klassische Führung | Ihr geht durch die Prunkräume, hört die Geschichte der Familie und seht die Waffenkammer. Das Richtige für den ersten Besuch.
 ! Kinder | =Mitmachen | Ich sehe was, was du nicht siehst | Ihr erfahrt, wie Prinzen und Prinzessinnen erzogen wurden, und macht selbst mit. Für Kinder von 8 bis 12 Jahren.
 ! Grand | =2 Stunden | Die Grand Tour | Baugeschichte und Kunst für Kenner, mit der Schlosskapelle.

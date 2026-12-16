@@ -13,11 +13,11 @@ sprung: Erleben=#was-dich-oben-erwartet | Zeiten=#wann-hat-der-herkules-geoeffne
 
 Der Herkules ist das Wahrzeichen Kassels und thront ganz oben über dem [Bergpark Wilhelmshöhe](/bergpark-wilhelmshoehe/): ein mächtiges Oktogon mit Aussichtsplattform, darauf eine Pyramide und obenauf die Herkules-Statue. Hinauf lohnt es sich vor allem für den weiten Blick über Park und Stadt und an Wasserspieltagen, weil das Wasser hier oben seinen Weg ins Tal beginnt.
 
-:::gang Steig die Kaskaden hinauf | kaskaden-morgenlicht.jpg@50% 60% | 500 | Stufen
-0 | Du stehst unten an den Kaskaden. Der Herkules sieht von hier aus wie eine Spielfigur.
-150 | Links und rechts vom Wasser führen Treppen nach oben. Ein Geländer gibt es nicht, also geh mit Ruhe.
-300 | Dreh dich um. Hinter dir liegt schon der halbe Park, und dein Atem geht schneller.
-500 | Und es sind sogar ein paar mehr. Jetzt stehst du unter dem Oktogon, und die Stadt liegt dir zu Füßen.
+:::gang Lauf die Kaskaden hinunter | kaskaden-morgenlicht.jpg@50% 60% | 500 | Stufen
+0 | Du stehst oben am Herkules. Vor dir liegen Kaskaden, Schloss und Stadt in einer Linie.
+150 | Links und rechts vom Wasser führen Treppen nach unten. Ein Geländer gibt es nicht, also geh mit Ruhe.
+300 | Dreh dich um. Der Herkules ist schon ein gutes Stück kleiner geworden.
+500 | Und es sind sogar ein paar mehr. Unten schaust du zurück und siehst, was du gerade geschafft hast.
 :::
 
 :::momente Was dich oben erwartet
@@ -69,12 +69,10 @@ Die [Wasserspiele](/wasserspiele-kassel/) starten am Herkules: In der Saison zwi
 
 Im Winter ist das Oktogon geschlossen, das Besucherzentrum aber ganzjährig offen.
 
-| | Oktogon und Aussichtsplattform | Besucherzentrum Herkules |
-|---|---|---|
-| Zeitraum | 1. April bis 31. Oktober | ganzjährig |
-| Tage | Dienstag bis Sonntag und feiertags | Dienstag bis Sonntag und feiertags |
-| Uhrzeit | 10 bis 17 Uhr | 10 bis 17 Uhr |
-| Ausnahmen | im Winter geschlossen | 24., 25. und 31.12. geschlossen, 1.1. von 12 bis 17 Uhr |
+| Ort | Zeitraum | Tage | Uhrzeit | Ausnahmen |
+|---|---|---|---|---|
+| Oktogon und Aussichtsplattform | April bis Oktober | Di bis So, Feiertage | 10 bis 17 Uhr | im Winter geschlossen |
+| Besucherzentrum Herkules | ganzjährig | Di bis So, Feiertage | 10 bis 17 Uhr | 24., 25. und 31.12. geschlossen, 1.1. von 12 bis 17 Uhr |
 
 Am Herkules wird immer wieder gebaut. Ein kurzer Blick auf die Seite von Hessen Kassel Heritage vor dem Besuch erspart dir eine gesperrte Plattform.
 
@@ -156,6 +154,6 @@ Mit dem Bus 22 vom Herkules zur Endhaltestelle Druseltal. An Sonn- und Feiertage
 - [hessenschau.de, Wasserspiele in Kassel](https://www.hessenschau.de/freizeit/wasserspiele-in-kassel-gestartet-tipps-fuer-die-historische-wasser-show-v2,wasserspiele-bergpark-kassel-102.html), abgerufen 01.12.2026
 - [Wikipedia, Herkules (Kassel)](https://de.wikipedia.org/wiki/Herkules_(Kassel)), abgerufen 01.12.2026
 - [Wikipedia, Bergpark Wilhelmshöhe](https://de.wikipedia.org/wiki/Bergpark_Wilhelmsh%C3%B6he), abgerufen 01.12.2026
-- [Herkules Terrassen, Öffnungszeiten](https://www.herkules-terrassen.de/oeffnungszeiten/), abgerufen 01.12.2026
+- [Herkules Terrassen](https://www.herkules-terrassen.de/), abgerufen 01.12.2026
 - [Herkules Panorama](https://herkules-panorama.de/), abgerufen 01.12.2026
 - [Stadt Kassel, Wasserspiele 2027](https://www.kassel.de/beleuchtete-wasserspiele/index.php), abgerufen 01.12.2026

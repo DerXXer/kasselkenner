@@ -14,7 +14,7 @@ Kassel hat zwei Herzen: im Westen den [Bergpark Wilhelmshöhe](/bergpark-wilhelm
 
 :::test Welches Kassel passt zu dir?
 ? Womit startest du in den Tag? | Mit frischer Luft=Berg+Aue | Mit Geschichten=Burg+Grimm | Mit Kunst=Kunst+Aue
-? Wie viel willst du laufen? | Den ganzen Hang=Berg | Eine kleine Runde=Aue+Burg | Am liebsten kaum=Grimm+Kunst
+? Wie viel willst du laufen? | Den ganzen Hang=Berg | Eine kleine Runde=Aue+Burg | Am liebsten kaum=Grimm+Kunst+Aue
 ? Was soll auf dein Foto? | Wasser und Weite=Berg+Aue | Türme und Zinnen=Burg | Etwas Verrücktes=Kunst+Grimm
 ! Berg | kaskaden-morgenlicht.jpg@50% 60% | Der Bergpark | Fahr hinauf zum Herkules und lauf bergab bis zum Schloss. Der Park kostet keinen Eintritt. | [Zum Bergpark](/bergpark-wilhelmshoehe/)
 ! Burg | loewenburg-burghof.jpg@60% 50% | Die Löwenburg | Eine Ritterburg mitten im Wald. Hinein kommst du mit Führung zur halben Stunde. | [Zur Löwenburg](/loewenburg-kassel/)

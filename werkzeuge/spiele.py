@@ -213,7 +213,7 @@ def tarif(kopf, block):
             if w not in gruppen[i]:
                 gruppen[i].append(w)
     schalter = "".join(_knoepfe(g, 0, "", "t-schalter") for g in gruppen if len(g) > 1)
-    tab = "".join(f'<tr data-k="{_a("+".join(x.strip() for x in z[0].split("+")))}"><td>{_t(z[0].replace(" + ", ", "))}</td>{"".join(f"<td>{_t(p)}</td>" for p in z[1:])}</tr>' for z in block[1:])
+    tab = "".join(f'<tr data-k="{_a("+".join(x.strip() for x in z[0].split("+")))}"><td>{_t(z[0].replace(" + ", ", "))}</td>{"".join(f'<td data-k="{_a(s)}">{_t(p)}</td>' for s, p in zip(stufen, z[1:]))}</tr>' for z in block[1:])
     return _huelle("tarif", kopf[0], f'<div class="t-werk" hidden><div class="t-hand">{_knoepfe(stufen, min(1, len(stufen) - 1), kopf[0], "t-stufen")}{schalter}</div><div class="t-preis" aria-live="polite"><b></b><span></span></div></div>'
                    f'<div class="tabelle breit s-ohne"><table><thead><tr><th></th>{"".join(f"<th>{_t(s)}</th>" for s in stufen)}</tr></thead><tbody>{tab}</tbody></table></div>', hinweis=kopf[1] if len(kopf) > 1 else "")
 

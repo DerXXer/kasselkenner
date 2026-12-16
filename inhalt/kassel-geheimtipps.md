@@ -25,7 +25,7 @@ Wo vergisst du, dass du in der Stadt bist? | doenche.jpg | In der Dönche | Ein 
 
 | Ort | Was dich erwartet | Wann | Eintritt |
 |---|---|---|---|
-| Künstler-Nekropole | Grabmäler von Künstlern im Wald | ganzjährig zugänglich | Waldgelände |
+| Künstler-Nekropole | Grabmäler von Künstlern im Wald | das ganze Jahr | frei zugänglich |
 | Museum für Sepulkralkultur | Bestattungs- und Trauerkultur | Di bis So, Mi bis 20 Uhr | 8 Euro |
 | Weinbergbunker | Führung durch Stollen und Luftschutzbunker | jeden 1. Montag im Monat | ab 5 Euro |
 | Turm des Landesmuseums | Aussicht über Kassel | Di bis So, jede volle und halbe Stunde | 8 Euro (Museum) |
