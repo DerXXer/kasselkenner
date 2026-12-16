@@ -5,7 +5,7 @@ slug: kassel-geheimtipps
 kurz: Abseits der Wege
 bild: kuenstlernekropole.jpg
 stand: 2026-12-01
-blick: Nekropole=immer offen ~ das ganze Jahr | Laserscape=samstags ~ Eintritt frei | Sepulkralmuseum=8 Euro ~ mittwochs bis 20 Uhr | Bunkerführung=ab 5 Euro ~ mit Anmeldung | Gewächshaus=ab 1. November ~ bis 31. März
+blick: Nekropole=immer offen ~ das ganze Jahr | Laserscape=samstags ~ Eintritt frei | Sepulkralmuseum=8 Euro ~ mittwochs bis 20 Uhr | Bunkerführung=ab 5 Euro ~ mit Anmeldung
 weiter: kassel-sehenswuerdigkeiten, kassel-wochenende, bergpark-wilhelmshoehe
 ---
 # Kassel Geheimtipps: weniger bekannte Orte, die sich lohnen

@@ -5,7 +5,7 @@ slug: orangerie-karlsaue
 kurz: Orangerie
 bild: orangerie-karlsaue.jpg
 stand: 2026-12-01
-blick: Park=frei ~ das ganze Jahr offen | Planetarium=Do bis So ~ 10 bis 17 Uhr | Vorstellung=8 Euro ~ ermäßigt 5 Euro | Marmorbad=frei ~ im Winter zu | Adresse=An der Karlsaue 20a
+blick: Park=frei ~ das ganze Jahr offen | Planetarium=Do bis So ~ 10 bis 17 Uhr | Vorstellung=8 Euro ~ ermäßigt 5 Euro | Marmorbad=frei ~ im Winter zu
 weiter: zissel-kassel, documenta-2027, bergpark-wilhelmshoehe
 ---
 # Orangerie Kassel und Karlsaue: was dich erwartet

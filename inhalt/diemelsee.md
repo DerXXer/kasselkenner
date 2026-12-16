@@ -5,7 +5,7 @@ slug: diemelsee
 kurz: Diemelsee
 bild: diemelsee-luftbild.jpg
 stand: 2026-12-16
-blick: Baden=Eintritt frei ~ an drei Strandbädern | Rundweg=12,7 Kilometer ~ etwa 3 Stunden | Parken=2,50 Euro ~ bis 4 Stunden, nur bargeldlos | Hunde=zwei Strände ~ nur für Hunde | Ab Kassel=rund 70 Kilometer
+blick: Baden=Eintritt frei ~ an drei Strandbädern | Rundweg=12,7 Kilometer ~ etwa 3 Stunden | Parken=2,50 Euro ~ bis 4 Stunden, nur bargeldlos | Ab Kassel=rund 70 Kilometer
 weiter: twistesee, skywalk-willingen, edersee-atlantis
 ---
 # Diemelsee: Baden, wandern und Boot fahren zwischen den Bergen

@@ -5,7 +5,7 @@ slug: beleuchtete-wasserspiele
 kurz: Beleuchtete Wasserspiele
 bild: wasserspiele-beleuchtet.jpg
 stand: 2026-12-01
-blick: Termin 2027=14. und 15. Mai | Beginn 2026=21 Uhr ~ im Juni, im September 20 Uhr | Finale=Große Fontäne | Anreise=Tram 4 ~ dann Bus 22 oder 23 | Mitnehmen=Taschenlampe
+blick: Termin 2027=14. und 15. Mai | Beginn 2026=21 Uhr ~ im Juni, im September 20 Uhr | Anreise=Tram 4 ~ dann Bus 22 oder 23 | Mitnehmen=Taschenlampe
 weiter: wasserspiele-kassel, parken-bergpark-wilhelmshoehe, bergpark-wilhelmshoehe
 ---
 # Beleuchtete Wasserspiele Kassel: der Herkules bei Nacht

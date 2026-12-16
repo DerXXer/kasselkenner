@@ -389,6 +389,8 @@ def guide_seite(meta, h1_text, lede, rest, alle, tiefe, stand):
     held = f"""<section class="g-titel{ton(slug)}{'' if bild else ' ohne-bild'}{' doppel' if doppel else ''}">{guide_foto(bild + lage, tiefe, '(max-width:899px) 150vw, 100vw', ' fetchpriority="high"') if bild else ''}{doppel}
 <div class="g-text"><div class="krumen"><a href="{tiefe}">Start</a> / {html.escape(meta.get("kurz", ""))}</div>{h1}{f'<div class="marken">{marken}</div>' if marken else ""}</div>
 </section>"""
+    if len(blick) % 2:
+        print(f"HINWEIS {slug}: „blick“ hat {len(blick)} Angaben, 4 oder 6 gehen ohne Loch auf")
     fakten = (f'<section class="g-fakten{ton(slug)} n{len(blick)}" id="blick" aria-label="Auf einen Blick"><dl>' +
               "".join(f"<div><dt>{html.escape(k)}</dt>{blick_wert(v)}</div>" for k, v in blick) + "</dl></section>") if blick else ""
     autor = (f'<div class="autor"><img class="kreis" src="{tiefe}aaron-160.webp" alt="" width="36" height="36"><div><a href="{tiefe}ueber-uns/"><strong>Aaron Schiele</strong></a>, '

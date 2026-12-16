@@ -5,7 +5,7 @@ slug: documenta-uebernachten
 kurz: Unterkunft documenta
 bild: karlsaue-abend.jpg
 stand: 2026-12-15
-blick: documenta=100 Tage ~ jeden Tag 10 bis 20 Uhr | ICE-Halt=Wilhelmshöhe ~ Bahnhof Kassel-Wilhelmshöhe | Zum Friedrichsplatz=11 Minuten ~ mit Tram 1 oder 3
+blick: Zeitraum=12. Juni bis 19. September | Geöffnet=10 bis 20 Uhr ~ jeden Tag | ICE-Halt=Wilhelmshöhe ~ Bahnhof Kassel-Wilhelmshöhe | Zum Friedrichsplatz=11 Minuten ~ mit Tram 1 oder 3
 weiter: documenta-2027, uebernachten-kassel, bergpark-wilhelmshoehe
 ---
 # Unterkunft zur documenta 2027: in welchem Stadtteil wohnen?

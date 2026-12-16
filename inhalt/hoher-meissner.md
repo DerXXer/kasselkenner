@@ -5,7 +5,7 @@ slug: hoher-meissner
 kurz: Hoher Meißner
 bild: hoher-meissner-frau-holle-teich.jpg
 stand: 2026-12-16
-blick: Höhe=rund 751 Meter | Große Runde=13,7 Kilometer ~ gut 4 Stunden, Weg P1 | Barfußpfad=2 Euro ~ ab Frühjahr 2027 | Bus=Linie 290 ~ bis Schwalbenthal | Ab Kassel=rund 40 Kilometer
+blick: Höhe=rund 751 Meter | Große Runde=13,7 Kilometer ~ gut 4 Stunden, Weg P1 | Bus=Linie 290 ~ bis Schwalbenthal | Ab Kassel=rund 40 Kilometer
 weiter: doernberg, habichtswald-wandern, ausflugsziele-nordhessen
 ---
 # Hoher Meißner: wandern auf dem Berg der Frau Holle

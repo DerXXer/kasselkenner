@@ -5,7 +5,7 @@ slug: kassel-bei-regen
 kurz: Bei Regen
 bild: marmorbad-kassel.jpg
 stand: 2026-12-01
-blick: Museen=Di bis So ~ an Feiertagen meist auch montags | Therme=täglich 9 bis 22 Uhr ~ nur am 24. Dezember zu | Thermalbad=ab 18 Euro ~ für 2 Stunden | Grimmwelt=10 Euro ~ unter 6 frei | Planetarium=Do bis So ~ 10 bis 17 Uhr
+blick: Museen=Di bis So ~ an Feiertagen meist auch montags | Therme=täglich 9 bis 22 Uhr ~ nur am 24. Dezember zu | Grimmwelt=10 Euro ~ unter 6 frei | Planetarium=Do bis So ~ 10 bis 17 Uhr
 weiter: grimmwelt-kassel, kassel-mit-kindern, schloss-wilhelmshoehe
 ---
 # Kassel bei Regen: was du drinnen machen kannst

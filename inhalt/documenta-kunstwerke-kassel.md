@@ -6,7 +6,7 @@ kurz: documenta-Kunstwerke
 bild: himmelsstuermer.jpg
 bildlage: 95%
 stand: 2026-12-16
-blick: Kunstwerke=22 ~ mitten in der Stadt | Kurz=600 Meter ~ fünf Werke | Karlsaue=5,6 Kilometer ~ sieben Werke | Stadtraum=5,8 Kilometer ~ sieben Werke | Laserscape=samstags ~ nach Einbruch der Dunkelheit
+blick: Kunstwerke=22 ~ mitten in der Stadt | Kurz=600 Meter ~ fünf Werke | Karlsaue=5,6 Kilometer ~ sieben Werke | Stadtraum=5,8 Kilometer ~ sieben Werke
 weiter: documenta-2027, orangerie-karlsaue, kassel-sehenswuerdigkeiten
 ---
 # documenta-Kunstwerke in Kassel: wo sie stehen und wie du sie findest

@@ -5,7 +5,7 @@ slug: kassel-im-fruehling
 kurz: Frühling
 bild: siebenbergen-allium.jpg
 stand: 2026-12-01
-blick: Ostern 2027=28. März | Wasserspiele=ab 1. Mai | Herkules=ab 1. April | Siebenbergen=ab 1. April ~ auch das Marmorbad | Mit Licht=14. und 15. Mai ~ Beleuchtete Wasserspiele
+blick: Ostern 2027=28. März | Wasserspiele=ab 1. Mai | Herkules=ab 1. April | Mit Licht=14. und 15. Mai ~ Beleuchtete Wasserspiele
 weiter: wasserspiele-kassel, habichtswald-wandern, bergpark-wilhelmshoehe
 ---
 # Kassel im Frühling: was an Ostern und im Mai 2027 offen ist

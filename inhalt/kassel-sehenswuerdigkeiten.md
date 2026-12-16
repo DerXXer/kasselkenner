@@ -5,7 +5,7 @@ slug: kassel-sehenswuerdigkeiten
 kurz: Sehenswürdigkeiten
 bild: loewenburg-abendsonne.jpg
 stand: 2026-12-01
-blick: Wasserspiele=14.30 Uhr ~ mittwochs, sonntags und an Feiertagen | Bergpark=Eintritt frei | Museen=8 Euro ~ in den meisten Häusern | Montags=fast alles zu ~ bei den Museen | Herkules=Tram 4 ~ dann Bus 22
+blick: Wasserspiele=14.30 Uhr ~ mittwochs, sonntags und an Feiertagen | Bergpark=Eintritt frei | Museen=8 Euro ~ in den meisten Häusern | Montags=fast alles zu ~ bei den Museen
 weiter: bergpark-wilhelmshoehe, kassel-wochenende, kassel-geheimtipps
 ---
 # Kassel Sehenswürdigkeiten und Ausflugsziele im Überblick

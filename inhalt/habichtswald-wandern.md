@@ -5,7 +5,7 @@ slug: habichtswald-wandern
 kurz: Wandern
 bild: wegweiser-habichtswaldsteig.jpg
 stand: 2026-12-01
-blick: Kürzeste=2,05 Kilometer | Längste=gut 18 Kilometer | Fernweg=85 Kilometer ~ Habichtswaldsteig | Wegzeichen=Habicht ~ auf Purpur | Anreise=Tram 4 ~ dann Bus 22
+blick: Kürzeste=2,05 Kilometer | Längste=gut 18 Kilometer | Fernweg=85 Kilometer ~ Habichtswaldsteig | Anreise=Tram 4 ~ dann Bus 22
 weiter: herkules-kassel, loewenburg-kassel, bergpark-wilhelmshoehe
 ---
 # Wandern im Habichtswald ab dem Bergpark Wilhelmshöhe: vier Touren

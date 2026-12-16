@@ -5,7 +5,7 @@ slug: aussichtspunkte-kassel
 kurz: Aussichtspunkte
 bild: blick-bergpark-stadtteile.jpg
 stand: 2026-11-17
-blick: Herkules=ab 1. April ~ Plattform offen bis 31. Oktober | Grimmwelt-Dach=kostenlos ~ das ganze Jahr | Löwenburg-Turm=2 Euro ~ zusätzlich zum Eintritt | Landesmuseum=jede halbe Stunde ~ geht es auf den Turm | Hohes Gras=31 Meter ~ hoher Aussichtsturm
+blick: Herkules=ab 1. April ~ Plattform offen bis 31. Oktober | Grimmwelt-Dach=kostenlos ~ das ganze Jahr | Löwenburg-Turm=2 Euro ~ zusätzlich zum Eintritt | Hohes Gras=31 Meter ~ hoher Aussichtsturm
 weiter: herkules-kassel, loewenburg-kassel, grimmwelt-kassel
 ---
 # Aussichtspunkte in Kassel: wo du am weitesten schaust

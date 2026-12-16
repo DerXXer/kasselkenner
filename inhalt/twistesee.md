@@ -5,7 +5,7 @@ slug: twistesee
 kurz: Twistesee
 bild: twistesee-cafe.jpg
 stand: 2026-12-16
-blick: Strandbad=Eintritt frei | Rundweg=rund 7 Kilometer ~ autofrei | Wasserski=35 Euro ~ Anfängerkurs | Badezeit=ab Mai ~ bis September | Ab Kassel=rund 44 Kilometer
+blick: Strandbad=Eintritt frei | Rundweg=rund 7 Kilometer ~ autofrei | Badezeit=ab Mai ~ bis September | Ab Kassel=rund 44 Kilometer
 weiter: schloss-arolsen, diemelsee, kassel-mit-kindern
 ---
 # Twistesee: Sandstrand und Rundweg bei Bad Arolsen

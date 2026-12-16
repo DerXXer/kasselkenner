@@ -5,7 +5,7 @@ slug: steinhoefer-wasserfall
 kurz: Steinhöfer Wasserfall
 bild: steinhoefer-wasserfall.jpg
 stand: 2026-12-01
-blick: Wasser fließt=gegen 15.05 Uhr ~ an Wasserspieltagen | Saison=ab 1. Mai ~ bis 3. Oktober, Mi, So und Feiertage | Eintritt=frei | Vom Herkules=rund 16 Minuten ~ bergab | Angelegt=1793
+blick: Wasser fließt=gegen 15.05 Uhr ~ an Wasserspieltagen | Saison=ab 1. Mai ~ bis 3. Oktober, Mi, So und Feiertage | Eintritt=frei | Vom Herkules=rund 16 Minuten ~ bergab
 weiter: wasserspiele-kassel, bergpark-wilhelmshoehe, herkules-kassel
 ---
 # Steinhöfer Wasserfall im Bergpark: wann er läuft und wo du ihn siehst

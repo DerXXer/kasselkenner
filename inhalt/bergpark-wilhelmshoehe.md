@@ -5,7 +5,7 @@ slug: bergpark-wilhelmshoehe
 kurz: Bergpark
 bild: teufelsbruecke.jpg
 stand: 2026-12-01
-blick: Eintritt=frei ~ das ganze Jahr offen | Rundweg=rund 2,3 Kilometer ~ bergab | Welterbe=seit 2013 | Anreise=Tram 4 ~ dann Bus 22 | Parken=oben oder unten ~ am Herkules und am Schloss
+blick: Eintritt=frei ~ das ganze Jahr offen | Rundweg=rund 2,3 Kilometer ~ bergab | Anreise=Tram 4 ~ dann Bus 22 | Parken=oben oder unten ~ am Herkules und am Schloss
 weiter: wasserspiele-kassel, herkules-kassel, kassel-im-winter
 sprung: Erleben=#was-gibt-es-im-bergpark | Rundweg=#wie-laeuft-man-den-bergpark-an-einem-tag-ab | Preise=#was-kosten-die-tickets-im-bergpark | Anreise=#wie-komme-ich-zum-bergpark-wilhelmshoehe | Fragen=#haeufige-fragen
 ---

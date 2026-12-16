@@ -5,7 +5,7 @@ slug: parken-bahnhof-wilhelmshoehe
 kurz: Parken am Bahnhof
 bild: bahnhof-wilhelmshoehe-haltestelle.jpg
 stand: 2026-12-01
-blick: Am günstigsten=5 Euro ~ 24 Stunden am Graf-Bernadotte-Platz | Parkdeck der Bahn=24 Euro ~ am Tag, 2,20 Euro je Stunde | Atrium=20 Euro ~ für 24 Stunden, 1 Euro je Stunde | Kurz halten=60 Minuten ~ höchstens, Willy-Brandt-Platz | Kostenlos=keiner ~ der acht Plätze
+blick: Am günstigsten=5 Euro ~ 24 Stunden am Graf-Bernadotte-Platz | Parkdeck der Bahn=24 Euro ~ am Tag, 2,20 Euro je Stunde | Atrium=20 Euro ~ für 24 Stunden, 1 Euro je Stunde | Kurz halten=60 Minuten ~ höchstens, Willy-Brandt-Platz
 weiter: mit-bus-und-bahn-zum-bergpark, parken-bergpark-wilhelmshoehe, uebernachten-kassel
 ---
 # Parken am Bahnhof Kassel-Wilhelmshöhe: Preise, Plätze und der günstigste Weg

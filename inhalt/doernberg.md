@@ -5,7 +5,7 @@ slug: doernberg
 kurz: Dörnberg
 bild: doernberg-helfensteine.jpg
 stand: 2026-12-16
-blick: Eintritt=frei | Alpenpfad=5 Kilometer ~ etwa 1,5 Stunden | Große Runde=6,2 Kilometer ~ etwa 2 Stunden | Beste Zeit=im Abendlicht ~ von Frühling bis Herbst | Ab Kassel=rund 21 Kilometer
+blick: Eintritt=frei | Alpenpfad=5 Kilometer ~ etwa 1,5 Stunden | Große Runde=6,2 Kilometer ~ etwa 2 Stunden | Ab Kassel=rund 21 Kilometer
 weiter: habichtswald-wandern, aussichtspunkte-kassel, schloss-wilhelmsthal
 ---
 # Dörnberg: zu den Helfensteinen und über die Wacholderheide

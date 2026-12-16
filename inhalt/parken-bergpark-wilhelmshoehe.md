@@ -5,7 +5,7 @@ slug: parken-bergpark-wilhelmshoehe
 kurz: Parken
 bild: parkplatz-herkules.jpg
 stand: 2026-12-01
-blick: Tagesticket=5 Euro ~ die ersten 30 Minuten sind frei | Wasserspieltage=8,50 Euro ~ von 9.30 bis 15 Uhr | Plätze=280 oben ~ am Schloss 390 | Shuttle=2 Euro ~ je Fahrt | Ohne Auto=Tram 1 und 4 ~ dazu Bus 22 und 23
+blick: Tagesticket=5 Euro ~ die ersten 30 Minuten sind frei | Wasserspieltage=8,50 Euro ~ von 9.30 bis 15 Uhr | Plätze=280 oben ~ am Schloss 390 | Ohne Auto=Tram 1 und 4 ~ dazu Bus 22 und 23
 weiter: wasserspiele-kassel, herkules-kassel, bergpark-wilhelmshoehe
 ---
 # Wilhelmshöhe Parkplatz: Parken am Bergpark und am Herkules

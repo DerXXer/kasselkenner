@@ -5,7 +5,7 @@ slug: kliniken-angehoerige
 kurz: Kliniken
 bild: kliniken-wigandstrasse.jpg
 stand: 2026-11-05
-blick: Kliniken=fünf ~ am Bergpark | Tram=Linie 1 und 4 | Vom Bahnhof=18 bis 23 Minuten ~ zu Fuß | Zum Schloss=12 bis 20 Minuten ~ zu Fuß | Parken=Tiefgarage ~ und Klinikparkplätze
+blick: Tram=Linie 1 und 4 | Vom Bahnhof=18 bis 23 Minuten ~ zu Fuß | Zum Schloss=12 bis 20 Minuten ~ zu Fuß | Parken=Tiefgarage ~ und Klinikparkplätze
 weiter: bergpark-wilhelmshoehe, parken-bergpark-wilhelmshoehe, uebernachten-kassel
 ---
 # Kliniken in Bad Wilhelmshöhe: Was Angehörige für den Besuch wissen müssen

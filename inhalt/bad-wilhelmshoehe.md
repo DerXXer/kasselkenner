@@ -5,7 +5,7 @@ slug: bad-wilhelmshoehe
 kurz: Bad Wilhelmshöhe
 bild: kurviertel-villa-kurhausstrasse.jpg
 stand: 2026-12-01
-blick: Bergpark=Welterbe ~ rund 560 Hektar, gleich nebenan | Bahnhof=ICE-Halt ~ Kassel-Wilhelmshöhe | Therme=täglich 9 bis 22 Uhr ~ Kurhessen-Therme | Tram=Linie 1 und 4 | Lage=im Westen ~ von Kassel, am Habichtswald
+blick: Bergpark=Welterbe ~ rund 560 Hektar, gleich nebenan | Bahnhof=ICE-Halt ~ Kassel-Wilhelmshöhe | Therme=täglich 9 bis 22 Uhr ~ Kurhessen-Therme | Tram=Linie 1 und 4
 weiter: bergpark-wilhelmshoehe, kliniken-angehoerige, uebernachten-kassel
 ---
 # Bad Wilhelmshöhe: der Kasseler Stadtteil am Bergpark

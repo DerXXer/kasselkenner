@@ -5,7 +5,7 @@ slug: winterzauber-kassel
 kurz: Winterzauber
 bild: orangerie-winter-laser.jpg
 stand: 2026-12-01
-blick: Termin 2027=4. bis 7. November ~ und 11. bis 13. November | Ort=Orangerie ~ in der Karlsaue | Eintritt=12 Euro ~ Vorverkauf 10 Euro | Kinder=frei ~ bis 17 Jahre | Bis dahin=bis 30.12. ~ Weihnachtsmarkt in der Stadt
+blick: Termin 2027=4. bis 7. November ~ und 11. bis 13. November | Ort=Orangerie ~ in der Karlsaue | Eintritt=12 Euro ~ Vorverkauf 10 Euro | Kinder=frei ~ bis 17 Jahre
 weiter: weihnachtsmarkt-kassel, kassel-im-winter, orangerie-karlsaue
 sprung: Dein Abend=#dein-abend-im-winterzauber | Termin=#wann-ist-der-winterzauber-2027 | Eintritt=#was-kostet-der-eintritt | Parken=#wo-parkt-man-beim-winterzauber | Fragen=#haeufige-fragen
 ---

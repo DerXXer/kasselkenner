@@ -5,7 +5,7 @@ slug: mit-bus-und-bahn-zum-bergpark
 kurz: Bus und Bahn
 bild: tram-wilhelmshoehe-park.jpg
 stand: 2026-12-01
-blick: Zum Herkules=Tram 4 und Bus 22 ~ rund 10 und 7 Minuten, dazu der Umstieg | Zum Schloss=Tram 1 ~ 6 Minuten, dann 10 zu Fuß | Schlossshuttle=Linie 24 ~ täglich 10 bis 18 Uhr, Stand 2026 | Einzelfahrt=3,40 Euro ~ in der Stadt Kassel | KasselCard=10 Euro ~ 24 Stunden für 1 bis 2 Personen
+blick: Zum Herkules=Tram 4 und Bus 22 ~ rund 10 und 7 Minuten, dazu der Umstieg | Zum Schloss=Tram 1 ~ 6 Minuten, dann 10 zu Fuß | Schlossshuttle=Linie 24 ~ täglich 10 bis 18 Uhr, Stand 2026 | Einzelfahrt=3,40 Euro ~ in der Stadt Kassel
 weiter: parken-bergpark-wilhelmshoehe, wasserspiele-kassel, herkules-kassel
 ---
 # Vom Bahnhof Wilhelmshöhe zum Herkules: mit Bus und Bahn zum Bergpark

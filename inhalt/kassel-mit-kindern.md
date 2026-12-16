@@ -5,7 +5,7 @@ slug: kassel-mit-kindern
 kurz: Mit Kindern
 bild: kaskaden-besucher.jpg
 stand: 2026-12-01
-blick: Bergpark=frei ~ das ganze Jahr | Löwenburg=frei ~ unter 18 Jahren | Grimmwelt=frei ~ unter 6 Jahren | Planetarium=2 Euro ~ unter 18 Jahren | Wasserspiele=ab 1. Mai ~ bis 3. Oktober
+blick: Bergpark=frei ~ das ganze Jahr | Löwenburg=frei ~ unter 18 Jahren | Grimmwelt=frei ~ unter 6 Jahren | Planetarium=2 Euro ~ unter 18 Jahren
 weiter: grimmwelt-kassel, kassel-bei-regen, bergpark-wilhelmshoehe
 ---
 # Kassel mit Kindern: was sich lohnt und was es kostet

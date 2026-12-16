@@ -6,7 +6,7 @@ kurz: Mit Hund
 bild: hund-leine-park.jpg
 bildlage: 45% 45%
 stand: 2026-12-01
-blick: Bus und Tram=kostenlos ~ fährt dein Hund im NVV mit | Bergpark und Karlsaue=erlaubt ~ an der kurzen Leine | Leinenpflicht=49 Flächen ~ auch Fußgängerzone und Friedrichsplatz | Ohne Leine=Wolfsanger ~ Auslauffläche an der Fuldatalstraße | Nie erlaubt=Spielplätze
+blick: Bus und Tram=kostenlos ~ fährt dein Hund im NVV mit | Bergpark und Karlsaue=erlaubt ~ an der kurzen Leine | Leinenpflicht=49 Flächen ~ auch Fußgängerzone und Friedrichsplatz | Ohne Leine=Wolfsanger ~ Auslauffläche an der Fuldatalstraße
 weiter: bergpark-wilhelmshoehe, orangerie-karlsaue, habichtswald-wandern
 ---
 # Kassel mit Hund: wo er mitdarf und wo die Leine dran muss

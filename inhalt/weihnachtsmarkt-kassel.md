@@ -7,7 +7,7 @@ bild: maerchen-karussell-detail.jpg
 bildlage: 47% 50%
 sprung: Erleben=#acht-gruende-fuer-einen-abend-auf-dem-markt | Plätze=#wo-ist-der-weihnachtsmarkt-in-kassel | Anreise=#wie-komme-ich-mit-tram-und-bus-zum-weihnachtsmarkt | Parken=#wo-parke-ich-am-weihnachtsmarkt | Fragen=#haeufige-fragen
 stand: 2026-12-15
-blick: Termin 2026=bis 30. Dezember ~ seit 23. November | Geöffnet=11 bis 20 Uhr ~ jeden Tag | Essen und Trinken=bis 22 Uhr | Geschlossen=24. bis 26. Dezember | Ort=Königsplatz ~ und Friedrichsplatz
+blick: Termin 2026=bis 30. Dezember ~ 24. bis 26. Dezember zu | Geöffnet=11 bis 20 Uhr ~ jeden Tag | Essen und Trinken=bis 22 Uhr | Ort=Königsplatz ~ und Friedrichsplatz
 weiter: winterzauber-kassel, kassel-im-winter, kassel-sehenswuerdigkeiten
 ---
 # Weihnachtsmarkt Kassel 2026: wann, wo und wie du hinkommst

@@ -5,7 +5,7 @@ slug: schloss-arolsen
 kurz: Schloss Arolsen
 bild: schloss-arolsen-ehrenhof.jpg
 stand: 2026-12-16
-blick: Besichtigung=nur mit Führung | Ab April=täglich 10 bis 17 Uhr ~ bis Anfang November | Winter=Mi bis Sa ~ 14 bis 17 Uhr, sonntags ab 11 Uhr | Für Kinder=eigene Führung ~ von 8 bis 12 Jahren | Ab Kassel=rund 46 Kilometer
+blick: Besichtigung=nur mit Führung | Ab April=täglich 10 bis 17 Uhr ~ bis Anfang November | Winter=Mi bis Sa ~ 14 bis 17 Uhr, sonntags ab 11 Uhr | Ab Kassel=rund 46 Kilometer
 weiter: twistesee, schloss-wilhelmsthal, ausflugsziele-nordhessen
 ---
 # Schloss Arolsen: Barock nach dem Vorbild von Versailles
