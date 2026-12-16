@@ -534,3 +534,15 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
 }
 @media (max-width:600px){.heute .wann{font-size:14px}.demnaechst b{font-size:18px}}
 @media (max-height:700px) and (min-width:1024px){.start-kopf>.breite{padding-block:28px}.heute{padding:14px 20px 4px}.heute li a{min-height:36px;padding:2px 0}.heute.lebt:not(.alles) li:not([hidden]):nth-child(n+7){display:none}}
+
+/* Ratgeber: „Jetzt offen“ in der Karte, Fakten am Handy zuerst, kompakte Tabellenkarten (Entwurf 16.12.2026) */
+.jetzt{margin:6px 0 2px;font:800 20px/1.25 Archivo,sans-serif;color:var(--wein)}.jetzt[hidden]{display:none}
+.jetzt.r0{color:#1E6B3A}
+@media (max-width:760px){
+  .anpinnen .blick{order:1;transform:none}.anpinnen .zettel{order:2}
+  .blick dl{gap:5px 14px}
+  .tabelle.breit td:not(:first-child){display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;align-items:baseline;padding:5px 0;border-bottom:0}
+  .tabelle.breit td:not(:first-child):before{font:500 14px/1.45 "Instrument Sans",sans-serif;text-transform:none;letter-spacing:0;margin:0;overflow-wrap:anywhere;hyphens:auto}
+  .tabelle.breit td[data-k=""]{display:block}
+  .tabelle.breit tr{border:0;border-top:1px solid var(--linie);padding:8px 0 10px;margin:0}
+}

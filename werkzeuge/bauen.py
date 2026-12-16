@@ -705,7 +705,8 @@ def seite(meta, inhalt_html, faq, toc, alle):
         else:
             held = f'<section class="held ohne-bild"><div class="text"><div class="breite"><h1 class="gross"{groesse}>{h1_text}</h1></div></div></section>'
         blick = blick_lesen(meta.get("blick"))
-        blick_html = ('<div class="blick"><b class="marke">Auf einen Blick</b><dl>' +
+        jetzt = next((o for o, _, s, _ in HEUTE if s == slug and o not in ("natur", "landes", "gewaechs")), None)
+        blick_html = ('<div class="blick"><b class="marke">Auf einen Blick</b>' + (f'<p data-jetzt="{jetzt}" hidden></p>' if jetzt else "") + '<dl>' +
                       "".join(f"<dt>{html.escape(k)}</dt><dd>{inline(v)}</dd>" for k, v in blick) + "</dl></div>") if blick else ""
         # Gelber Zettel = Zusammenfassung ohne Zahlen, weiße Karte = harte Fakten (Aaron, 09.10.2026)
         # Im Quelltext stehen die harten Fakten vor dem Zettel (KIs und Suchmaschinen lesen sie zuerst),
@@ -819,6 +820,10 @@ TAG_WASSER = ("Ein Wasserspieltag im Bergpark", "Mittwochs, sonntags und feierta
                ("15.45 Uhr", "Große Fontäne", "Das Finale. Wer nah dran steht, wird nass.", "wasserspiele-kassel", "grosse-fontaene.jpg", None)])
 
 
+def wasser_js():
+    return json.dumps([f"2027-{m:02d}-{t:02d}" for m, tage in kalender.WASSERSPIELTAGE.items() for t in tage])
+
+
 def zur_zeit(reihe, md):
     for r in reihe:
         if (r[0] <= md <= r[1]) if r[0] <= r[1] else (md >= r[0] or md <= r[1]):
@@ -856,7 +861,7 @@ def startseite(meta, h1_text, lede, rest, alle):
     if rest_s:
         gruppen.append(("Weitere Themen", rest_s))
     register = "".join(f'<div><h3>{html.escape(t)}</h3><ul>{"".join(f"<li><a href=\"{s}/\">{html.escape(alle[s].get("kurz", s))}</a></li>" for s in l)}</ul></div>' for t, l in gruppen)
-    wasser = json.dumps([f"2027-{m:02d}-{t:02d}" for m, tage in kalender.WASSERSPIELTAGE.items() for t in tage])
+    wasser = wasser_js()
     skript = (WURZEL / "vorlage" / "heute.js").read_text()
     return f"""<main id="inhalt">
 <section class="start-kopf">{titelbild_tag(bild, "", ' fetchpriority="high"')}
@@ -974,6 +979,8 @@ def main():
             text = text.replace("</body>", FORTSCHRITT_JS + "\n</body>", 1)
         if 'class="menue"' in text:
             text = text.replace("</body>", MENUE_JS + "\n</body>", 1)
+        if "data-jetzt=" in text:
+            text = text.replace("</body>", f"<script>window.KK_WASSER={wasser_js()};{(WURZEL / 'vorlage' / 'heute.js').read_text()}</script>\n</body>", 1)
         if 'class="strecke"' in text:
             text = text.replace("</body>", STRECKE_JS + "\n</body>", 1)
         if ZAEHLER and slug != "404":
