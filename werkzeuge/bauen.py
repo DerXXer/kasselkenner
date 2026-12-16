@@ -378,24 +378,20 @@ def guide_seite(meta, h1_text, lede, rest, alle, tiefe, stand):
         (f' <span class="g2">{hinten[0].upper() + hinten[1:]}</span>' if hinten else "") + "</h1>"
     blick = blick_lesen(meta.get("blick"))
     jetzt = next((o for o, _, s, _ in HEUTE if s == slug and o not in ("natur", "landes", "gewaechs")), None)
-    kern = ""
-    if blick:
-        k, v = blick[0]
-        kern = f'<p class="kern">{inline(v) if k.startswith(("Termin", "Zeitraum")) else html.escape(k) + ": " + inline(v)}</p>'
     marken = (f'<p data-jetzt="{jetzt}" hidden></p>' if jetzt else "") + \
         (f'<p class="jetzt" data-noch="{EVENTS[slug][1]}" hidden></p>' if slug in EVENTS else "")
     lage = f'@{meta["bildlage"]}' if meta.get("bildlage") else ""
     doppel = ""
     if meta.get("vergleich"):  # zweites Foto im Titel, die Kante dazwischen lässt sich ziehen
         zweit, wort_a, wort_b = [x.strip() for x in meta["vergleich"].split("|")]
-        doppel = (f'<div class="t2">{guide_foto(zweit, tiefe, "(max-width:760px) 60vw, 100vw", ' loading="lazy" decoding="async" fetchpriority="low"')}</div><span class="t2-griff" aria-hidden="true"></span>'
+        doppel = (f'<div class="t2">{guide_foto(zweit, tiefe, "(max-width:899px) 150vw, 100vw", ' loading="lazy" decoding="async" fetchpriority="low"')}</div><span class="t2-griff" aria-hidden="true"></span>'
                   f'<div class="t2-wahl" hidden><button type="button" aria-pressed="true">{html.escape(wort_a)}</button><button type="button" aria-pressed="false">{html.escape(wort_b)}</button></div>')
-    held = f"""<section class="g-titel{'' if bild else ' ohne-bild'}{' doppel' if doppel else ''}">{guide_foto(bild + lage, tiefe, '(max-width:760px) 180vw, 100vw', ' fetchpriority="high"') if bild else ''}{doppel}
-<div class="g-text"><div class="krumen"><a href="{tiefe}">Start</a> / {html.escape(meta.get("kurz", ""))}</div>{h1}<div class="marken">{kern}{marken}</div></div>
+    held = f"""<section class="g-titel{ton(slug)}{'' if bild else ' ohne-bild'}{' doppel' if doppel else ''}">{guide_foto(bild + lage, tiefe, '(max-width:899px) 150vw, 100vw', ' fetchpriority="high"') if bild else ''}{doppel}
+<div class="g-text"><div class="krumen"><a href="{tiefe}">Start</a> / {html.escape(meta.get("kurz", ""))}</div>{h1}{f'<div class="marken">{marken}</div>' if marken else ""}</div>
 </section>"""
     fakten = (f'<section class="g-fakten{ton(slug)}" id="blick" aria-label="Auf einen Blick"><dl style="--n:{len(blick)}">' +
               "".join(f"<div><dt>{html.escape(k)}</dt><dd>{inline(v)}</dd></div>" for k, v in blick) + "</dl></section>") if blick else ""
-    autor = (f'<div class="autor"><img class="kreis" src="{tiefe}aaron-160.webp" alt="" width="72" height="72"><div><a href="{tiefe}ueber-uns/"><strong>Aaron Schiele</strong></a><br>'
+    autor = (f'<div class="autor"><img class="kreis" src="{tiefe}aaron-160.webp" alt="" width="36" height="36"><div><a href="{tiefe}ueber-uns/"><strong>Aaron Schiele</strong></a>, '
              f'geprüft am <time datetime="{stand}">{date.fromisoformat(stand).strftime("%d.%m.%Y")}</time></div></div>')
     kacheln = ""
     for s in [x.strip() for x in meta.get("weiter", "").split(",")]:
@@ -411,8 +407,8 @@ def guide_seite(meta, h1_text, lede, rest, alle, tiefe, stand):
     return f"""{held}
 {sprungleiste(meta, rest, fakten)}
 <main id="inhalt">
-<section class="g-start"><div class="g-einstieg">{f'<p class="lede">{lede}</p>' if lede else ''}{autor}</div></section>
 {fakten}
+<section class="g-start"><div class="g-einstieg">{f'<p class="lede">{lede}</p>' if lede else ''}{autor}</div></section>
 {teile}
 {weiter}
 {f'<div class="g-quellen">{quellen.group(0)}</div>' if quellen else ''}
@@ -596,29 +592,21 @@ EMPFEHLUNG = {  # Titel, Satz, Tipp, Wohnung (Kurzname oder "" = Übersicht), Ze
 UEBERSICHT_FOTO = {"hund": ("wohnung-herkules.jpg", "Wohnung Herkules"), "klinik": ("wohnung-schlossteich.jpg", "Wohnung Schlossteich"),
                    "start": ("wohnung-schlossteich.jpg", "Wohnung Schlossteich")}
 # Foto im Kasten der Guides, je Seite gewählt: passend zum Text und abwechselnd, verlinkte Seiten zeigen nie dasselbe (Aaron, 16.12.2026).
-# Ein Wohnungsfoto nur, wenn eine bestimmte Wohnung empfohlen wird, sonst ein Bild aus Kassel.
+# Immer ein Wohnungsfoto, nie ein Bild aus dem Park (Aaron, 16.12.2026).
 KASTEN_FOTO = {s: f + ".jpg" for f, seiten_ in {
-    "wohnung-loewenburg-schlafzimmer-hell": "bergpark-wilhelmshoehe",
-    "wohnung-loewenburg-bett": "kurhessen-therme grimmwelt-kassel loewenburg-kassel",
-    "wohnung-loewenburg-sessel": "aussichtspunkte-kassel wasserspiele-kassel documenta-uebernachten kletterwald-kassel",
-    "wohnung-loewenburg-abend": "herkules-kassel beleuchtete-wasserspiele planetarium-kassel orangerie-karlsaue",
-    "wohnung-loewenburg-tisch-detail": "kassel-im-fruehling",
-    "wohnung-loewenburg-esstisch": "documenta-2027 kassel-mit-kindern schloss-wilhelmshoehe",
-    "wohnung-loewenburg-sofa": "habichtswald-wandern kassel-bei-regen steinhoefer-wasserfall bad-wilhelmshoehe",
-    "wohnung-herkules-garten": "parken-bergpark-wilhelmshoehe winterzauber-kassel",
-    "wohnung-herkules-regal": "mit-bus-und-bahn-zum-bergpark parken-kassel-innenstadt",
-    "wohnung-herkules-wohnzimmer": "kassel-im-winter parken-bahnhof-wilhelmshoehe",
-    "wohnung-herkules": "weihnachtsmarkt-kassel",
-    "kaskaden-morgenlicht": "kassel-sehenswuerdigkeiten kassel-steig-bus-tram hoher-meissner",
-    "loewenburg-sternenhimmel": "kassel-wochenende tierpark-sababurg sommerrodelbahn-willingen",
-    "herkules-abendhimmel-teich": "kassel-altstadt diemelsee wildpark-edersee",
-    "schloss-wilhelmshoehe-nacht": "documenta-kunstwerke-kassel schloss-arolsen",
-    "orangerie-nacht": "documenta-gruppe schloss-wilhelmsthal",
-    "merkurtempel": "kassel-geheimtipps kassel-mit-hund doernberg",
-    "grosse-fontaene": "termine-kassel-2027 edersee-atlantis",
-    "fontaene-himmel": "zissel-kassel skywalk-willingen wildpark-knuell",
-    "herkules-abendrot": "ausflugsziele-nordhessen twistesee",
-    "kaskaden-besucher": "uebernachten-kassel"}.items() for s in seiten_.split()}
+    "wohnung-loewenburg": "documenta-kunstwerke-kassel schloss-arolsen doernberg",
+    "wohnung-loewenburg-schlafzimmer-hell": "bergpark-wilhelmshoehe uebernachten-kassel tierpark-sababurg",
+    "wohnung-loewenburg-bett": "kurhessen-therme grimmwelt-kassel loewenburg-kassel kassel-steig-bus-tram zissel-kassel",
+    "wohnung-loewenburg-sessel": "aussichtspunkte-kassel wasserspiele-kassel documenta-uebernachten kletterwald-kassel hoher-meissner",
+    "wohnung-loewenburg-abend": "herkules-kassel beleuchtete-wasserspiele planetarium-kassel orangerie-karlsaue edersee-atlantis",
+    "wohnung-loewenburg-tisch-detail": "kassel-im-fruehling kassel-wochenende wildpark-knuell",
+    "wohnung-loewenburg-esstisch": "documenta-2027 kassel-mit-kindern schloss-wilhelmshoehe ausflugsziele-nordhessen",
+    "wohnung-loewenburg-sofa": "habichtswald-wandern kassel-bei-regen steinhoefer-wasserfall bad-wilhelmshoehe wildpark-edersee",
+    "wohnung-herkules-garten": "parken-bergpark-wilhelmshoehe winterzauber-kassel kassel-mit-hund twistesee",
+    "wohnung-herkules-regal": "mit-bus-und-bahn-zum-bergpark parken-kassel-innenstadt kassel-geheimtipps",
+    "wohnung-herkules-wohnzimmer": "kassel-im-winter parken-bahnhof-wilhelmshoehe kassel-sehenswuerdigkeiten sommerrodelbahn-willingen",
+    "wohnung-herkules": "weihnachtsmarkt-kassel documenta-gruppe diemelsee skywalk-willingen",
+    "wohnung-schlossteich": "kliniken-angehoerige termine-kassel-2027 schloss-wilhelmsthal kassel-altstadt"}.items() for s in seiten_.split()}
 # Wirken in der Anzeige schwach, nie wieder dort verwenden (Aaron, 16.12.2026)
 KASTEN_GESPERRT = {f"wohnung-{x}.jpg" for x in ("herkules-kueche", "herkules-esstisch", "herkules-gartenblick", "herkules-terrasse", "loewenburg-kueche", "loewenburg-zimmer")}
 EMPFEHLUNG["startseite"] = ("Dein Zuhause am Bergpark",  # Wortlaut der Startseite, dort gepflegt; die Guides nutzen „start“

@@ -12,10 +12,6 @@ weiter: wasserspiele-kassel, parken-bergpark-wilhelmshoehe, bergpark-wilhelmshoe
 
 Die Beleuchteten Wasserspiele sind die Abendausgabe der Wasserspiele im [Bergpark Wilhelmshöhe](/bergpark-wilhelmshoehe/): Wenn es dunkel wird, sind die Stationen zwischen dem [Herkules](/herkules-kassel/) und der Großen Fontäne angestrahlt, und das Wasser leuchtet durch den nächtlichen Park. Weil es sie nur an wenigen Abenden im Jahr gibt, lohnt es sich, den Besuch um diese Termine herum zu planen.
 
-:::vergleich Ein Ort, zwei Welten | Am Tag | In der Nacht
-aquaedukt-wasserfall.jpg@26% 50% | aquaedukt-beleuchtet.jpg@30% 50% | Das Aquädukt im Bergpark. Zieh die Kante hinüber und schalte das Licht an.
-:::
-
 :::abend So lief ein Abend im Juni 2026 | herkules-achse-daemmerung.jpg@50% 60%
 21 Uhr | Oben am Herkules geht es los. Das Wasser läuft angestrahlt über die Kaskaden.
 21.35 | An der Teufelsbrücke leuchtet es aus der Tiefe. Auf dem Weg dorthin hilft dir deine Taschenlampe.

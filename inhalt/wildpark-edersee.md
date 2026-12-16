@@ -4,7 +4,7 @@ beschreibung: Wildpark Edersee mit Wölfen, Luchsen und Flugschau: Eintritt 9 Eu
 slug: wildpark-edersee
 kurz: Wildpark Edersee
 bild: wildpark-edersee-uhu.jpg
-bildlage: 35%
+bildlage: 35% 25%
 stand: 2026-12-16
 blick: Eintritt=9 Euro, Kinder 4,50 Euro | Familie=22 Euro | Geöffnet=April bis Oktober täglich 9 bis 18 Uhr | Flugschau=April bis Oktober, 11 und 15 Uhr, Dienstag bis Sonntag | Parken=kostenlos | Hunde=nicht erlaubt
 weiter: edersee-atlantis, tierpark-sababurg, wildpark-knuell

@@ -10,7 +10,7 @@ weiter: schloss-wilhelmshoehe, schloss-arolsen, doernberg
 ---
 # Schloss Wilhelmsthal: Rokoko im Grünen vor Kassel
 
-Schloss Wilhelmsthal bei Calden war das Lust- und Jagdschloss der Landgrafen, und ihre Räume sind fast vollständig erhalten. Draußen wartet ein weiter Park mit Grotte und Aussichtsturm. Von unseren zwölf Zielen im Umland liegt es Kassel am nächsten und passt gut in einen Nachmittag.
+Schloss Wilhelmsthal bei Calden war das Lust- und Jagdschloss der Landgrafen, und ihre Räume sind fast vollständig erhalten. Draußen wartet ein weiter Park mit Grotte und Aussichtsturm. Von unseren Ausflugszielen im Umland liegt es Kassel am nächsten und passt gut in einen Nachmittag.
 
 :::quiz Was stimmt über Schloss Wilhelmsthal?
 Das Schloss steht stolz auf dem höchsten Punkt im Park. | nein | Es ist genau andersherum. Wilhelmsthal steht am tiefsten Punkt, und der Park steigt ringsum an.

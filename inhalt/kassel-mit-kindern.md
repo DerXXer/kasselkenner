@@ -3,7 +3,7 @@ titel: Kassel mit Kindern: Ausflüge, Museen und Preise
 beschreibung: Kassel mit Kindern: Bergpark und Löwenburg, Grimmwelt, Naturkundemuseum, Planetarium und Karlsaue mit Öffnungszeiten und Kinderpreisen im Überblick.
 slug: kassel-mit-kindern
 kurz: Mit Kindern
-bild: iguanodon-ottoneum-skelett.jpg
+bild: kaskaden-besucher.jpg
 stand: 2026-12-01
 blick: Bergpark=Eintritt frei | Löwenburg=unter 18 frei | Grimmwelt=unter 6 frei | Planetarium=unter 18 Jahren 2 Euro | Wasserspiele=1. Mai bis 3. Oktober
 weiter: grimmwelt-kassel, kassel-bei-regen, bergpark-wilhelmshoehe

@@ -595,10 +595,10 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
 .guide main{display:block}
 .g-text,.g-start,.g-teil,.g-mkopf,.g-stufen,.g-quellen,.g-weiter>h2{width:100%;max-width:1240px;margin-inline:auto;padding-inline:var(--rand)}
 /* Titel: ein Foto, ein Wort, eine Antwort */
-.g-titel{position:relative;display:flex;align-items:flex-end;overflow:hidden;background:var(--nacht);color:#fff;min-height:max(420px,calc(100vh - var(--kopf) - var(--leiste)));min-height:max(420px,calc(100svh - var(--kopf) - var(--leiste)))}
+.g-titel{position:relative;display:flex;align-items:flex-end;overflow:hidden;background:var(--nacht);color:#fff;min-height:max(380px,calc(100vh - var(--kopf) - var(--leiste) - 130px));min-height:max(380px,calc(100svh - var(--kopf) - var(--leiste) - 130px))}
 .g-titel>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .g-titel:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,10,12,.3) 0,rgba(20,10,12,0) 22%,rgba(20,10,12,.2) 42%,rgba(20,10,12,.9) 88%)}
-.g-text{position:relative;z-index:1;padding-top:90px;padding-bottom:72px}
+.g-text{position:relative;z-index:1;padding-top:90px;padding-bottom:34px}
 .g-text .krumen{font-size:14px;font-weight:600;margin-bottom:12px}.g-text .krumen a{color:#fff;text-decoration:none;display:inline-block;padding:6px 0}
 .g-text h1{margin:0}
 .g1{display:block;font:900 min(calc((100vw - 2*var(--rand))/(var(--l)*.53)),25vw,124px)/.88 Archivo,sans-serif;font-stretch:62%;text-transform:uppercase;letter-spacing:-.01em;text-wrap:balance;overflow-wrap:normal}
@@ -620,23 +620,22 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
 .guide [id]{scroll-margin-top:calc(var(--kopf) + 20px)}
 /* Einstieg: Fakten groß auf Weinrot, dann der Erzählsatz (Stil der Startseite, Aaron 16.12.2026: keine Zettel, keine Polaroids) */
 .g-start{position:relative;z-index:2;padding-bottom:12px}
-.guide{--ton:var(--wein)}.g-fakten,.g-eigen{--ton:var(--wein)}.g-fakten.nacht,.g-eigen.nacht{--ton:#17324A}.g-fakten.wald,.g-eigen.wald{--ton:#1F4032}
-.g-fakten{background:var(--ton);color:#fff;padding:16px 0 18px;margin-top:52px}
+.guide{--ton:var(--wein)}.g-titel,.g-fakten,.g-eigen{--ton:var(--wein)}.g-titel.nacht,.g-fakten.nacht,.g-eigen.nacht{--ton:#17324A}.g-titel.wald,.g-fakten.wald,.g-eigen.wald{--ton:#1F4032}
+.g-fakten{background:var(--ton);color:#fff;padding:10px 0 12px}
 .g-fakten dl{margin:0 auto;width:100%;max-width:1240px;padding-inline:var(--rand)}
 .g-fakten dl div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:baseline;padding:11px 0 10px;border-top:1px solid rgba(255,255,255,.22)}.g-fakten dl div:first-child{border-top:0}
 .g-fakten dt{hyphens:auto;font:600 15px/1.3 "Instrument Sans",sans-serif;color:rgba(255,255,255,.82)}
 .g-fakten dd{margin:0;font:900 clamp(23px,6.6vw,28px)/1.04 Archivo,sans-serif;font-stretch:62%;text-transform:uppercase;text-wrap:balance}.g-fakten a{color:inherit}
 /* Einstieg als Kommentar von Aaron: eigene Spalte wie in der Zeitung, nichts daneben (Aaron, 16.12.2026) */
-.g-einstieg{max-width:680px;margin:48px auto 0;padding-top:26px;border-top:3px double var(--wein)}
-.g-einstieg .lede{font:400 clamp(21px,5.6vw,26px)/1.55 Lora,Georgia,serif;margin:0;color:var(--text);text-wrap:pretty;hyphens:auto;hyphenate-limit-chars:12 5 5}
-.g-einstieg .lede:first-letter{float:left;font:400 3.5em/.78 Lora,Georgia,serif;color:var(--wein);padding:.07em .1em 0 0}
-.g-einstieg .autor{margin-top:26px;gap:16px;font-size:16px;line-height:1.45}.g-einstieg .autor .kreis{width:72px;height:72px}.g-einstieg .autor strong{font:600 21px/1.3 Lora,Georgia,serif}
+.g-einstieg{max-width:680px;margin:40px auto 0}
+.g-einstieg .lede{font:400 19px/1.6 Lora,Georgia,serif;margin:0;color:var(--text);text-wrap:pretty;hyphens:auto;hyphenate-limit-chars:12 5 5}
+.g-einstieg .autor{margin-top:16px;gap:10px;font-size:15px;line-height:1.4}.g-einstieg .autor .kreis{width:36px;height:36px}.g-einstieg .autor strong{font-weight:600}
 /* Abschnitte */
 .g-teil{padding-top:64px}
 .guide h2{margin:0;font-size:clamp(31px,8.4vw,50px);line-height:1.06;text-wrap:balance;hyphens:auto;hyphenate-limit-chars:16 6 6}
 .g-lauf{padding-top:18px}.g-lauf>:last-child{margin-bottom:0}.g-lauf>h3:first-child{margin-top:8px}
 .g-foto{margin:22px calc(-1*var(--rand)) 0;overflow:hidden}
-.g-foto img{width:100%;aspect-ratio:4/5;max-height:78vh;object-fit:cover}
+.g-foto img{width:100%;height:auto;max-height:125vw;object-fit:cover}
 .g-foto figcaption{font:500 15px/1.4 "Instrument Sans",sans-serif;color:var(--leise);padding:10px var(--rand) 0}
 .guide table{font-size:17px}.guide th{background:none;color:var(--leise);font:600 14px/1.3 "Instrument Sans",sans-serif;text-transform:none;letter-spacing:0;padding:0 12px 8px 0;border-bottom:2px solid var(--wein)}
 .guide td,.guide tr:nth-child(even) td{background:none;padding:14px 14px 14px 0;line-height:1.45}.guide tbody td:first-child{font-weight:700;color:var(--wein)}
@@ -704,7 +703,7 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
 @media (max-width:899px){.guide .fuss{padding-bottom:calc(52px + var(--leiste) + env(safe-area-inset-bottom))}}
 @media (max-width:760px){.guide .tabelle.breit tr{padding:14px 0}.guide .tabelle.breit td{padding:4px 0;line-height:1.45}.guide .tabelle.breit td:first-child{font-size:20px;padding:0 0 6px}}
 @media (min-width:600px) and (max-width:899px){
- .guide{--rand:32px}.g-momente li{width:62vw}.g-momente li:last-child{width:calc(100vw - 32px)}.g-momente h3{font-size:min(56px,calc((62vw - 2*var(--rand))/(var(--l)*.53)))}.g-momente .wort{font-size:min(calc((62vw - 64px)/(var(--l)*.53)),220px)}.g-foto img{aspect-ratio:16/10}.g-weiter li{width:44vw}.g-stufen li{min-height:40vh}
+ .guide{--rand:32px}.g-momente li{width:62vw}.g-momente li:last-child{width:calc(100vw - 32px)}.g-momente h3{font-size:min(56px,calc((62vw - 2*var(--rand))/(var(--l)*.53)))}.g-momente .wort{font-size:min(calc((62vw - 64px)/(var(--l)*.53)),220px)}.g-foto img{max-height:80vh}.g-weiter li{width:44vw}.g-stufen li{min-height:40vh}
 }
 @media (min-width:761px){.guide{--kopf:69px}}
 /* Zeitreise: am Handy füllt das Foto den Schirm und wechselt beim Scrollen */
@@ -743,9 +742,9 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
 /* Laptop: Magazin statt Formular */
 @media (min-width:900px){
  .guide{--leiste:52px}
- .g-titel{min-height:max(440px,calc(100vh - 107px - var(--leiste)));max-height:980px}
+ .g-titel{min-height:max(400px,calc(100vh - 107px - var(--leiste) - 140px));max-height:860px}
  .g-titel:after{background:linear-gradient(180deg,rgba(20,10,12,.24) 0,rgba(20,10,12,0) 30%,rgba(20,10,12,.8) 100%),linear-gradient(90deg,rgba(20,10,12,.5),rgba(20,10,12,0) 62%)}
- .g-text{padding-bottom:64px;padding-top:40px}
+ .g-text{padding-bottom:44px;padding-top:40px}
  .g1{font-size:min(calc(1180px/(var(--l)*.53)),11vw,21vh,168px);max-width:9.7em}
  .g2{font-size:clamp(24px,2.3vw,34px)}.marken p{font-size:18px;padding:10px 14px}
  .g-sprung{position:sticky;top:calc(var(--kopf) - 1px);bottom:auto;border:0;border-bottom:1px solid var(--linie);padding:0}
@@ -753,15 +752,15 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
  .g-sprung a{flex:none;padding:0;font-size:16px}.g-sprung a:hover{color:var(--sonne)}.g-sprung a[aria-current]{box-shadow:inset 0 -4px 0 var(--sonne)}
  .guide [id]{scroll-margin-top:calc(var(--kopf) + var(--leiste) + 24px)}
  /* Laptop: Fakten als Band über die ganze Breite, alle Spalten gleich breit, geht bei jeder Anzahl auf (Aaron, 16.12.2026) */
- .g-fakten{padding:34px 0 36px;margin-top:88px}.g-fakten dl{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+ .g-fakten{padding:30px 0 32px}.g-fakten dl{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr))}
  .g-fakten dl div,.g-fakten dl div:first-child{display:block;padding:2px 18px;border:0;border-left:1px solid rgba(255,255,255,.28)}.g-fakten dl div:first-child{padding-left:0;border:0}.g-fakten dl div:last-child{padding-right:0}
  .g-fakten dt{margin-bottom:8px;hyphens:auto}.g-fakten dd{font-size:clamp(22px,2vw,27px);line-height:1.06;hyphens:auto;text-wrap:wrap}
- .g-start{padding:0 var(--rand)}.g-einstieg{margin-top:88px;padding-top:34px;max-width:720px}.g-einstieg .lede{font-size:27px}
+ .g-start{padding:0 var(--rand)}.g-einstieg{margin-top:64px;max-width:720px}.g-einstieg .lede{font-size:21px}
  .g-teil{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px;padding-top:104px;align-items:start}
  .g-teil>.g-lauf:first-child{grid-column:2}
  .g-kopf{position:sticky;top:calc(var(--kopf) + var(--leiste) + 32px)}.guide h2{font-size:clamp(34px,3.5vw,48px)}
  .g-lauf{padding-top:4px}
- .g-foto{margin:26px 0 0 min(0px,calc((1240px - 100vw)/2 - var(--rand)))}.g-foto img{aspect-ratio:auto;height:min(52vh,460px)}.g-foto figcaption{padding-inline:max(0px,calc((100vw - 1240px)/2 + var(--rand))) 0}
+ .g-foto{margin:26px 0 0 min(0px,calc((1240px - 100vw)/2 - var(--rand)))}.g-foto img{max-height:min(66vh,620px)}.g-foto figcaption{padding-inline:max(0px,calc((100vw - 1240px)/2 + var(--rand))) 0}
  .g-klapp:first-of-type{border-top:0}.g-klapp{border:0}.g-klapp summary{pointer-events:none;padding:0 0 10px}.g-klapp summary:after{display:none}.g-klapp+.g-klapp{margin-top:34px}.g-klapp summary h3{font-size:24px}
  .g-himmel:after{background:linear-gradient(90deg,rgba(20,10,12,.5),rgba(20,10,12,.72) 55%)}
  .g-stufen{padding-top:88px;padding-bottom:88px}.g-stufen li{min-height:0;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center;padding:min(4.5vh,40px) 0;row-gap:0}.g-stufen time{font-size:min(13vw,24vh,168px,calc(33vw/(var(--g,1)*.5)))}.g-stufen li:has(.eigen-ziel) time{grid-row:1/3}.g-stufen li:has(.eigen-ziel) p{align-self:end}.g-stufen li .eigen-ziel{grid-column:2;align-self:start!important;font-size:18px}.g-stufen li p{font-size:24px;margin:0}
@@ -779,7 +778,7 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
  .g-momente .txt{left:28px;right:28px;bottom:24px}.g-momente h3{font-size:min(44px,calc(25vw/(var(--l)*.53)));margin-bottom:8px}.g-momente .txt p{font-size:17px;max-width:30em}.g-momente .ziel{padding-top:2px}
  .g-momente .wort{left:28px;right:28px;top:28px;font-size:min(calc(25vw/(var(--l)*.53)),8.6vw,108px)}.g-momente .wort.kurz{white-space:nowrap;font-size:min(calc(23vw/(var(--g)*.5)),calc(330px/(var(--g)*.5)),108px)}
 }
-@media (min-width:900px) and (max-height:700px){.guide{--kopf:55px}.g-titel{min-height:max(380px,calc(100vh - 83px - var(--leiste)))}.g-text{padding-bottom:36px}}
+@media (min-width:900px) and (max-height:700px){.guide{--kopf:55px}.g-titel{min-height:max(340px,calc(100vh - 83px - var(--leiste) - 120px))}.g-text{padding-bottom:36px}}
 @media (min-width:900px){
  /* Zeitreise am Laptop: Foto bleibt links stehen, rechts laufen die Jahre */
  .g-reise{margin-top:0;padding-top:104px}.g-reise>h2{padding-bottom:36px}
@@ -800,3 +799,16 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
 @media print{.g-buehne,.g-blatt,.g-knoepfe{display:none!important}.g-weg li{position:static;height:auto!important;background:none}.g-weg strong{color:#000}.g-weg{display:block;background:none;color:#000}.g-weg ol{margin:0}.g-weg li,.g-wahl li{min-height:0!important}.g-wahl.lebt li{grid-area:auto;visibility:visible;clip-path:none;background:none!important;color:#000}}
 @media (prefers-reduced-motion:reduce){.g-momente .bild>img,.g-segmente i:after,.g-weiter img{transition:none!important}.g-weiter a:hover img{transform:none}}
 @media print{.g-sprung,.g-eigen,.g-weiter,.eigen-zeile{display:none!important}.g-titel,.g-momente li,.g-himmel{min-height:0;height:auto}.g-momente ul{display:block}.g-momente,.g-abend,.g-titel{background:none;color:#000}.g-himmel,.g-momente img{display:none}.g-stufen{margin-top:0}.g-momente .txt,.g-momente .wort{position:static;opacity:1;visibility:visible}.guide .g-momente h2,.guide .g-abend h2,.g-titel h1{color:#000}}
+/* Handy: Das Foto steht fast ungeschnitten oben und läuft in die Farbe der Faktenzeile aus, der Titel steht darunter (Aaron, 16.12.2026) */
+@media (max-width:899px){
+ .g-titel:not(.ohne-bild){--fh:min(96vw,56svh);min-height:0;background:var(--ton);padding-top:calc(var(--fh) - 46px)}
+ .g-titel>img,.g-titel .t2{bottom:auto;height:var(--fh)}.g-titel .t2-griff{bottom:auto;height:calc(var(--fh) - 60px)}
+ .g-titel:not(.ohne-bild):after{bottom:auto;height:calc(var(--fh) + 1px);background:linear-gradient(180deg,transparent 64%,var(--ton))}
+ .g-titel .g-text{padding-top:0;padding-bottom:18px}
+ .g-titel .krumen{margin-bottom:4px}
+ .g-titel .g1{font-size:min(calc((100vw - 2*var(--rand))/(var(--l)*.53)),17vw,124px)}
+}
+/* Fotokacheln am Handy nicht mehr bildschirmhoch, sonst bleibt nur ein Drittel vom Foto übrig */
+@media (max-width:599px){.g-momente li{height:min(max(430px,calc(100svh - var(--kopf) - var(--leiste))),128vw)}.g-momente .wort{top:44px;font-size:min(calc((92vw - 2*var(--rand))/(var(--l)*.53)),21vw)}}
+@media (min-width:900px){.g-titel .g1{font-size:min(calc((100vw - 2*var(--rand))/(var(--l)*.53)),6.8vw,96px)}}
+@media (prefers-reduced-motion:no-preference) and (max-width:899px){.g-titel>img{animation:none}}

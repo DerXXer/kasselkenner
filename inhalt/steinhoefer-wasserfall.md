@@ -4,7 +4,6 @@ beschreibung: Steinhöfer Wasserfall im Bergpark Wilhelmshöhe: wann das Wasser 
 slug: steinhoefer-wasserfall
 kurz: Steinhöfer Wasserfall
 bild: steinhoefer-wasserfall.jpg
-vergleich: steinhoefer-wasserfall-sommer.jpg | Wasser an | Wasser aus
 stand: 2026-12-01
 blick: Wasser fließt=an Wasserspieltagen gegen 15.05 Uhr | Saison=1. Mai bis 3. Oktober, Mi, So und Feiertage | Eintritt=frei | Vom Herkules=rund 16 Min. bergab | Angelegt=1793
 weiter: wasserspiele-kassel, bergpark-wilhelmshoehe, herkules-kassel

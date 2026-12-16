@@ -7,7 +7,7 @@ Stand: 2026-12-16
 ## Seiten
 
 - [Startseite](https://kasselkenner.de/): Überblick über alle Ratgeber
-- [Ausflugsziele in Nordhessen: 12 Ideen ab Kassel](https://kasselkenner.de/ausflugsziele-nordhessen/): Zwölf Ausflugsziele in Nordhessen im Vergleich: Entfernung ab Kassel, Eintritt und ob der Hund mit darf. Seen, Tierparks, Schlösser und Berge.
+- [Ausflugsziele in Nordhessen: 18 Ideen ab Kassel](https://kasselkenner.de/ausflugsziele-nordhessen/): 18 Ausflugsziele in Nordhessen im Vergleich: Entfernung ab Kassel, Eintritt und ob der Hund mit darf. Seen, Tierparks, Fachwerk, Schlösser und Berge.
 - [Aussichtspunkte Kassel: die schönsten Blicke über die Stadt](https://kasselkenner.de/aussichtspunkte-kassel/): Aussichtspunkte in Kassel: Herkules, Löwenburg, Grimmwelt-Dach, Schöne Aussicht, Landesmuseum und Hohes Gras. Wann sie offen sind und was du siehst.
 - [Bad Wilhelmshöhe Kassel: Stadtteil am Bergpark](https://kasselkenner.de/bad-wilhelmshoehe/): Bad Wilhelmshöhe in Kassel: Bergpark, Kurhessen-Therme, ICE-Bahnhof und Tram 1 und 4. Was du im Kurviertel am Bergpark machst und wie du dich zurechtfindest.
 - [Beleuchtete Wasserspiele Kassel: Termine, Zeiten, Anreise](https://kasselkenner.de/beleuchtete-wasserspiele/): Beleuchtete Wasserspiele Kassel 2027 am 14. und 15. Mai: Ablauf am Abend mit Uhrzeiten von 2026, Anreise und der Unterschied zum Bergparkleuchten.
@@ -62,7 +62,7 @@ Stand: 2026-12-16
 
 ## Kernfakten (je Seite, mit Prüfdatum)
 
-- Ausflugsziele Nordhessen (geprüft 2026-12-16): Am nächsten: Schloss Wilhelmsthal, 14 Kilometer; Kostenlos: Seen, Dörnberg, Hoher Meißner; Mit Hund: Sababurg, Diemelsee, Dörnberg, Meißner; Bei Regen: Schlösser, Grube Christiane
+- Ausflugsziele Nordhessen (geprüft 2026-12-16): Mit Kindern: Tierpark Sababurg, Wildpark Knüll; Kostenlos: Seen, Dörnberg, Fachwerkstädte; Mit Hund: Sababurg, Diemelsee, Dörnberg, Meißner; Bei Regen: Schlösser, Weser-Therme, Tropenhaus
 - Aussichtspunkte (geprüft 2026-11-17): Herkules-Plattform: 1. April bis 31. Oktober; Grimmwelt-Dach: ganzjährig, ohne Eintritt; Löwenburg-Turm: 2 Euro zusätzlich; Landesmuseum: Turm zur vollen und halben Stunde; Hohes Gras: Turm, rund 31 m hoch
 - Bad Wilhelmshöhe (geprüft 2026-12-01): Lage: Westen von Kassel, am Habichtswald; Bergpark: rund 560 Hektar, Welterbe seit 2013; Therme: Kurhessen-Therme, täglich 9 bis 22 Uhr; Bahnhof: ICE-Bahnhof Kassel-Wilhelmshöhe; Tram: Linie 1 und 4
 - Beleuchtete Wasserspiele (geprüft 2026-12-01): Termin 2027: 14. und 15. Mai; Termine 2026: 5./6. Juni, 11./12. September; Beginn 2026: 21.00 Uhr (Juni), 20.00 Uhr (September); Finale: Große Fontäne; Anreise: Tram 4, dann Bus 22 oder 23; Mitnehmen: Taschenlampe

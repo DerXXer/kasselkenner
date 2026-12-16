@@ -4,7 +4,6 @@ beschreibung: Schloss Wilhelmshöhe in Kassel: welche Sammlungen du siehst, wann
 slug: schloss-wilhelmshoehe
 kurz: Schloss Wilhelmshöhe
 bild: schloss-wilhelmshoehe.jpg
-vergleich: schloss-wilhelmshoehe-nacht.jpg | Tag | Nacht
 stand: 2026-12-01
 blick: Geöffnet=Di bis So 10 bis 17 Uhr | Länger=1. und 3. Freitag bis 19 Uhr | Winter=geöffnet | Eintritt=8 Euro, bis 17.1.2027 12 Euro (Tagesticket Wilhelmshöhe), unter 18 frei | Anreise=Tram 1 oder Linie 24 | Parken=390 Plätze, Tag 5 Euro, an Wasserspieltagen 8,50 Euro
 weiter: loewenburg-kassel, herkules-kassel, bergpark-wilhelmshoehe

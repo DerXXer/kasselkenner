@@ -3,7 +3,8 @@ titel: Kassel mit Hund: Leinenpflicht, Parks, Bus und Bahn
 beschreibung: Kassel mit Hund: wo Leinenpflicht gilt, was im Bergpark und in der Karlsaue erlaubt ist, kostenlos in Bus und Tram, Freilauffläche und Ausflugstipps.
 slug: kassel-mit-hund
 kurz: Mit Hund
-bild: karlsaue-spaziergang-hund.jpg
+bild: hund-leine-park.jpg
+bildlage: 45% 45%
 stand: 2026-12-01
 blick: Bergpark und Karlsaue=erlaubt, an der kurzen Leine | Bus und Tram im NVV=Hund fährt kostenlos | Leinenpflicht=49 Flächen, u. a. Fußgängerzone, Friedrichsplatz | Hundeauslauffläche=Fuldatalstraße, Wolfsanger | Nie erlaubt=Kinderspielplätze
 weiter: bergpark-wilhelmshoehe, orangerie-karlsaue, habichtswald-wandern

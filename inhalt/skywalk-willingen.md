@@ -3,7 +3,8 @@ titel: Skywalk Willingen: Preise, Parken, Öffnungszeiten
 beschreibung: Skywalk Willingen: 12 Euro Eintritt, Kinder 9 Euro, 665 Meter lang, bis 100 Meter hoch. Welcher Zugang passt, wo du kostenlos parkst und was bei Wind gilt.
 slug: skywalk-willingen
 kurz: Skywalk Willingen
-bild: skywalk-willingen.jpg
+bild: skywalk-willingen-bruecke.jpg
+bildlage: 75% 50%
 stand: 2026-12-16
 blick: Länge=665 Meter | Höhe=bis 100 Meter über dem Tal | Eintritt=12 Euro, Kinder 9 Euro | Geöffnet=täglich ab 9 Uhr, bis 20 Uhr, im Winter bis 17 Uhr | Hunde=nicht erlaubt
 weiter: sommerrodelbahn-willingen, diemelsee, ausflugsziele-nordhessen
@@ -12,7 +13,7 @@ weiter: sommerrodelbahn-willingen, diemelsee, ausflugsziele-nordhessen
 
 Der Skywalk Willingen ist die längste Hängebrücke Deutschlands und führt direkt neben der Mühlenkopfschanze über das Strycktal. Unter deinen Füßen sind nur Gitterroste, dahinter die Baumwipfel. Wer Höhe mag, hat hier einen guten halben Tag.
 
-:::gang Geh einmal hinüber | skywalk-willingen-bruecke.jpg | 665 | Meter
+:::gang Geh einmal hinüber | skywalk-willingen.jpg | 665 | Meter
 0 | Du trittst auf ein Gitter und siehst durch. Die Brücke ist nur gut einen Meter breit.
 200 | Neben dir liegt die Mühlenkopfschanze. Wer weiche Knie bekommt, schaut am besten dorthin.
 400 | Bis zu 100 Meter tief liegt das Tal unter dir. Ein Stahlnetz reicht vom Boden bis zum Handlauf.

@@ -3,7 +3,8 @@ titel: Kletterwald Kassel: Preise, Öffnungszeiten, Anreise
 beschreibung: Kletterwald Kassel am Hohen Gras: Preise für Kinder und Erwachsene, ab welchem Alter, Saison und Reservierung, Anreise mit Bus 22 und vom Bergpark.
 slug: kletterwald-kassel
 kurz: Kletterwald
-bild: hohes-gras-baumkronen.jpg
+bild: kletterwald-stege.jpg
+bildlage: 20% 40%
 stand: 2026-10-20
 blick: Saison=Anfang April bis Anfang November, 2027 noch nicht angekündigt | Geöffnet=Sa, So, Feiertage, Brückentage; Hessen-Ferien täglich | Erwachsene=28 Euro, ermäßigt 26 Euro | Kinder 6 bis 11=24 Euro | Ab=4 Jahren und 1 m Größe | Reservierung=Pflicht, online
 weiter: habichtswald-wandern, kassel-mit-kindern, herkules-kassel

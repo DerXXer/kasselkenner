@@ -13,10 +13,10 @@ weiter: herkules-kassel, loewenburg-kassel, grimmwelt-kassel
 Kassel liegt im Kasseler Becken, mit dem Habichtswald im Westen, und das macht die Stadt zu einem guten Ziel für Aussichten. Der bekannteste Blick ist der vom Herkules hinunter über den Bergpark, aber auch mitten in der Stadt gibt es Plätze, an denen du über Dächer und Parks schaust, manche davon ohne Eintritt.
 
 :::panorama Das siehst du vom Herkules | blick-vom-herkules.jpg@62% 40% | Vier Punkte, vier Ziele. Tipp sie an.
-64 | 37 | Schloss Wilhelmshöhe | Es liegt genau auf der Achse. Zu Fuß bergab sind es rund 2,3 Kilometer bis dorthin. | [Zum Schloss](/schloss-wilhelmshoehe/)
-62.5 | 62 | Fontänenteich | Hier steigt an Wasserspieltagen um 15.45 Uhr die Große Fontäne. | [Zu den Wasserspielen](/wasserspiele-kassel/)
-64.8 | 14 | Wilhelmshöher Allee | Schnurgerade läuft sie hinunter bis in die Innenstadt.
-35 | 8 | Bad Wilhelmshöhe | Der Stadtteil gleich unter dem Park. Bei Inversionswetter liegt hier alles in den Wolken.
+64 | 38 | Schloss Wilhelmshöhe | Es liegt genau auf der Achse. Zu Fuß bergab sind es rund 2,3 Kilometer bis dorthin. | [Zum Schloss](/schloss-wilhelmshoehe/)
+62.3 | 62.8 | Fontänenteich | Hier steigt an Wasserspieltagen um 15.45 Uhr die Große Fontäne. | [Zu den Wasserspielen](/wasserspiele-kassel/)
+64.9 | 17 | Wilhelmshöher Allee | Schnurgerade läuft sie hinunter bis in die Innenstadt.
+53 | 12.5 | Bad Wilhelmshöhe | Der Stadtteil gleich unter dem Park. Bei Inversionswetter liegt hier alles in den Wolken.
 :::
 
 ## Herkules: der große Blick über die Achse
