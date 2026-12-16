@@ -18,8 +18,8 @@ Hann. Münden | 25 | 25 Kilometer, Altstadt und Weserstein frei | hann-muenden-r
 Fritzlar | 30 | 30 Kilometer, Stadtbummel frei | fritzlar-dom.jpg
 [Dörnberg und Helfensteine](/doernberg/) | 30 | 21 Kilometer, Eintritt frei | doernberg-helfensteine.jpg
 Melsungen | 30 | 36 Kilometer, Altstadt frei | melsungen-markt.jpg
-Bergbaumuseum Borken | 35 | 43 Kilometer, 4 Euro, unter 13 1,50 Euro | =Kohle
-Tropenhaus Witzenhausen | 40 | 38 Kilometer, Eintritt frei, 14 bis 16 Uhr | =Tropen
+Bergbaumuseum Borken | 35 | 43 Kilometer, 4 Euro, im Winter nur sonntags | =Kohle
+Tropenhaus Witzenhausen | 40 | 38 Kilometer, Eintritt frei, Mi und Fr bis So 14 bis 16 Uhr | =Tropen
 [Tierpark Sababurg](/tierpark-sababurg/) | 40 | 37 Kilometer, 12 Euro, Kinder 7,50 Euro | tierpark-sababurg-burgblick.jpg
 [Twistesee](/twistesee/) | 40 | 44 Kilometer, Strandbad frei | twistesee-herbst.jpg
 [Schloss Arolsen](/schloss-arolsen/) | 45 | 46 Kilometer, nur mit Führung | schloss-arolsen-ehrenhof.jpg
