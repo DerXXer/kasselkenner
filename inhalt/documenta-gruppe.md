@@ -5,7 +5,7 @@ slug: documenta-gruppe
 kurz: documenta mit Gruppe
 bild: documenta-halle.jpg
 stand: 2026-12-01
-blick: Gruppenführung=180 Euro ~ für bis zu 15 Personen | Rabatt=10 Prozent ~ ab elf Tickets | Schulklasse=7 Euro ~ je Person | Eigene Führung=45 Euro ~ je Gruppe | Treffpunkt=Welcome Center ~ am Friedrichsplatz | Tagesticket=29 Euro
+blick: Gruppenführung=180 Euro ~ für bis zu 15 Personen | Rabatt=10 Prozent ~ ab elf Tickets | Schulklasse=7 Euro ~ je Person | Eigene Führung=45 Euro ~ je Gruppe
 weiter: documenta-2027, kassel-bei-regen, termine-kassel-2027
 ---
 # documenta 2027 mit der Gruppe: so planst du Führung, Tickets und Anreise

@@ -6,7 +6,7 @@ kurz: Kletterwald
 bild: kletterwald-stege.jpg
 bildlage: 20% 40%
 stand: 2026-10-20
-blick: Erwachsene=28 Euro ~ ermäßigt 26 Euro | Kinder=24 Euro ~ von 6 bis 11 Jahren | Mitmachen=ab 4 Jahren ~ und 1 Meter Größe | Reservierung=Pflicht ~ online | Saison=ab April ~ bis Anfang November, 2027 noch nicht angekündigt | Geöffnet=Sa und So ~ Feiertage, in den Hessen-Ferien täglich
+blick: Erwachsene=28 Euro ~ ermäßigt 26 Euro | Kinder=24 Euro ~ von 6 bis 11 Jahren | Reservierung=Pflicht ~ online | Geöffnet=Sa und So ~ ab April, auch an Feiertagen, in den Hessen-Ferien täglich
 weiter: habichtswald-wandern, kassel-mit-kindern, herkules-kassel
 ---
 # Kletterwald Kassel am Hohen Gras: was es kostet und wie es abläuft

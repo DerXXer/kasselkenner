@@ -5,7 +5,7 @@ slug: wildpark-knuell
 kurz: Wildpark Knüll
 bild: wildpark-knuell-wolf.jpg
 stand: 2026-12-16
-blick: Eintritt=8 Euro ~ Kinder 4 Euro | Familie=18 Euro | Sommer=9 bis 19 Uhr ~ jeden Tag | Bezahlen=nur bar | Hunde=nicht erlaubt | Ab Kassel=rund 48 Kilometer
+blick: Eintritt=8 Euro ~ Kinder 4 Euro | Sommer=9 bis 19 Uhr ~ jeden Tag | Bezahlen=nur bar | Hunde=nicht erlaubt
 abkassel: So viel Zeit=Ein halber Tag | Losfahren=Im Sommer um 9 Uhr, im Winter gegen 11 Uhr. Von November bis Januar hat der Park meist nur am Wochenende offen. | Passt dazu=Auf dem Rückweg ein Bummel durch das Fachwerk von [Melsungen](/ausflugsziele-nordhessen/). | Lieber nicht, wenn=dein Hund dabei ist. Er darf nicht hinein, im [Tierpark Sababurg](/tierpark-sababurg/) schon.
 weiter: tierpark-sababurg, wildpark-edersee, kassel-mit-kindern
 ---

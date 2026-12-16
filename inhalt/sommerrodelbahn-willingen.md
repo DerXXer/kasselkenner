@@ -5,7 +5,7 @@ slug: sommerrodelbahn-willingen
 kurz: Rodelbahn Willingen
 bild: sommerrodelbahn-willingen.jpg
 stand: 2026-12-16
-blick: Eine Fahrt=4,50 Euro ~ Kinder 3,50 Euro | Sechs Fahrten=24 Euro ~ Kinder 19 Euro | Unter 5 Jahren=frei | Allein fahren=ab 8 Jahren | Im Sommer=9 bis 18 Uhr ~ jeden Tag | Parken=kostenlos
+blick: Eine Fahrt=4,50 Euro ~ Kinder 3,50 Euro | Sechs Fahrten=24 Euro ~ Kinder 19 Euro | Allein fahren=ab 8 Jahren | Im Sommer=9 bis 18 Uhr ~ jeden Tag
 abkassel: So viel Zeit=Ein ganzer Tag | Losfahren=Im Sommer um 8.30 Uhr. Dann bist du gegen 10 Uhr an der Bahn. | Passt dazu=Der Ettelsberg und der [Skywalk](/skywalk-willingen/), alles liegt in einem Ort. | Lieber nicht, wenn=ihr nur ein paar Runden drehen wollt. Mit Kindern ist der [Tierpark Sababurg](/tierpark-sababurg/) halb so weit weg.
 weiter: skywalk-willingen, kassel-mit-kindern, diemelsee
 ---

@@ -5,7 +5,7 @@ slug: loewenburg-kassel
 kurz: Löwenburg
 bild: loewenburg.jpg
 stand: 2026-12-01
-blick: Besuch=nur mit Führung ~ zur halben Stunde | Eintritt=8 Euro ~ bis 17.1.2027 12 Euro, unter 18 frei | Sommer=Di bis So ~ 10 bis 17 Uhr | Winter=Fr bis So ~ 10 bis 16 Uhr | Ticket=ein Tagesticket ~ auch für Schloss und Herkules | Barrierefrei=nein
+blick: Besuch=nur mit Führung ~ zur halben Stunde | Eintritt=8 Euro ~ bis 17.1.2027 12 Euro, unter 18 frei | Sommer=Di bis So ~ 10 bis 17 Uhr | Winter=Fr bis So ~ 10 bis 16 Uhr
 weiter: bergpark-wilhelmshoehe, schloss-wilhelmshoehe, herkules-kassel
 ---
 # Löwenburg Kassel: Öffnungszeiten, Führung und Tickets

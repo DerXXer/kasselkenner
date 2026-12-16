@@ -5,7 +5,7 @@ slug: grimmwelt-kassel
 kurz: Grimmwelt
 bild: grimmwelt.jpg
 stand: 2026-12-01
-blick: Geöffnet=10 bis 18 Uhr ~ dienstags bis sonntags | Eintritt=10 Euro ~ ermäßigt 7 Euro | Familie=25 Euro | Kinder=frei ~ unter 6 Jahren | Adresse=Nr. 21 ~ Weinbergstraße | Anreise=bis Rathaus ~ mit Tram 1, 3 oder 4
+blick: Geöffnet=10 bis 18 Uhr ~ dienstags bis sonntags | Eintritt=10 Euro ~ ermäßigt 7 Euro | Kinder=frei ~ unter 6 Jahren | Anreise=bis Rathaus ~ mit Tram 1, 3 oder 4
 weiter: kassel-mit-kindern, kassel-bei-regen, orangerie-karlsaue
 ---
 # Grimmwelt Kassel: was dich erwartet und was es kostet

@@ -41,6 +41,7 @@ Du schreibst über Kassel, planst eine Fahrt oder brauchst für deine Mitglieder
 
 | Datum | Seite | Was sich geändert hat |
 |---|---|---|
+| 16.12.2026 | Parken Innenstadt | Preise für Tiefgarage Friedrichsplatz, City Point und Galeria ergänzt, jeweils mit Höchstsatz am Tag. |
 | 16.12.2026 | Tierpark Sababurg | Für den Elektro-Scooter ist keine Kaution mehr genannt, nur die Voranmeldung. |
 | 16.12.2026 | documenta 2027 | Kuratorisches Team vervollständigt |
 | 16.12.2026 | Mit Bus und Bahn zum Bergpark | Die Tram 4 fährt sonntags alle 30 statt alle 15 Minuten |
@@ -50,7 +51,6 @@ Du schreibst über Kassel, planst eine Fahrt oder brauchst für deine Mitglieder
 | 15.12.2026 | Termine 2027 | Weihnachtsmarkt, Kulturzelt, Kassel Marathon und Frühjahrs-Ausstellung ergänzt |
 | 15.12.2026 | Unterkunft zur documenta | Fahrzeiten der Tram je Stadtteil ergänzt |
 | 05.12.2026 | Weihnachtsmarkt | Umleitung der Straßenbahnen berichtigt: montags bis freitags gilt sie erst ab 15 Uhr |
-| 04.12.2026 | Kassel bei Regen | Schließtage der Museen über Weihnachten und Neujahr ergänzt |
 
 ## Fehler gefunden?
 

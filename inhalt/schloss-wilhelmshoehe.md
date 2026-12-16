@@ -5,7 +5,7 @@ slug: schloss-wilhelmshoehe
 kurz: Schloss Wilhelmshöhe
 bild: schloss-wilhelmshoehe.jpg
 stand: 2026-12-01
-blick: Geöffnet=10 bis 17 Uhr ~ dienstags bis sonntags, auch im Winter | Eintritt=8 Euro ~ bis 17.1.2027 12 Euro, unter 18 frei | Länger offen=bis 19 Uhr ~ am 1. und 3. Freitag | Ticket=ein Tagesticket ~ auch für Löwenburg und Herkules | Anreise=Tram 1 ~ oder Linie 24 | Parken=5 Euro am Tag ~ an Wasserspieltagen 8,50 Euro
+blick: Geöffnet=10 bis 17 Uhr ~ dienstags bis sonntags, auch im Winter | Eintritt=8 Euro ~ bis 17.1.2027 12 Euro, unter 18 frei | Anreise=Tram 1 ~ oder Linie 24 | Parken=5 Euro am Tag ~ an Wasserspieltagen 8,50 Euro
 weiter: loewenburg-kassel, herkules-kassel, bergpark-wilhelmshoehe
 ---
 # Schloss Wilhelmshöhe: Öffnungszeiten, Eintritt und Sammlungen

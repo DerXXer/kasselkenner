@@ -7,7 +7,7 @@ bild: fridericianum-sommernacht.jpg
 bildlage: 50% 50%
 sprung: Erleben=#was-ist-die-documenta | Tickets=#was-kosten-tickets-fuer-die-documenta-2027 | Anreise=#wie-komme-ich-mit-dem-ice-zur-documenta | Parken=#wo-parke-ich-zur-documenta | Fragen=#haeufige-fragen
 stand: 2026-12-01
-blick: Zeitraum=12. Juni bis 19. September | Geöffnet=10 bis 20 Uhr ~ jeden Tag | Tagesticket=29 Euro ~ ermäßigt 19 Euro | Kinder=frei ~ bis zwölf Jahre | Start=Welcome Center ~ am Friedrichsplatz | Anreise=mit dem ICE ~ bis Kassel-Wilhelmshöhe
+blick: Zeitraum=ab 12. Juni ~ bis 19. September 2027 | Geöffnet=10 bis 20 Uhr ~ jeden Tag | Tagesticket=29 Euro ~ ermäßigt 19 Euro | Kinder=frei ~ bis zwölf Jahre
 weiter: documenta-uebernachten, termine-kassel-2027, uebernachten-kassel
 ---
 # documenta 2027 in Kassel: was du jetzt schon wissen kannst

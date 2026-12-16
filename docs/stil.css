@@ -755,7 +755,7 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
  /* Laptop: vier in einer Reihe, fünf als zwei große und drei, sechs als drei und drei, sieben als drei und vier */
  .g-fakten{padding:40px 0 44px}.g-fakten dl{grid-template-columns:repeat(12,minmax(0,1fr));gap:34px 40px}.g-fakten dl div{grid-column:span 4}
  .g-fakten.n2 dl div{grid-column:span 6}.g-fakten.n4 dl div{grid-column:span 3}
- .g-fakten dd{font-size:30px}
+ .g-fakten dd{font-size:clamp(22px,2.34vw,30px)}
  .g-start{padding:0 var(--rand)}.g-einstieg{margin-top:64px;max-width:720px}.g-einstieg .lede{font-size:21px}
  .g-teil{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px;padding-top:104px;align-items:start}
  .g-teil>.g-lauf:first-child{grid-column:2}

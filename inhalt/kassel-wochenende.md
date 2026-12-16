@@ -5,7 +5,7 @@ slug: kassel-wochenende
 kurz: Wochenende
 bild: strassenbahn-friedrichsplatz.jpg
 stand: 2026-11-20
-blick: Samstag=Innenstadt ~ zu Fuß | Sonntag=Bergpark ~ Wilhelmshöhe | Wasserspiele=14.30 Uhr ~ am Herkules | Löwenburg=vorab buchen | Anreise=mit dem ICE ~ bis Kassel-Wilhelmshöhe | Auto=nicht nötig
+blick: Samstag=Innenstadt ~ zu Fuß | Sonntag=Bergpark ~ Wilhelmshöhe | Wasserspiele=14.30 Uhr ~ am Herkules | Anreise=mit dem ICE ~ bis Kassel-Wilhelmshöhe
 weiter: kassel-sehenswuerdigkeiten, wasserspiele-kassel, uebernachten-kassel
 ---
 # Kassel am Wochenende: zwei Tage mit Zeiten und Wegen
