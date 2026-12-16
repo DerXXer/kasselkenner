@@ -43,6 +43,8 @@ def main():
         vorher = len(list((kopie / "docs").rglob("index.html")))
         for b in (kopie / "docs" / "bilder").iterdir():   # sonst rechnet der Generator alle Bilder neu
             b.touch()
+        p = subprocess.run([sys.executable, "werkzeuge/pegel.py"], cwd=kopie, capture_output=True, text=True)   # ohne Pegel trotzdem bauen
+        print((p.stdout + p.stderr).strip()[-200:])
         tag = os.environ.get("KK_TAG")
         if tag and not PROBE:
             sys.exit("KK_TAG geht nur mit --probe")
@@ -57,9 +59,9 @@ def main():
             m.append("es wären weniger Seiten als vorher")
         if m:
             sys.exit("Abbruch, nichts veröffentlicht: " + "; ".join(m[:5]))
-        git("add", "-A", "docs", wo=kopie)
+        git("add", "-A", "docs", "daten", wo=kopie)
         neu = git("diff", "--cached", "--name-only", wo=kopie).splitlines()
-        if not set(neu) - {"docs/llms.txt"}:   # dort steht nur das Baudatum, dafür keine Veröffentlichung
+        if not set(neu) - {"docs/llms.txt", "daten/pegel-edersee.json"}:   # dort steht nur das Baudatum, dafür keine Veröffentlichung
             git("push", "--dry-run", "-q", "origin", "HEAD:main", wo=kopie)   # Zugang jede Nacht prüfen, nicht erst, wenn es darauf ankommt
             print("Nichts zu tun: die Seite passt schon zum heutigen Tag. Zugang zum Veröffentlichen geprüft."); return
         print(f"{len(neu)} Dateien geändert: {', '.join(neu[:6])}")
