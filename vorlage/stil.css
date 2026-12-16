@@ -447,3 +447,83 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
   table{font-size:11pt}
   tr,li{break-inside:avoid}
 }
+
+/* Startseite „Heute in Kassel“ (16.12.2026) */
+.start-kopf{position:relative;background:var(--wein-d);color:#fff}
+.start-kopf>img,.start-kopf>picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.start-kopf:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(29,14,18,.74),rgba(29,14,18,.1))}
+.start-kopf>.breite{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,430px);gap:56px;align-items:center;padding-block:56px}
+.start-titel h1{font:900 clamp(44px,6.4vw,92px)/.94 Archivo,sans-serif;font-stretch:62%;text-transform:uppercase;letter-spacing:-.01em;margin:0 0 18px;color:#fff;text-wrap:balance}
+.start-titel p{font:400 20px/1.5 Lora,Georgia,serif;margin:0;max-width:30ch}
+.heute{background:#fff;color:var(--text);padding:22px 24px 12px;box-shadow:0 18px 40px -18px rgba(0,0,0,.6)}
+.heute h2{font-size:28px;margin:0}
+.heute-tag{margin:0 0 8px;color:var(--leise);font-size:16px}
+.heute ul{list-style:none;margin:0;padding:0}
+.heute li{margin:0;border-top:1px solid var(--linie)}
+.heute li[hidden]{display:none}
+.heute li a{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:44px;padding:5px 0;text-decoration:none;color:inherit;line-height:1.25}
+.heute .name{font-weight:700;font-size:16px}
+.heute .wann{white-space:nowrap;font-size:15px;color:var(--leise);text-align:right;font-variant-numeric:tabular-nums}
+.heute .r0 .wann{color:#1E6B3A;font-weight:700}
+.heute .r3 .name{font-weight:500;color:var(--leise)}
+.heute li a:hover .name{color:var(--sonne-d);text-decoration:underline}
+.heute.lebt:not(.alles) li:not([hidden]):nth-child(n+8){display:none}
+.heute-mehr{display:none;width:100%;min-height:44px;border:0;border-top:1px solid var(--linie);background:none;font:700 15px "Instrument Sans",sans-serif;color:var(--wein);cursor:pointer}
+.heute.lebt .heute-mehr{display:block}
+.lust{padding-top:72px}.lust h2,.tagesplan h2,.demnaechst h2,.register h2,.wer h2{margin-top:0}
+.lust-wahl{display:none;flex-wrap:wrap;gap:10px;margin:0 0 30px}
+.lust.lebt .lust-wahl{display:flex}.lust.lebt .lust-feld h3{display:none}
+.lust-wahl button{min-height:46px;padding:0 18px;border:1.5px solid var(--wein);border-radius:999px;background:#fff;color:var(--wein);font:700 16px "Instrument Sans",sans-serif;cursor:pointer}
+.lust-wahl button[aria-pressed=true]{background:var(--wein);color:#fff}
+.lust-feld ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.lust-feld li{margin:0}.lust-feld a{text-decoration:none}
+.lust-feld li:nth-child(even) .polaroid{transform:rotate(1.6deg)}
+.lust-feld .polaroid{transition:transform .2s ease-out}
+@media (hover:hover){.lust-feld a:hover .polaroid{transform:rotate(0) translateY(-4px)}}
+.tagesplan{background:var(--wein);color:#fff;margin-top:88px;padding:64px 0 68px}
+.tagesplan h2{color:#fff}.tagesplan .breite>p{margin:0 0 30px;max-width:60ch}
+.tagesplan ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);grid-template-columns:none;gap:24px}
+.tagesplan li{margin:0}.tagesplan li[hidden]{display:none}
+.tagesplan a{color:#fff;text-decoration:none;display:block}
+.tagesplan img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.tagesplan .zeit{display:block;margin-top:14px;font:900 30px/1 Archivo,sans-serif;font-stretch:62%;color:var(--zettel)}
+.tagesplan h3{color:#fff;margin:6px 0 4px;font-size:21px}.tagesplan a:hover h3{text-decoration:underline}
+.tagesplan li p{margin:0;font-size:16px;line-height:1.5}
+.demnaechst{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:56px;padding-top:80px;align-items:start}
+.demnaechst ol{list-style:none;margin:0;padding:0}
+.demnaechst li{margin:0;border-bottom:1px solid var(--linie)}.demnaechst li:first-child{border-top:1px solid var(--linie)}.demnaechst li[hidden]{display:none}
+.demnaechst li a{display:grid;grid-template-columns:190px minmax(0,1fr) auto;gap:18px;align-items:baseline;padding:16px 0;text-decoration:none;color:var(--text)}
+.demnaechst b{font:800 20px/1.25 Archivo,sans-serif;color:var(--wein)}.demnaechst a:hover b{color:var(--sonne-d)}
+.demnaechst .datum,.demnaechst .noch{font-size:16px;color:var(--leise)}.demnaechst .noch{font-weight:700;color:var(--sonne-d)}
+.wer{display:grid;grid-template-columns:180px minmax(0,60ch);gap:36px;align-items:center;padding-top:80px}
+.wer img{border-radius:50%;width:100%}.wer p{margin:0 0 10px}
+.register{padding-top:80px;padding-bottom:40px}
+.register>div{columns:4 220px;column-gap:32px}
+.register>div>div{break-inside:avoid;padding-bottom:26px}
+.register h3{margin:0 0 6px;font-size:18px}.register ul{list-style:none;margin:0;padding:0}.register li{margin:0}
+.register li a{display:block;padding:5px 0;font-size:16px;line-height:1.5}
+@media (max-width:980px){
+  .start-kopf>.breite{grid-template-columns:minmax(0,1fr);gap:28px;padding-block:44px}
+  .lust-feld ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tagesplan ol{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .demnaechst{grid-template-columns:minmax(0,1fr);gap:24px}
+}
+@media (max-width:600px){
+  .start-kopf:before{background:linear-gradient(180deg,rgba(29,14,18,.35),rgba(29,14,18,.75) 260px)}
+  .start-kopf>.breite{padding:88px 12px 20px;gap:18px}
+  .start-titel{padding:0 8px}.start-titel h1{font-size:46px;margin-bottom:8px}.start-titel p{font-size:18px}
+  .heute{padding:16px 16px 4px}
+  .heute.lebt:not(.alles) li:not([hidden]):nth-child(n+6){display:none}
+  .lust{padding-top:48px}.lust-feld ul{gap:20px 14px}.lust-feld .polaroid{padding:6px 6px 0}.lust-feld figcaption{font-size:19px}
+  .tagesplan{margin-top:56px;padding:44px 0}
+  .tagesplan ol{grid-template-columns:minmax(0,1fr);gap:22px}
+  .tagesplan li{display:grid;grid-template-columns:minmax(0,1fr);}
+  .tagesplan li a{display:grid;grid-template-columns:118px minmax(0,1fr);column-gap:16px;grid-template-rows:auto 1fr}
+  .tagesplan img{grid-row:1/3;height:100%;min-height:96px}.tagesplan .zeit{margin-top:2px;font-size:26px}.tagesplan li p{margin-top:8px}
+  .demnaechst,.wer,.register{padding-top:56px}
+  .demnaechst li a{grid-template-columns:minmax(0,1fr) auto;gap:2px 12px}.demnaechst .datum{grid-column:1/-1}
+  .wer{grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:start}
+  .register>div{columns:2;column-gap:20px}
+}
+@media (max-width:600px){.heute .wann{font-size:14px}.demnaechst b{font-size:18px}}
+@media (max-height:700px) and (min-width:1024px){.start-kopf>.breite{padding-block:28px}.heute{padding:14px 20px 4px}.heute li a{min-height:36px;padding:2px 0}.heute.lebt:not(.alles) li:not([hidden]):nth-child(n+7){display:none}}
