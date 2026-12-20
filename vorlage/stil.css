@@ -810,3 +810,12 @@ tr[id^="etappe-"]:target td{background:var(--zettel)}
 .g-ab dl{margin:0;border-top:2px solid var(--ton)}.g-ab dl div{padding:14px 0;border-bottom:1px solid var(--linie,#ddd6cc)}
 .g-ab dt{font:600 15px/1.35 "Instrument Sans",sans-serif;color:var(--ton);margin-bottom:3px}.g-ab dd{margin:0}
 @media(min-width:900px){.g-ab dl div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;align-items:baseline}.g-ab dt{margin:0}}
+/* Faktenfeld am Laptop: schmal wie der Einstieg, auf Weiß, Farbe nur in der Schrift (Aaron, 20.12.2026: „zu breit und massiv“) */
+@media(min-width:900px){
+ .g-fakten{background:none;color:var(--text);padding:44px var(--rand) 0}
+ .g-fakten dl,.g-fakten.n2 dl,.g-fakten.n4 dl{max-width:720px;padding:18px 0 20px;border-block:1px solid var(--linie);grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 24px}
+ .g-fakten dl div,.g-fakten.n2 dl div,.g-fakten.n4 dl div{grid-column:auto}.g-fakten.n3 dl,.g-fakten.n6 dl{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .g-fakten dt{font-size:14px;color:var(--leise)}.g-fakten dd{margin-top:3px;font-size:22px;color:var(--ton)}
+ .g-fakten dd small{margin-top:4px;font-size:14px;color:var(--leise)}
+ .g-fakten~.g-start .g-einstieg{margin-top:36px}
+}
