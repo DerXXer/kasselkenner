@@ -607,7 +607,8 @@ EMPFEHLUNG = {  # Titel, Satz, Tipp, Wohnung (Kurzname oder "" = Übersicht), Ze
 }
 # Foto und Unterschrift, wenn die Empfehlung auf die Übersicht zeigt (wie bisher)
 UEBERSICHT_FOTO = {"hund": ("wohnung-herkules.jpg", "Wohnung Herkules"), "klinik": ("wohnung-schlossteich.jpg", "Wohnung Schlossteich"),
-                   "start": ("wohnung-schlossteich.jpg", "Wohnung Schlossteich")}
+                   "start": ("wohnung-schlossteich.jpg", "Wohnung Schlossteich"),
+                   "startseite": ("wohnung-herkules-regal.jpg", "Wohnung Herkules")}  # statt Schlossteich (Aaron, 25.12.2026)
 # Foto im Kasten der Guides, je Seite gewählt: passend zum Text und abwechselnd, verlinkte Seiten zeigen nie dasselbe (Aaron, 16.12.2026).
 # Immer ein Wohnungsfoto, nie ein Bild aus dem Park (Aaron, 16.12.2026).
 KASTEN_FOTO = {s: f + ".jpg" for f, seiten_ in {
