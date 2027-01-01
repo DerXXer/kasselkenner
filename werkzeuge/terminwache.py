@@ -77,6 +77,9 @@ def saetze(url):
     out = []
     for zeile in text(url):
         for s in re.split(r"(?<=[^\d\s][.!?])\s+(?=[A-ZÄÖÜ])", zeile):
+            # Copyright-Zeilen springen am Jahreswechsel auf das neue Jahr, sind aber kein Termin (01.01.2027)
+            if "©" in s and len(s) < 80:
+                continue
             if any(j in s for j in JAHRE) and 12 <= len(s) <= 400:
                 out.append(s)
     return list(dict.fromkeys(out))
