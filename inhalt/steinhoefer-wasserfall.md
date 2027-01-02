@@ -4,7 +4,7 @@ beschreibung: Steinhöfer Wasserfall im Bergpark Wilhelmshöhe: wann das Wasser 
 slug: steinhoefer-wasserfall
 kurz: Steinhöfer Wasserfall
 bild: steinhoefer-wasserfall.jpg
-stand: 2026-12-01
+stand: 2027-01-01
 blick: Wasser fließt=gegen 15.05 Uhr ~ an Wasserspieltagen | Saison=ab 1. Mai ~ bis 3. Oktober, Mi, So und Feiertage | Eintritt=frei | Vom Herkules=rund 16 Minuten ~ bergab
 weiter: wasserspiele-kassel, bergpark-wilhelmshoehe, herkules-kassel
 ---
@@ -14,7 +14,7 @@ Der Steinhöfer Wasserfall ist die zweite Station der [Wasserspiele](/wasserspie
 
 ## Wann läuft der Wasserfall in Kassel?
 
-An Wasserspieltagen gegen 15.05 Uhr. Wasserspieltage sind zwischen dem 1. Mai und dem 3. Oktober jeder Mittwoch, jeder Sonntag und jeder hessische Feiertag; jedes Wasserbild wird etwa zehn Minuten in Szene gesetzt. Die Saison 2026 ist vorbei; 2027 laufen die Wasserspiele vom 1. Mai bis 3. Oktober, das hat die Stadt Kassel bestätigt.
+An Wasserspieltagen gegen 15.05 Uhr. Wasserspieltage sind zwischen dem 1. Mai und dem 3. Oktober jeder Mittwoch, jeder Sonntag und jeder hessische Feiertag; jedes Wasserbild wird etwa zehn Minuten in Szene gesetzt. 2027 laufen die Wasserspiele vom 1. Mai bis 3. Oktober, das hat die Stadt Kassel bestätigt.
 
 Bei den [Beleuchteten Wasserspielen](/beleuchtete-wasserspiele/) am Abend ist der Steinhöfer Wasserfall nicht dabei, dort springt das Programm von den Kaskaden direkt zur Teufelsbrücke.
 

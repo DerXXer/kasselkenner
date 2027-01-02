@@ -5,7 +5,7 @@ slug: ueber-uns
 kurz: Über uns
 art: rechtliches
 eigenwerbung: nein
-stand: 2026-12-16
+stand: 2027-01-02
 ---
 # Über Kasselkenner
 
@@ -41,6 +41,8 @@ Du schreibst über Kassel, planst eine Fahrt oder brauchst für deine Mitglieder
 
 | Datum | Seite | Was sich geändert hat |
 |---|---|---|
+| 02.01.2027 | Sehenswürdigkeiten in Kassel | Märchenweihnachtsmarkt 2027 eingetragen: 22. November bis 30. Dezember |
+| 02.01.2027 | Kassel mit Kindern | Märchenweihnachtsmarkt 2027 eingetragen: 22. November bis 30. Dezember |
 | 16.12.2026 | Parken Innenstadt | Preise für Tiefgarage Friedrichsplatz, City Point und Galeria ergänzt, jeweils mit Höchstsatz am Tag. |
 | 16.12.2026 | Tierpark Sababurg | Für den Elektro-Scooter ist keine Kaution mehr genannt, nur die Voranmeldung. |
 | 16.12.2026 | documenta 2027 | Kuratorisches Team vervollständigt |
@@ -49,8 +51,6 @@ Du schreibst über Kassel, planst eine Fahrt oder brauchst für deine Mitglieder
 | 16.12.2026 | Parken am Bahnhof | Parkdeck der Bahn: 2,20 statt 2 Euro je Stunde, und es ist überdacht |
 | 16.12.2026 | Löwenburg | Führungen beginnen zur halben statt zur vollen Stunde, die letzte 1,5 Stunden vor Schluss |
 | 15.12.2026 | Termine 2027 | Weihnachtsmarkt, Kulturzelt, Kassel Marathon und Frühjahrs-Ausstellung ergänzt |
-| 15.12.2026 | Unterkunft zur documenta | Fahrzeiten der Tram je Stadtteil ergänzt |
-| 05.12.2026 | Weihnachtsmarkt | Umleitung der Straßenbahnen berichtigt: montags bis freitags gilt sie erst ab 15 Uhr |
 
 ## Fehler gefunden?
 

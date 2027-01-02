@@ -4,7 +4,7 @@ beschreibung: Kassel Sehenswürdigkeiten im Überblick: Bergpark mit Herkules un
 slug: kassel-sehenswuerdigkeiten
 kurz: Sehenswürdigkeiten
 bild: loewenburg-abendsonne.jpg
-stand: 2026-12-01
+stand: 2027-01-01
 blick: Wasserspiele=14.30 Uhr ~ mittwochs, sonntags und an Feiertagen | Bergpark=Eintritt frei | Museen=8 Euro ~ in den meisten Häusern | Montags=fast alles zu ~ bei den Museen
 weiter: bergpark-wilhelmshoehe, kassel-wochenende, kassel-geheimtipps
 ---
@@ -63,7 +63,7 @@ In der Innenstadt liegt alles nah beieinander: Vom Fridericianum zum Marmorbad s
 - **Neue Galerie:** Kunst bis in die Gegenwart, mit dem Raum von Joseph Beuys als stillem Mittelpunkt.
 - **Hessisches Landesmuseum:** Landesgeschichte zum Stöbern, und zu jeder vollen und halben Stunde geht es hinauf auf den Turm.
 
-Am ersten Augustwochenende wird in der Karlsaue der [Zissel](/zissel-kassel/) gefeiert, und vom 23. November bis 30. Dezember 2026 steht in der Innenstadt der [Märchenweihnachtsmarkt](/weihnachtsmarkt-kassel/).
+Am ersten Augustwochenende wird in der Karlsaue der [Zissel](/zissel-kassel/) gefeiert, und vom 22. November bis 30. Dezember 2027 steht in der Innenstadt der [Märchenweihnachtsmarkt](/weihnachtsmarkt-kassel/).
 
 ## Welche documenta-Kunst steht dauerhaft in der Stadt?
 

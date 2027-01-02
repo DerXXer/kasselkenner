@@ -10,7 +10,7 @@ Stand: 2027-01-02
 - [Ausflugsziele in Nordhessen: 18 Ideen ab Kassel](https://kasselkenner.de/ausflugsziele-nordhessen/): 18 Ausflugsziele in Nordhessen im Vergleich: Entfernung ab Kassel, Eintritt und ob der Hund mit darf. Seen, Tierparks, Fachwerk, Schlösser und Berge.
 - [Aussichtspunkte Kassel: die schönsten Blicke über die Stadt](https://kasselkenner.de/aussichtspunkte-kassel/): Aussichtspunkte in Kassel: Herkules, Löwenburg, Grimmwelt-Dach, Schöne Aussicht, Landesmuseum und Hohes Gras. Wann sie offen sind und was du siehst.
 - [Bad Wilhelmshöhe Kassel: Stadtteil am Bergpark](https://kasselkenner.de/bad-wilhelmshoehe/): Bad Wilhelmshöhe in Kassel: Bergpark, Kurhessen-Therme, ICE-Bahnhof und Tram 1 und 4. Was du im Kurviertel am Bergpark machst und wie du dich zurechtfindest.
-- [Beleuchtete Wasserspiele Kassel: Termine, Zeiten, Anreise](https://kasselkenner.de/beleuchtete-wasserspiele/): Beleuchtete Wasserspiele Kassel 2027 am 14. und 15. Mai: Ablauf am Abend mit Uhrzeiten von 2026, Anreise und der Unterschied zum Bergparkleuchten.
+- [Beleuchtete Wasserspiele Kassel: Termine, Zeiten, Anreise](https://kasselkenner.de/beleuchtete-wasserspiele/): Beleuchtete Wasserspiele Kassel 2027 am 14. und 15. Mai: Ablauf am Abend mit den bisherigen Uhrzeiten, Anreise und der Unterschied zum Bergparkleuchten.
 - [Bergpark Wilhelmshöhe Kassel: Eintritt, Rundweg, Anreise](https://kasselkenner.de/bergpark-wilhelmshoehe/): Bergpark Wilhelmshöhe in Kassel: was dich im UNESCO-Welterbe erwartet, Eintritt (Park frei), ein Rundweg bergab für einen Tag und die Anreise.
 - [Diemelsee: Baden, Rundweg, Parken und Boote](https://kasselkenner.de/diemelsee/): Diemelsee ab Kassel: drei kostenlose Strandbäder, Hundestrände, der Rundweg mit 12,7 Kilometern, Parkgebühren ohne Bargeld und Boote ab 6 Euro.
 - [documenta 2027 Kassel: Tickets 29 Euro, Termine, Anreise](https://kasselkenner.de/documenta-2027/): documenta 16 in Kassel: 12. Juni bis 19. September 2027, täglich 10 bis 20 Uhr. Ticketpreise, Bus und Bahn, Welcome Center und Anreise im Überblick.
@@ -65,7 +65,7 @@ Stand: 2027-01-02
 - Alle Ausflugsziele (geprüft 2026-12-16): Mit Kindern: Tierpark Sababurg, oder Wildpark Knüll; Kostenlos: Dörnberg, die Seen und die Fachwerkstädte; Mit Hund: Diemelsee, Sababurg, Dörnberg und Meißner; Bei Regen: Schlösser, Weser-Therme und Tropenhaus
 - Aussichtspunkte (geprüft 2026-11-17): Herkules: ab 1. April, Plattform offen bis 31. Oktober; Grimmwelt-Dach: kostenlos, das ganze Jahr; Löwenburg-Turm: 2 Euro, zusätzlich zum Eintritt; Hohes Gras: 31 Meter, hoher Aussichtsturm
 - Bad Wilhelmshöhe (geprüft 2026-12-01): Bergpark: Welterbe, rund 560 Hektar, gleich nebenan; Bahnhof: ICE-Halt, Kassel-Wilhelmshöhe; Therme: täglich 9 bis 22 Uhr, Kurhessen-Therme; Tram: Linie 1 und 4
-- Beleuchtete Wasserspiele (geprüft 2026-12-01): Termin 2027: 14. und 15. Mai; Beginn 2026: 21 Uhr, im Juni, im September 20 Uhr; Anreise: Tram 4, dann Bus 22 oder 23; Mitnehmen: Taschenlampe
+- Beleuchtete Wasserspiele (geprüft 2027-01-01): Termin 2027: 14. und 15. Mai; Beginn bisher: 21 Uhr, im Juni, im September 20 Uhr; Anreise: Tram 4, dann Bus 22 oder 23; Mitnehmen: Taschenlampe
 - Bergpark (geprüft 2026-12-01): Eintritt: frei, das ganze Jahr offen; Rundweg: rund 2,3 Kilometer, bergab; Anreise: Tram 4, dann Bus 22; Parken: oben oder unten, am Herkules und am Schloss
 - Diemelsee (geprüft 2026-12-16): Baden: Eintritt frei, an drei Strandbädern; Rundweg: 12,7 Kilometer, etwa 3 Stunden; Parken: 2,50 Euro, bis 4 Stunden, nur bargeldlos; Ab Kassel: rund 70 Kilometer
 - documenta 2027 (geprüft 2026-12-01): Zeitraum: ab 12. Juni, bis 19. September 2027; Geöffnet: 10 bis 20 Uhr, jeden Tag; Tagesticket: 29 Euro, ermäßigt 19 Euro; Kinder: frei, bis zwölf Jahre
@@ -84,8 +84,8 @@ Stand: 2027-01-02
 - Frühling (geprüft 2026-12-01): Ostern 2027: 28. März; Wasserspiele: ab 1. Mai; Herkules: ab 1. April; Mit Licht: 14. und 15. Mai, Beleuchtete Wasserspiele
 - Im Winter (geprüft 2026-11-20): Weihnachtsmarkt: bis 30. Dezember, 24. bis 26. Dezember zu; Therme: täglich 9 bis 22 Uhr; Gewächshaus: bis 31. März, seit 1. November; Herkules: geschlossen, im Winter
 - Mit Hund (geprüft 2026-12-01): Bus und Tram: kostenlos, fährt dein Hund im NVV mit; Bergpark und Karlsaue: erlaubt, an der kurzen Leine; Leinenpflicht: 49 Flächen, auch Fußgängerzone und Friedrichsplatz; Ohne Leine: Wolfsanger, Auslauffläche an der Fuldatalstraße
-- Mit Kindern (geprüft 2026-12-01): Bergpark: frei, das ganze Jahr; Löwenburg: frei, unter 18 Jahren; Grimmwelt: frei, unter 6 Jahren; Planetarium: 2 Euro, unter 18 Jahren
-- Sehenswürdigkeiten (geprüft 2026-12-01): Wasserspiele: 14.30 Uhr, mittwochs, sonntags und an Feiertagen; Bergpark: Eintritt frei; Museen: 8 Euro, in den meisten Häusern; Montags: fast alles zu, bei den Museen
+- Mit Kindern (geprüft 2027-01-01): Bergpark: frei, das ganze Jahr; Löwenburg: frei, unter 18 Jahren; Grimmwelt: frei, unter 6 Jahren; Planetarium: 2 Euro, unter 18 Jahren
+- Sehenswürdigkeiten (geprüft 2027-01-01): Wasserspiele: 14.30 Uhr, mittwochs, sonntags und an Feiertagen; Bergpark: Eintritt frei; Museen: 8 Euro, in den meisten Häusern; Montags: fast alles zu, bei den Museen
 - Kassel-Steig (geprüft 2026-12-01): Länge: rund 160 Kilometer; Etappen: 12; Längste: 20,6 Kilometer; Start und Ziel: Herkules
 - Wochenende (geprüft 2026-11-20): Samstag: Innenstadt, zu Fuß; Sonntag: Bergpark, Wilhelmshöhe; Wasserspiele: 14.30 Uhr, am Herkules; Anreise: mit dem ICE, bis Kassel-Wilhelmshöhe
 - Kletterwald (geprüft 2026-10-20): Erwachsene: 28 Euro, ermäßigt 26 Euro; Kinder: 24 Euro, von 6 bis 11 Jahren; Reservierung: Pflicht, online; Geöffnet: Sa und So, ab April, auch an Feiertagen, in den Hessen-Ferien täglich
@@ -103,7 +103,7 @@ Stand: 2027-01-02
 - Schloss Wilhelmsthal (geprüft 2026-12-16): Eintritt: 8 Euro, unter 18 Jahren frei; Besichtigung: nur mit Führung, zur halben Stunde; Sommer: 10 bis 17 Uhr, dienstags bis sonntags; Ab Kassel: rund 14 Kilometer
 - Skywalk Willingen (geprüft 2026-12-16): Länge: 665 Meter; Eintritt: 12 Euro, Kinder 9 Euro; Geöffnet: ab 9 Uhr, täglich bis 20 Uhr, im Winter bis 17 Uhr; Hunde: nicht erlaubt
 - Rodelbahn Willingen (geprüft 2026-12-16): Eine Fahrt: 4,50 Euro, Kinder 3,50 Euro; Sechs Fahrten: 24 Euro, Kinder 19 Euro; Allein fahren: ab 8 Jahren; Im Sommer: 9 bis 18 Uhr, jeden Tag
-- Steinhöfer Wasserfall (geprüft 2026-12-01): Wasser fließt: gegen 15.05 Uhr, an Wasserspieltagen; Saison: ab 1. Mai, bis 3. Oktober, Mi, So und Feiertage; Eintritt: frei; Vom Herkules: rund 16 Minuten, bergab
+- Steinhöfer Wasserfall (geprüft 2027-01-01): Wasser fließt: gegen 15.05 Uhr, an Wasserspieltagen; Saison: ab 1. Mai, bis 3. Oktober, Mi, So und Feiertage; Eintritt: frei; Vom Herkules: rund 16 Minuten, bergab
 - Termine 2027 (geprüft 2026-12-15): documenta 16: ab 12. Juni, bis 19. September; Wasserspiele: ab 1. Mai, an 49 Tagen bis 3. Oktober; Mit Licht: 14. und 15. Mai, Beleuchtete Wasserspiele; Zissel: 30. Juli, bis 2. August
 - Tierpark Sababurg (geprüft 2026-12-16): Eintritt: 12 Euro, Kinder 7,50 Euro; Geöffnet: täglich, April bis September 8 bis 18 Uhr; Flugschau: ab März, bis November, außer montags; Hunde: frei, an der Leine
 - Twistesee (geprüft 2026-12-16): Strandbad: Eintritt frei; Rundweg: rund 7 Kilometer, autofrei; Badezeit: ab Mai, bis September; Ab Kassel: rund 44 Kilometer

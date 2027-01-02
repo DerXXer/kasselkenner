@@ -4,7 +4,7 @@ beschreibung: Kassel mit Kindern: Bergpark und Löwenburg, Grimmwelt, Naturkunde
 slug: kassel-mit-kindern
 kurz: Mit Kindern
 bild: kaskaden-besucher.jpg
-stand: 2026-12-01
+stand: 2027-01-01
 blick: Bergpark=frei ~ das ganze Jahr | Löwenburg=frei ~ unter 18 Jahren | Grimmwelt=frei ~ unter 6 Jahren | Planetarium=2 Euro ~ unter 18 Jahren
 weiter: grimmwelt-kassel, kassel-bei-regen, bergpark-wilhelmshoehe
 ---
@@ -42,7 +42,7 @@ Der Bergpark kostet keinen Eintritt und ist für Kinder ein riesiger Abenteuersp
 
 **Der Herkules** steht ganz oben auf dem Berg und schaut über die ganze Stadt. Hinauf kommst du mit Tram 4 bis Druseltal und Bus 22. Die Treppen neben den Kaskaden haben kein Geländer, festes Schuhwerk und Trittsicherheit sind dort gefragt. Mehr unter [Herkules Kassel](/herkules-kassel/).
 
-**Die Wasserspiele** sind das große Erlebnis: In der Saison rauscht ab 14.30 Uhr das Wasser vom Herkules den Berg hinunter, über Kaskaden und einen Wasserfall bis zur Großen Fontäne. Sie laufen zwischen 1. Mai und 3. Oktober an jedem Mittwoch und Sonntag und an Feiertagen in Hessen, Eintritt kostet das nicht. Mit kleinen Kindern musst du nicht die ganze Strecke laufen: Die Große Fontäne um 15.45 Uhr liegt unten am Schloss und ist der krönende Schluss. Die Saison 2026 ist vorbei. Mehr unter [Wasserspiele Kassel](/wasserspiele-kassel/).
+**Die Wasserspiele** sind das große Erlebnis: In der Saison rauscht ab 14.30 Uhr das Wasser vom Herkules den Berg hinunter, über Kaskaden und einen Wasserfall bis zur Großen Fontäne. Sie laufen zwischen 1. Mai und 3. Oktober an jedem Mittwoch und Sonntag und an Feiertagen in Hessen, Eintritt kostet das nicht. Mit kleinen Kindern musst du nicht die ganze Strecke laufen: Die Große Fontäne um 15.45 Uhr liegt unten am Schloss und ist der krönende Schluss. 2027 laufen sie vom 1. Mai bis 3. Oktober. Mehr unter [Wasserspiele Kassel](/wasserspiele-kassel/).
 
 Unser Tipp: Von der Lindenstraße in Bad Wilhelmshöhe läufst du in 14 Minuten flach zum Schloss. Zum Herkules geht es steil bergauf, da ist der Bus die bessere Wahl.
 
@@ -68,7 +68,7 @@ Unter 18 Jahren ist der Eintritt frei. Im Landesmuseum am Brüder-Grimm-Platz ge
 
 ## Gibt es in Kassel einen Kletterwald?
 
-Ja, der [Kletterwald Kassel](/kletterwald-kassel/) liegt am Hohen Gras im Habichtswald. Die Saison 2026 lief vom 4. April bis 1. November, für 2027 hat der Betreiber noch nichts angekündigt. Geöffnet ist in der Saison an Wochenenden, Feiertagen und Brückentagen, in den hessischen Schulferien täglich. Du musst vorher anmelden, ein Besuch dauert 2,5 Stunden inklusive Einweisung. Klettern dürfen Kinder ab 4 Jahren und 1 Meter Größe, für 4- bis 5-Jährige kostet es 19 Euro. Die Zeiten für 2027 stehen später auf der Seite des Kletterwalds.
+Ja, der [Kletterwald Kassel](/kletterwald-kassel/) liegt am Hohen Gras im Habichtswald. Die Saisonzeiten für 2027 hat der Betreiber noch nicht angekündigt. Geöffnet ist in der Saison an Wochenenden, Feiertagen und Brückentagen, in den hessischen Schulferien täglich. Du musst vorher anmelden, ein Besuch dauert 2,5 Stunden inklusive Einweisung. Klettern dürfen Kinder ab 4 Jahren und 1 Meter Größe, für 4- bis 5-Jährige kostet es 19 Euro. Die Zeiten für 2027 stehen später auf der Seite des Kletterwalds.
 
 Mit dem Auto lohnt sich auch der [Tierpark Sababurg](/tierpark-sababurg/) im Reinhardswald, rund 40 Minuten ab der Innenstadt. Im Sommer ist der [Twistesee](/twistesee/) mit Sandstrand und flachem Einstieg ein einfacher Badetag, größere Kinder mögen die [Sommerrodelbahn in Willingen](/sommerrodelbahn-willingen/). Alle Ziele im Vergleich stehen unter [Ausflugsziele in Nordhessen](/ausflugsziele-nordhessen/).
 
@@ -84,7 +84,7 @@ Grimmwelt, Naturkundemuseum, Planetarium und Landesmuseum. Mehr Ideen unter [Kas
 
 ### Was ist in Kassel für Kinder los?
 
-Aktuelle Termine für Familien findest du bei Visit Kassel unter „Veranstaltungen in Kassel“, dort gibt es auch einen Bereich „Kassel mit Kindern“. Jedes Jahr kommen die Wasserspiele zwischen 1. Mai und 3. Oktober dazu, am ersten Augustwochenende der [Zissel](/zissel-kassel/) mit nostalgischem Jahrmarkt und vom 23. November bis 30. Dezember 2026 der [Märchenweihnachtsmarkt](/weihnachtsmarkt-kassel/).
+Aktuelle Termine für Familien findest du bei Visit Kassel unter „Veranstaltungen in Kassel“, dort gibt es auch einen Bereich „Kassel mit Kindern“. Jedes Jahr kommen die Wasserspiele zwischen 1. Mai und 3. Oktober dazu, am ersten Augustwochenende der [Zissel](/zissel-kassel/) mit nostalgischem Jahrmarkt und vom 22. November bis 30. Dezember 2027 der [Märchenweihnachtsmarkt](/weihnachtsmarkt-kassel/).
 
 ### Gibt es einen Erlebnispfad für Kinder in Kassel?
 
@@ -104,7 +104,7 @@ Ja, mit Führung zur halben Stunde, und Kinder unter 18 sind frei. Barrierefrei 
 
 ### Wann sind die Wasserspiele?
 
-Zwischen 1. Mai und 3. Oktober, jeweils mittwochs und sonntags sowie an Feiertagen in Hessen, Beginn 14.30 Uhr. Die Saison 2026 ist vorbei.
+Zwischen 1. Mai und 3. Oktober, jeweils mittwochs und sonntags sowie an Feiertagen in Hessen, Beginn 14.30 Uhr. 2027 laufen sie vom 1. Mai bis 3. Oktober.
 
 ## Quellen
 
